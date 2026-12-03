@@ -1,21 +1,21 @@
 {
  "meta": {
-  "gerado_em": "2026-12-02T12:19:34.793105+00:00",
-  "total_grupos": 874,
-  "total_noticias": 1475,
+  "gerado_em": "2026-12-03T16:23:02.149401+00:00",
+  "total_grupos": 898,
+  "total_noticias": 1487,
   "janela_dias": 45
  },
  "metricas": {
-  "total_grupos": 874,
+  "total_grupos": 898,
   "por_categoria": {
-   "Operadoras e IOCs": 564,
+   "Operadoras e IOCs": 578,
    "Novas Tecnologias": 77,
-   "Prospectos e Investimentos": 74,
-   "Contratos e Concorrentes": 33,
-   "Bids e Licitações": 30,
+   "Prospectos e Investimentos": 73,
+   "Bids e Licitações": 36,
+   "Contratos e Concorrentes": 34,
    "Resultados Trimestrais": 22,
+   "Opinião e Regulatório": 18,
    "Projetos Futuros": 15,
-   "Opinião e Regulatório": 14,
    "Perfuração e Poços": 11,
    "SURF": 9,
    "FIDs e PADs": 7,
@@ -25,27 +25,15 @@
    "Campanhas e Blocos": 3
   },
   "com_fonte_paga": 1,
-  "alta_relevancia": 35
+  "alta_relevancia": 36
  },
  "tendencias": {
   "alta": [
    {
     "topico": "Petrobras",
-    "atual": 43,
-    "anterior": 28,
-    "delta": 15
-   },
-   {
-    "topico": "Lula",
-    "atual": 4,
-    "anterior": 1,
-    "delta": 3
-   },
-   {
-    "topico": "TechnipFMC",
-    "atual": 2,
-    "anterior": 0,
-    "delta": 2
+    "atual": 42,
+    "anterior": 31,
+    "delta": 11
    },
    {
     "topico": "Búzios",
@@ -54,16 +42,28 @@
     "delta": 2
    },
    {
-    "topico": "Total",
+    "topico": "Tupi",
     "atual": 2,
-    "anterior": 0,
-    "delta": 2
+    "anterior": 1,
+    "delta": 1
    },
    {
-    "topico": "Altera",
+    "topico": "Prio",
     "atual": 2,
+    "anterior": 1,
+    "delta": 1
+   },
+   {
+    "topico": "Atapu",
+    "atual": 1,
     "anterior": 0,
-    "delta": 2
+    "delta": 1
+   },
+   {
+    "topico": "Galp",
+    "atual": 1,
+    "anterior": 0,
+    "delta": 1
    }
   ],
   "baixa": [
@@ -74,13 +74,13 @@
     "delta": -1
    },
    {
-    "topico": "Yinson",
+    "topico": "Bacia de Pelotas",
     "atual": 0,
     "anterior": 1,
     "delta": -1
    },
    {
-    "topico": "Bacia de Pelotas",
+    "topico": "Yinson",
     "atual": 0,
     "anterior": 1,
     "delta": -1
@@ -89,11 +89,10 @@
  },
  "mercado": {
   "brent": {
-   "atual": 96.52,
+   "atual": 90.86,
    "moeda": "US$",
-   "variacao_pct": 1.83,
+   "variacao_pct": -4.69,
    "serie": [
-    104.77,
     103.6,
     94.62,
     98.29,
@@ -114,17 +113,16 @@
     95.44,
     95.66,
     94.79,
-    96.52
+    95.33,
+    90.86
    ],
    "fonte": "Yahoo"
   },
   "usd": {
-   "atual": 5.5566,
+   "atual": 5.6228,
    "moeda": "R$",
-   "variacao_pct": -0.05,
+   "variacao_pct": 0.54,
    "serie": [
-    5.0233,
-    5.049,
     5.0465,
     5.5884,
     5.3474,
@@ -152,17 +150,17 @@
     5.7651,
     5.4984,
     5.5593,
-    5.5566
+    5.5566,
+    5.5928,
+    5.6228
    ],
    "fonte": "Frankfurter"
   },
   "eur": {
-   "atual": 6.0606,
+   "atual": 6.0878,
    "moeda": "R$",
-   "variacao_pct": 0.07,
+   "variacao_pct": 0.27,
    "serie": [
-    5.6432,
-    5.6574,
     5.6485,
     6.2523,
     5.9624,
@@ -190,15 +188,17 @@
     6.3272,
     6.0246,
     6.0563,
-    6.0606
+    6.0606,
+    6.0715,
+    6.0878
    ],
    "fonte": "Frankfurter"
   }
  },
  "analise": {
-  "texto": "## Panorama do dia\n874 assuntos no radar, 35 de alta relevância. Tópicos em alta: Petrobras, Lula, TechnipFMC, Búzios, Total, Altera. Em baixa: Brava Energia, Yinson, Bacia de Pelotas.\n\n## Leitura por operadora\n- Acompanhe as notícias de Petrobras e IOCs nas categorias específicas abaixo (a leitura fina exige a IA, ainda não ligada).\n\n## Oportunidades para serviços subsea\n- **SURF** (9 assunto(s)): instalação submarina (dutos, risers, umbilicais).\n- **FIDs e PADs** (7 assunto(s)): decisões de investimento — janelas de contratação.\n- **Bids e Licitações** (30 assunto(s)): leilões/licitações — pipeline de novos blocos.\n- **Descomissionamento** (4 assunto(s)): remoção de dutos e abandono de poços.\n- **Perfuração e Poços** (11 assunto(s)): campanhas de perfuração — demanda por sondas/embarcações.\n- **Descobertas** (7 assunto(s)): novas acumulações — desenvolvimento futuro.\n\n## Sinais de atenção\n- Categoria regulatória/opinião: 14 assunto(s) — fique de olho em mudanças de regra.\n- Para a leitura cruzada e nuançada (postura das operadoras, implicações finas), ligue a IA (Opus 4.8).",
+  "texto": "## Panorama do dia\n898 assuntos no radar, 36 de alta relevância. Tópicos em alta: Petrobras, Búzios, Tupi, Prio, Atapu, Galp. Em baixa: Brava Energia, Bacia de Pelotas, Yinson.\n\n## Leitura por operadora\n- Acompanhe as notícias de Petrobras e IOCs nas categorias específicas abaixo (a leitura fina exige a IA, ainda não ligada).\n\n## Oportunidades para serviços subsea\n- **SURF** (9 assunto(s)): instalação submarina (dutos, risers, umbilicais).\n- **FIDs e PADs** (7 assunto(s)): decisões de investimento — janelas de contratação.\n- **Bids e Licitações** (36 assunto(s)): leilões/licitações — pipeline de novos blocos.\n- **Descomissionamento** (4 assunto(s)): remoção de dutos e abandono de poços.\n- **Perfuração e Poços** (11 assunto(s)): campanhas de perfuração — demanda por sondas/embarcações.\n- **Descobertas** (7 assunto(s)): novas acumulações — desenvolvimento futuro.\n\n## Sinais de atenção\n- Categoria regulatória/opinião: 18 assunto(s) — fique de olho em mudanças de regra.\n- Para a leitura cruzada e nuançada (postura das operadoras, implicações finas), ligue a IA (Opus 4.8).",
   "fonte": "Automática por regras (IA não configurada)",
-  "gerado_em": "2026-12-02T12:19:37.093112+00:00"
+  "gerado_em": "2026-12-03T16:23:05.374304+00:00"
  },
  "companhias": [
   {
@@ -229,7 +229,7 @@
    "fonte": "Automática por regras (IA não configurada)",
    "gerado_em": "2026-11-21T20:28:50.316849+00:00",
    "com_release": false,
-   "n_noticias": 11
+   "n_noticias": 12
   },
   {
    "id": "totalenergies",
@@ -389,7 +389,7 @@
    "fonte": "Automática por regras (IA não configurada)",
    "gerado_em": "2026-11-04T20:48:52.504363+00:00",
    "com_release": false,
-   "n_noticias": 1
+   "n_noticias": 3
   },
   {
    "id": "ocyan",
@@ -429,7 +429,7 @@
    "fonte": "Automática por regras (IA não configurada)",
    "gerado_em": "2026-11-21T20:28:52.830806+00:00",
    "com_release": false,
-   "n_noticias": 2
+   "n_noticias": 3
   }
  ],
  "mensal": {
@@ -456,133 +456,133 @@
  },
  "series": {
   "semanas": [
-   "14/10",
-   "21/10",
-   "28/10",
-   "04/11",
-   "11/11",
-   "18/11",
-   "25/11",
-   "02/12"
+   "15/10",
+   "22/10",
+   "29/10",
+   "05/11",
+   "12/11",
+   "19/11",
+   "26/11",
+   "03/12"
   ],
   "total": [
    0,
-   81,
-   146,
-   365,
-   226,
-   187,
-   217,
-   253
+   68,
+   209,
+   330,
+   223,
+   175,
+   224,
+   258
   ],
   "categorias": {
    "Operadoras e IOCs": [
     0,
-    64,
-    87,
-    231,
-    150,
-    109,
-    124,
+    48,
+    134,
+    204,
+    143,
+    99,
+    136,
     170
    ],
    "Prospectos e Investimentos": [
     0,
     2,
-    8,
-    14,
-    13,
-    22,
-    35,
-    12
+    11,
+    12,
+    16,
+    23,
+    34,
+    8
    ],
    "Descobertas": [
     0,
-    1,
-    13,
-    65,
-    2,
-    5,
-    4,
-    0
-   ],
-   "Novas Tecnologias": [
     0,
+    24,
+    57,
+    2,
+    3,
     4,
-    13,
-    15,
-    10,
-    15,
-    10,
-    13
+    1
    ],
    "Bids e Licitações": [
     0,
-    3,
-    10,
-    14,
-    9,
+    4,
     11,
-    10,
-    17
+    12,
+    11,
+    14,
+    5,
+    23
+   ],
+   "Novas Tecnologias": [
+    0,
+    6,
+    11,
+    14,
+    12,
+    16,
+    9,
+    12
    ],
    "Contratos e Concorrentes": [
     0,
-    1,
+    5,
+    5,
+    9,
     7,
-    8,
-    10,
-    5,
-    5,
-    5
+    7,
+    3,
+    6
    ]
   }
  },
  "grupos": [
   {
-   "id": "c4519aeb3e81e9a3",
-   "title": "A PETROBRÁS ADIA O ACOSTAMENTO DA P-35 NO ESTALEIRO INHAÚMA E SE PREPARA PARA RECEBER A PLATAFORMA P-82 QUE SAIU DE CINGAPURA EM DIREÇÃO AO BRASIL",
+   "id": "a0771f0054c85227",
+   "title": "BRASIL SOBE DE PATAMAR NA PRODUÇÃO DE ÓLEO EQUIVALENTE AO CHEGAR NA MARCA DE 6,120 MILHÕES DE BARRRIS POR DIA EM SETEMBRO",
    "summary": "- Petrobras instala completação elétrica inédita em águas ultraprofundas de Búzios e mira até 10 poços antes de levar sistema a Sépia, Atapu e Mero - China perfura poço de 5.770 metros no fundo do mar, encontra gás em rochas vulcânicas e registra vazão de 800 mil m³ por dia em teste - Após encontrar petróleo e indícios de gás a 3 mil metros, TotalEnergies ganha prazo até novembro de 2027 em bloco offshore arrematado por R$ 4 bilhões - ExxonMobil aprova US$ 12,5 bilhões para instalar plataforma gigante na Guiana, perfurar 45 poços e produzir 250 mil barris de condensado por dia O programa inclui novos poços produtores e estruturas de injeção que ajudam a preservar o desempenho dos campos. - Após pesquisa com mais de 7 mil horas de gravações na Bacia de Santos, Marinha prevê produção nacional de sistema acústico submarino em parceria com a OceanPact Tech, além de novos veículos autônomos - Intermoor e Navvik firmam aliança para disputar contratos offshore no Brasil com engenharia submarina e navios de ancoragem de até 259 toneladas de força de tração - Foresea acumula US$ 1,7 bilhão em contratos de perfuração offshore, mantém cinco sondas próprias contratadas pela Petrobras até 2027 e amplia operações com cinco unidades da PRIO - Japonesa MODEC conclui quase um mês antes do prazo o casco de gigantesco navio-plataforma da Shell que poderá produzir 120 mil barris de petróleo por dia no pré-sal brasileiro O campo de Mero, na Bacia de Santos, foi responsável por 180,72 mil barris diários, o equivalente a 69% da parcela federal especificamente no regime de partilha. - China perfura poço de 5.770 metros no fundo do mar, encontra gás em rochas vulcânicas e registra vazão de 800 mil m³ por dia em teste - Após encontrar petróleo e indícios de gás a 3 mil metros, TotalEnergies ganha prazo até novembro de 2027 em bloco offshore arrematado por R$ 4 bilhões - Maior petroleira independente do Brasil planeja perfurar ao menos 8 poços offshore em 2027 para sustentar produção no litoral do Rio - ExxonMobil aprova US$ 12,5 bilhões para instalar plataforma gigante na Guiana, perfurar 45 poços e produzir 250 mil barris de condensado por dia Segundo informações publicadas pela Brasil Energia, a tecnologia, chamada PACI-e, deverá ser aplicada inicialmente em até dez poços de Búzios, antes de uma expansão planejada para os campos de Sépia, Atapu e Mero.",
    "detalhes": {
     "valores": [
+     "US$ 3,3 bilhões",
+     "US$ 22 bilhões",
      "US$ 10 bi",
      "R$ 15,6 bilhões",
      "R$ 121,04",
-     "R$ 8 bilhões",
-     "R$ 650 milhões",
-     "R$ 50 mi"
+     "R$ 8 bilhões"
     ],
     "producao": [
+     "230 mil barris",
      "60 mil barris",
      "150 mil barris",
      "400 mil barris",
      "500 mil barris",
-     "120 mil barris",
-     "291 mil barris"
+     "120 mil barris"
     ],
     "percentual": [
+     "60%",
      "40%",
      "30%",
      "70%",
      "35%",
-     "80%",
-     "20%"
+     "80%"
     ],
     "profundidade": [
+     "2 mil metros",
+     "2,1 mil metros",
+     "24 km",
      "3 mil metros de profundidade",
      "205 metros",
-     "120 metros",
-     "96 metros",
-     "150 metros",
-     "900 metros de profundidade"
+     "120 metros"
     ],
     "datas": [
-     "2031",
-     "novembro de 2026",
-     "dezembro",
-     "2026",
+     "abril de 2024",
      "2027",
-     "janeiro de 2027"
+     "2031",
+     "2028",
+     "Janeiro",
+     "2024"
     ]
    },
    "category": "FIDs e PADs",
@@ -605,14 +605,12 @@
      "Tupi"
     ],
     "operadoras": [
-     "BP",
      "Brava Energia",
      "CNOOC",
      "Chevron",
      "Equinor",
      "ExxonMobil",
      "Galp",
-     "Karoon",
      "Petrobras",
      "Prio",
      "QatarEnergy",
@@ -623,19 +621,74 @@
     "servicos": [
      "Modec",
      "SBM Offshore",
-     "Seatrium",
-     "TechnipFMC"
+     "Seatrium"
     ]
    },
-   "published": "2026-12-01T15:02:51+00:00",
-   "n_sources": 178,
+   "published": "2026-12-02T21:00:37+00:00",
+   "n_sources": 174,
    "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/petrobras-iniciou-a-perfuracao-do-poco-mae-de-ouro-na-bacia-potiguar",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T21:00:37+00:00",
+     "link_real": "https://petronoticias.com.br/petrobras-iniciou-a-perfuracao-do-poco-mae-de-ouro-na-bacia-potiguar/"
+    },
+    {
+     "name": "Petronotícias",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLTZaZTdIV2U2X0lmQXYwS3h2ZHcxZHZFdWs1MkNmZk1sa3NTREZ3SGVwc0N0d3ZyMTQ4cG1sWE9oY3k2MWsxQW50dWxHdlNpXzVuNXl3SjJ0UXJJM2JSU2RjTUtRdHlzcE5LazBIaXF0dE40ZFpHcWtFTl9ubGFPMXNybjBabjJEV0EtS0FBTUFYTTJpcE10MWxkWE51ejA?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T21:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/cidade-que-virou-base-da-petrobras-em-aguas-profundas-tem-us-22-bilhoes-em-investimentos-previstos-pela-estatal-ate-2028-btl96-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:22:07+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/cidade-que-virou-base-da-petrobras-em-aguas-profundas-tem-us-22-bilhoes-em-investimentos-previstos-pela-estatal-ate-2028-btl96-mhbb01"
+    },
+    {
+     "name": "Diário do Estado",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWHBuQ2F0UFZ1SF9vRVNMV3B2ZXVEX3RTZ1UtemMtVktfUXVsQV94aXViNy1ySGZEdGk5aWs0MGJUbjFYM0d6RE5DYmsySDBsRV83S3FDZXhMaGdUTzBGMHVxbUFFTFFCeVVUQUpJRDhBbGc4Z0lVOGR3MGdtTE1GOEJjc2ZMdGNMMnhjbzU5ZlhheWpqSk5McQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T19:55:27+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Brasil 247",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSV9UUHlKSV91aWw0S25NSE41c2tQdUNVSWdLY3VTYzYwRGROWGRVX2dQLTNfWi1heGhFOTEyY015a25jcWZkbTBPRVdBYWRVTXJVR3NsNDg4NlBNVE1iNzRnOFFPLWR4clAxaEpzVWZtUEd3UjB3YzdHNWlFTWVFbGNtNXN5ZXJLUnpJOVBTX2xYYUVleEpnc21EYTZKT0U5dHJyOS1WdjVnZlkxdHc?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T19:15:06+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Agência iNFRA",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDFVX2gxa0hoWWtpRmJtYkkySkVZQ00zb3ZMMDByYmdKam5HZVlQLTV3UUNUSDlnUEtqZ3lCTjJBRWc2bi1jeW5zbTY0T0xla0NDakZFVi1QR3BqNnBYQU11bG4zTGNLb0FyR21zdUZhQ1NsVGN4Vkt5UGFUU0pXd2cwTEl6YWpfX1FUVzFGak1HT21lOWR5WDdEbUljZmRj?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T17:47:31+00:00",
+     "link_real": null
+    },
     {
      "name": "Jornal de Brasília",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZV80SVkyQ0FmWmgxQXQyLWFBZ0ZIcE9FM3RFSWRuZzlVSHYtUkIxWUlTb2xMb0JfN29sOTM1RjNmMkFGMVhNVUJldVN6NUVIdkltRTNRN3VrSEx2S1ZQeDJBaURzX0lzem14WmwzOGdJZlhuZjdRTVZ6Q2xBem45NngwTjRIYXVCVnFHM01VLWM4NHVPR2xUbm5GNnFfb1BsblRGbVNyZTUyeURTVXJpQmx3WlpDMGNyN2JjYmd3aThMdw?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-12-01T15:02:51+00:00",
+     "link_real": null
+    },
+    {
+     "name": "NovaCana",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONndCaFBtZklLeEQ1eUN0VDRHZ01Ra3hJeFFFOVM2bkkxc2d5Ti1fbVdIQWwxdVFDTHJjcll5ajJNNkF5QWRKUkNHdkcwckN0cHFpTEt5dzVXd0R6OTRUbDJYUE9jd2VYRFZ4TmtpN0w0ckdKcDBCNkFpLVF4Tmh0bTJ5Z1dTamdaM1BFaTAwQzRTUnhkQ0l4U2xiY1pVUTQ4d2ZCMV9PczZab0I2bkhZVFdKbW5FQkpaQ2V3?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-01T11:38:11+00:00",
      "link_real": null
     },
     {
@@ -679,11 +732,27 @@
      "link_real": null
     },
     {
+     "name": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLURya1ZGdVc5eTFQVGdDeXVuYVpmUUFhY3N0VFJ5NlJqZl9iY3FtU0JCTEVkbVJnb2xtMVlmSTY5enpsR3JqVUhBY3ZKWWtQRzQ4dzMyeHdwSXpzZ2VOQWNoaDhuLS1PUTlSd1Y1cGJUR1ZRd0x1S2Q3RWVaejFxNHBvX244d2Z2SFZORU5IVE5EZm1Dem9rTUlTbGhNV0lLX09CUnlFRjZKdk1Rb2ZaWjNEbURTTVFVM0NJWFE0YU1DMmNqXy1feUxMZFdOQzJ0a2lzTkk3RU5Sb3RlV085WHJrckQySXVWWFHSAeoBQVVfeXFMUC1EcmtWRnVXOXkxUFRnQ3l1bmFaZlFBYWNzdFRSeTZSamZfYmNxbVNCQkxFZG1SZ29sbTFZZkk2OXp6bEdyalVIQWN2SllrUEc0OHczMnh3cEl6c2dlTkFjaGg4bi0tT1E5UndWNXBiVEdWUXdMdUtkN0VlWnoxcTRwb19uOHdmdkhWTkVOSFRORGZtQ3pva01JU2xoTVdJS19PQlJ5RUY2SnZNUW9mWlozRG1EU01RVTNDSVhRNGFNQzJjal8tX3lMTGRXTkMydGtpc05JN0VOUm90ZVdPOVhya3JEMkl1VlhR?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-30T23:40:49+00:00",
+     "link_real": null
+    },
+    {
      "name": "UOL Notícias",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaFZrS3FXNmZvUmJ0Q0VhZE53Q0kycHAwdWoyN2liSFBwcEhTSlZmdnpMSmtCNUpJV2x6Zjdrb3BzNlpxTTFCdWdqMGZnUEZpS1l6WXUxUU5JUnAzZ1pmVE96bm1HMHB4Z1FNcEVKZy1kcERuZUExVG9XOTF4ZU80bEhsQ0xTZXpqVE9uVTFKcFEteE9kam1mWVFENzdaUndWMkVQMDEwNGFEaWhmNkt1ZGg2VU1QaWt4TW9yTW1fOE1pYVNOQ0xVNUcxSFhUb3VWQm9vM1hjcXFadS1PRmtVM3J3SlFRcG8t?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-11-30T23:23:57+00:00",
+     "link_real": null
+    },
+    {
+     "name": "XP Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkJWYUZtdkdjR3N4S2J0RWtodlU5R29td25IRHZvNW5sUld0NEdzVUZfRlBYQXpwOE9fdmI4YnZXNGRZRzN6NU9raG95X1FkcVhaMG1iZkU4MFd1b3Z4b0VjZmRzMHkzNmRTQUo3UXQ1Q1VZR3JsNnV3YlNwZzFsUDRkaV9nMjJFQ014Q2tER2dnLTlId2NYMEF2REtMVF9FTlZoWXRONmV2RXNFWUJn?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-30T20:54:35+00:00",
      "link_real": null
     },
     {
@@ -1423,14 +1492,6 @@
      "link_real": null
     },
     {
-     "name": "Poder360",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFlmWUxUZDdXNy16b1R3Z1hmOTJkU19jM1lYZ3F3RmxzRjMyR2hXTXc0OFZNY0tNZmltVXpBaHczV3NSV1V4ckNKNTJzcDI0SllDdE1tOGZBQksya0NtSV9zV0xHSlhqVFQ1dTVqUnczTjlhckgxQzJwOWtKZ1BNQlliaktJb203bWlYcTdNcVFGZEU5TjhIZFdFbGhQQmdLSEhYeU5KZWVVXzF0?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-24T00:50:34+00:00",
-     "link_real": null
-    },
-    {
      "name": "A Crítica de Campo Grande",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLU41SW81R0YtakpwYk1jV2hJRG9qVS1icEZNdW55eFQ5QmJ0ZGlkTi1MVW93LXQ5VDhFYkFicGhZTDBqTEdGT2JhMFhmVWFOZmpWRFk2X1pzaGc3UEl5bDVnTkxyaldzUGI4cmMxLXlPWnJ0cWtJX1lDMGtfaENzVHJtQXhHeS1RamlKV0dZX2lINXh1bXRTUGo5dnZRRi14dHZfTEwxRTNic3NYUlViR0l2eHpOX3NR?oc=5",
      "type": "aberta",
@@ -1540,14 +1601,6 @@
      "type": "aberta",
      "paid": false,
      "published": "2026-11-23T22:38:42+00:00",
-     "link_real": null
-    },
-    {
-     "name": "www.ativovirtual.com.br",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV1pzVjhwel96Y28zeW94ODJsTlpNZDRoR3RaZG5Zc2M2RXhfU2FkN1hsMnBmb2IzQmlTQnB3TGpZd2NzeTQ0TWVuaGltc1E0MlpVc0VNbHJCZ01BQ2x0R2pfLWtLVDJ2WWFlVGUxVlVaTTJNTDlhclZBbFVyS1UtSTF6RDVOY251V2dFYzVfUjV5bGpObnZQYzBXdWtBX2F6TTVLLVdGS0NwT1BrR3Z6eVR2OHJPanVYbTdzS0ltSHN6eW8?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-23T22:33:27+00:00",
      "link_real": null
     },
     {
@@ -1663,8 +1716,24 @@
      "link_real": null
     },
     {
+     "name": "Poder360",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFlmWUxUZDdXNy16b1R3Z1hmOTJkU19jM1lYZ3F3RmxzRjMyR2hXTXc0OFZNY0tNZmltVXpBaHczV3NSV1V4ckNKNTJzcDI0SllDdE1tOGZBQksya0NtSV9zV0xHSlhqVFQ1dTVqUnczTjlhckgxQzJwOWtKZ1BNQlliaktJb203bWlYcTdNcVFGZEU5TjhIZFdFbGhQQmdLSEhYeU5KZWVVXzF0?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-23T08:00:00+00:00",
+     "link_real": null
+    },
+    {
      "name": "agência eixos",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPakJUa2xRdmEtWEJ2LVFWUWktaHdMdWZ6M0xmRGdkSGhtXzQwbmU0RmZNQ1VfRWg4UzRkRUVmM2FTTkNpbEkyWGVRaEJqMmtESEI3cDQwOFd0Ujc4bTNURWlLS09qZmtZbTdrcE0xbEt0ay14cXdnRjRScy1wWFZzaVoyOW1xc29YVEppVm1jUG9hSGdYbzQ4QWNqVi0zZjNpTEIxVVM2eWpyOFplMHhj?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-23T08:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "InfoMoney",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnFaYjg5NzB0cUdJYlQ5ZU5mSDNteHZyMHJoeVctY3RUb0FQMHVTUGpBd0ExM05fODNMVG1lcEhhbk1KMS1xSW1TcmFCVTM3UXpISzZPRmxPNEdKaWtHWVU1MFNuYjhqNjY0QVIzZ2FIVEh4QTBGY1B2X05UOS1ZaUVheWxZZWp0S2ZWcmRBM3hka1luMHZ2TGhkVzc3MXNxY2hhUHRyUDRwUVc1TjRrUDVmSUdZT2htbmxnaVZqdzhnMWpE0gHKAUFVX3lxTFBSQ2ZwQTRuMHhjTDM5dFdCamhleGdMd0hDQURha2UtU2tlMUEtSEFJTVFHeV8tMGVtVlJaRUV6QW8za2VWUDZWdHYtU0NybzE2NjI3c2tUcTJvTGJhS21JTzIzaVZBakdSR3FSbWwtSWFNbGpEek1wVFJvZ0N4cVl6S2xCOE4zUGZnUmZpdW9sSG5NNGZEc0J1cFVDa1BLaTVGalR2SFVrejZoejNCRWJHMkxyRl9xQmtNbXJRUVVRajBUN0R6dElCVUE?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-11-23T08:00:00+00:00",
@@ -1684,6 +1753,14 @@
      "type": "aberta",
      "paid": false,
      "published": "2026-11-23T04:01:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV1pzVjhwel96Y28zeW94ODJsTlpNZDRoR3RaZG5Zc2M2RXhfU2FkN1hsMnBmb2IzQmlTQnB3TGpZd2NzeTQ0TWVuaGltc1E0MlpVc0VNbHJCZ01BQ2x0R2pfLWtLVDJ2WWFlVGUxVlVaTTJNTDlhclZBbFVyS1UtSTF6RDVOY251V2dFYzVfUjV5bGpObnZQYzBXdWtBX2F6TTVLLVdGS0NwT1BrR3Z6eVR2OHJPanVYbTdzS0ltSHN6eW8?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-23T00:30:00+00:00",
      "link_real": null
     },
     {
@@ -1903,22 +1980,6 @@
      "link_real": null
     },
     {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/bp-oferece-a-petrobras-fatia-de-descoberta-com-8-bilhoes-de-barris-de-liquidos-no-pre-sal-mas-alto-co%e2%82%82-poe-negocio-em-duvida-asaf04",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-12T21:09:58+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/bp-oferece-a-petrobras-fatia-de-descoberta-com-8-bilhoes-de-barris-de-liquidos-no-pre-sal-mas-alto-co%E2%82%82-poe-negocio-em-duvida-asaf04/"
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMjczSTBJN3ZuNWN3aF9XVDllZzA0RGlxaVVaTlFfN3NzU1FuX2dYc3NpSmlZdXVFcWdDSGV5Tzd2SXZlZmJIdC1KSkhYTll3Y2FUdzhLQlh6N2licl9qb0Fiak5hNmN0NXByMmlyQm5HLUtvUHpHMFdwSnpxUTJ1LTBfVTRxTm5XU0p4SEVtdlBoRE5SeVE0TEdZSkVMbVhQSHZqMTJlVlFNdU1pR0dfU3YzSVFIZzRPRzF1U1RCdF9OcFo1aVlaRUM2ZDJwNGpPY2VENi02RkgyYm9zRGV6Nng5RTJBS25yUDRkY1VxZkpEbDlPZXpqYlB1MkFYdjZkZGVn?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-12T21:09:00+00:00",
-     "link_real": null
-    },
-    {
      "name": "TN Petróleo",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWxvQmh6SEhEM2hpVDFoRkk4bzZ6eWZVNFZTMF82Z0YtMlAwdmQwbTRkenVRZDJ4eGFidlJ3YTBnLTBDMHhXN0R3LS1qdTZ5T0YyYzVSQXR4X3ZKWEhYREdIdGdtby1RYkx2cWpFT3l0dVAxUW1fdHhKNWdYa3BsaVhEai14bTBsZUpuT2N5Mlc1dE10dDAxekViTTcxRWFLTkFYWUxOalBjSVY5bXBaaXZMcVRFU0l5cVBNSXI3MmJtTUpXd3BBTFhTSWI5R3My?oc=5",
      "type": "aberta",
@@ -1933,14 +1994,6 @@
      "paid": false,
      "published": "2026-11-12T08:00:29+00:00",
      "link_real": "https://petronoticias.com.br/apos-adquirir-novos-blocos-petrobras-reforca-aposta-em-voltar-a-produzir-1-milhao-de-barris-por-dia-na-bacia-de-campos/"
-    },
-    {
-     "name": "BPMoney",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajdKakx2NXIteTlPa19yQU9wVzFRWUJERDlrTU9adlFPRHJnVFZKWXlISnNVeFV6MTNUUldkMDM1TlZERThoeDZMQ29RREN3MDRTRk9uYVpLNVFQRDVGVEJWaGs1ZGhjVGVWamtBSkVxMDJ5dFo1Q3FlSXctT2NlZ2JIUXhicWI2Q3h4NzFJMA?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-12T08:00:00+00:00",
-     "link_real": null
     },
     {
      "name": "O Dia",
@@ -2143,14 +2196,6 @@
      "link_real": null
     },
     {
-     "name": "TrendsCE",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbEk2QzRiQVlRR2xDMHhGN1lxZkUyNkFzMERiZGNSVUVKQ19CT0RiOFhXYWw4Um9oVm5Cb0Z3Sl9FTDFnazc2MmZWeWxCa3lxX05kR0RITW9VQ1E4aHZ3bHkzZmQ4Q3YwcmN2MnBLUTAwQWlOUkVtSFUwdFFWWnpSemZWTlhnSG42Z19taktLdVFEd2NRZk4tNWJDMnVFSkM2NTlvcVpvZFQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-10T14:15:23+00:00",
-     "link_real": null
-    },
-    {
      "name": "Jornal de Brasília",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN2NTSTFKN0ZVUFByWEV4ZGRoYU04SGdoUmZQM2lSYVY0WWNOczVhc2x0eVVCNjF5ZVpUanM3VTdYUGZ6eF9nWnk0bEJSYV9tcHY0NkdzblJXVnM2VGFWa1Y5d1BKRWFKa0ZVdm9pSU1jdDJrSzJGTlZPUXF5MzRqM0FldDdJeS1hZzE4UkdsWkUzMXZFX1oxaEJQbER4RWRXcEZPRU9tX2k1c3N3Qnc0Q1NMSW5fQW1NS1c5ZEt5Q1l1b09EZ01IOGdqcEpuTEphZU51bQ?oc=5",
      "type": "aberta",
@@ -2180,6 +2225,14 @@
      "type": "aberta",
      "paid": false,
      "published": "2026-11-10T13:37:41+00:00",
+     "link_real": null
+    },
+    {
+     "name": "TrendsCE",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbEk2QzRiQVlRR2xDMHhGN1lxZkUyNkFzMERiZGNSVUVKQ19CT0RiOFhXYWw4Um9oVm5Cb0Z3Sl9FTDFnazc2MmZWeWxCa3lxX05kR0RITW9VQ1E4aHZ3bHkzZmQ4Q3YwcmN2MnBLUTAwQWlOUkVtSFUwdFFWWnpSemZWTlhnSG42Z19taktLdVFEd2NRZk4tNWJDMnVFSkM2NTlvcVpvZFQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-10T08:00:00+00:00",
      "link_real": null
     },
     {
@@ -2935,14 +2988,6 @@
      "link_real": null
     },
     {
-     "name": "Diário da Guanabara",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS1F1QVp3NGZfUnVwcjFOeEY1WHM4X0xBYUp4dHFoMGg4Q3NkamNEQmNOQ0RyaVJ0TFlaT1htY3R1WEtrMDFOOUw0Zmhobjc2a1M3VUE4U0tZNGNMeS1obi0zbUk3NXpKT0JySXJ5SVBzY1RRNWpGY2xEaHA4ZUYyZVBpTHhSUmxkRWhFT29KdjRydGZTalRhU2dXcWpsblk4YzhEdHBDWVJ5UlBhZnB0RzZZbEJvWU9UUmc?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-01T04:41:07+00:00",
-     "link_real": null
-    },
-    {
      "name": "CPG Click Petróleo e Gás",
      "link": "https://clickpetroleoegas.com.br/petroleira-chinesa-cnooc-ativa-9-projetos-faz-5-descobertas-e-bate-recorde-de-5937-milhoes-de-barris-equivalentes-com-ajuda-do-brasil-asaf04",
      "type": "aberta",
@@ -2956,22 +3001,6 @@
      "type": "aberta",
      "paid": false,
      "published": "2026-11-01T02:33:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/bp-preve-enviar-navio-sonda-para-avaliar-descoberta-no-pre-sal-brasileiro-ainda-em-2026-e-estuda-producao-antecipada-asaf04",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-01T01:42:43+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/bp-preve-enviar-navio-sonda-para-avaliar-descoberta-no-pre-sal-brasileiro-ainda-em-2026-e-estuda-producao-antecipada-asaf04"
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVEtpd2k3c1pvc2VDc3NSdzk2eDlZUTFjWk5UUkRhdGhNVi0xY0EyVmFXakRHNlZNdmJZMkRIQXRuRVRucUpLTkZpNV9EeTAwSlZDRTFaSkV4Qi16dk1rSXFHbzB2V2ZiZzVvaEhKNmppeHJMczhaaTVPbXJIbjBrdnF0UmtLRld5b0laVkl4bThOYzg3R0NlZVRIQmFPbTVJMGtsWGRrQVRLRTVrSjVHSWNETU9KLVA4eFhCSF9DTmRJUndBLTZoYkJ1TmE2RjZqYnFGTTdHWlEtQ21nQncyMmppQkdHVUlSdWxFeUdB?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-01T01:42:00+00:00",
      "link_real": null
     },
     {
@@ -3199,14 +3228,6 @@
      "link_real": null
     },
     {
-     "name": "MegaWhat",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSm14dXhXVWs5QnBrYk45TE9SWkhjc2NTYWpnbm1iM04xU3RyY1lSeHVWOXVTN0xGZDBzM2FRN2dhUEliMWZRMVlhc2pwb09NNjFCNXJQT1IxUmZvUVBUMFU1dGotSmRqLTZHZTZ4MUZNQVRyVEYtb0cwUzJSOWZDNjMyZXoyTXUxYXJPZ2dfX0pPclZsWFFFQ1YtdDY1Z3FWRXhXdFN6M2ZqRG5TamtWVGxvRW9YWDlyM1IxaFBQbG5wSUU3?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-30T12:10:50+00:00",
-     "link_real": null
-    },
-    {
      "name": "NOVO Notícias",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUTN3WVVyX2o4MnhZcE1tZUREdk52T0l4Zm81c3hId3BFaFB1ZkdScURSblZwamo4RnVRcFZXSDREQ05sTjY3SFdVb2hnbjB0ckVVSWpLMXp4S0RTVThheDRZaUNFbE9KSExHTmNlQ2RzeXYzT25BRzNaX2JFV1hVeWo0d3RJYXhOUGc2c0xfX25rellkQ3RkM0drYWV5U09mTktEMkF0TnI0UDMteGlyajZmN3RXdUpl?oc=5",
      "type": "aberta",
@@ -3343,6 +3364,14 @@
      "link_real": null
     },
     {
+     "name": "MegaWhat",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSm14dXhXVWs5QnBrYk45TE9SWkhjc2NTYWpnbm1iM04xU3RyY1lSeHVWOXVTN0xGZDBzM2FRN2dhUEliMWZRMVlhc2pwb09NNjFCNXJQT1IxUmZvUVBUMFU1dGotSmRqLTZHZTZ4MUZNQVRyVEYtb0cwUzJSOWZDNjMyZXoyTXUxYXJPZ2dfX0pPclZsWFFFQ1YtdDY1Z3FWRXhXdFN6M2ZqRG5TamtWVGxvRW9YWDlyM1IxaFBQbG5wSUU3?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-30T07:00:00+00:00",
+     "link_real": null
+    },
+    {
      "name": "Agência iNFRA",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWlJb2dja1dCY2drcUhENy15ZWptWUlCWTc4bHhkb3RwMDdjU0YxdTNxRlVLNERsV1kwV250NnlmMEphYkd1c0d4NU5zaVRwYTY2cnh0MTFYcjBiaUwyVTN2RmtNTDUwRjl4TVRMZGE4R0xzNXdCYWs2SjJXbkFJUkdWeldjLUtfc2FubkV2YzVnNmNybFRaMFlTcm1fWVJQ?oc=5",
      "type": "aberta",
@@ -3393,6 +3422,14 @@
     {
      "name": "Portos e Navios",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMXhvUGpoNlJQWFVsUHNsdHFFWFZhXy1GYmMzMVJIXzlGZDlVVExCR3ZSZWxxVFhEYkZHTTlqRjEwT0RPVUlBSldsZDNDR3NFbmlUQVNzaFVHbTVLUEJITWRMYWdkUXU3OU9WcEU3T2MzZFppUVhPWmhoemNCcnpUV1M5WVc2ckJPcElFYU5sNEdGbndfSXplSTBPYWt2R1ktcGxreG1RNlZWNmJWcU5J?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-30T07:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Jornal Onze de Maio",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVlRSM0tOeUkyejk0U3lPVVVxZ3BVV05YeHg0QUlsVUNkb3RfVTdsNUZ4N2g0V1BCMGEwakFudUVEQVdSRUM5SGJnc3Rfc1laWjJmYktDa2xNaGhwUFhHOE1TaENfTmxYNDlQTG5hM0NqSE95d2R3Z3hJU21jYTluVkNiZk4tWDlfc0FGSmp4T3dZOWNoTE9rUVhGaXRXUlU?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-10-30T07:00:00+00:00",
@@ -3799,14 +3836,6 @@
      "link_real": null
     },
     {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZ1ZVc0RjSVREbWdoTWxIcTF0cHNyd1BHVmdXNDdzdEhXNXFrel9ZREZHdWNGVWN4SVpBanJhS0JJc0M4WWlVdlRIaUVTOXp6UkFUVFF6Y2VWQk9EMGM0QUZQczU0RXRuUDllZmVLdlkzcG9xd013QjRZYk5rakc4djF6T195NjlzMWt2R08wd1ZCOTl4VTRSSHVQR3oyR3BMNkFlaFdDV1dLa3ppMlpfTFR0QXRIR1l5VkhCTThxRXdaOFk1MHBNWTd1VEJhN3BDa0JsNjlVYnE2YTd1TDVPRFBzdzhnMno0cDdRYUp4WXVTbC1udlBZZHRibFZVZw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-29T02:03:00+00:00",
-     "link_real": null
-    },
-    {
      "name": "Petronotícias",
      "link": "https://petronoticias.com.br/petrobras-registra-producao-recorde-de-351-milhoes-de-barris-de-oleo-equivalente-por-dia-no-terceiro-trimestre",
      "type": "aberta",
@@ -3871,30 +3900,6 @@
      "link_real": null
     },
     {
-     "name": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRG1Jb2Q2MzFvN09xc01yYVp5U0k5enhuaWhfdk5DWWZfdVgyS1VBaUtJSDRQX1lkZnhLUXdjS0c1WUtSblJOd2NsZkd6d2V3OEY4VThLRjZzSHh1SmViYTB2cE81UWxneXRPc1ZxNUxiWjVUVjNuTEljRzRHR1gyMUQwMlVaRzU4NnlHX3M5cXRIaktOcHBic3RMUWNUR252Z2NyS2t5U1R6RGhxWWtxU1RKdzFoUUdOQlBoLTExMjVUTkt6d0FmVHZtVQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-28T19:01:36+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Valor Econômico",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRG1Jb2Q2MzFvN09xc01yYVp5U0k5enhuaWhfdk5DWWZfdVgyS1VBaUtJSDRQX1lkZnhLUXdjS0c1WUtSblJOd2NsZkd6d2V3OEY4VThLRjZzSHh1SmViYTB2cE81UWxneXRPc1ZxNUxiWjVUVjNuTEljRzRHR1gyMUQwMlVaRzU4NnlHX3M5cXRIaktOcHBic3RMUWNUR252Z2NyS2t5U1R6RGhxWWtxU1RKdzFoUUdOQlBoLTExMjVUTkt6d0FmVHZtVdIB2gFBVV95cUxPTk5jc0dyTzBuMGdpUzU1UXdmZ3pHTmFlLW8tb2hwZTM5WXg3d052WkhMRGk0ZGlvcTBIS0g1a3k4NGFtYTA4SFBFaXBvaHRMZWhRY2g2YnQ5S3RYVFJSeVJGOTB6UDVISmQyeTlHZU5feXV0VEFmaFB2Q3pRUjZJaWFPeXZFSGM1LW5rU29MSE9CekEzM2pWXzF6T0lac1llTy1mWVhSWXBWZmY4dXA2RElMdmhVdHZKdU5EUktRdXk4V19xeGllbWNsTVhvcV8zOEdtV042cFhVZw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-28T19:01:36+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcWZDVjNRQ2VvVEZUQ2pnTHFWcUNnZ2lOaV93Y2NnNDljVzFuMC13dzFIcE9GUnFfT21FcGRZNDRaQVlvRjVuaV9nZy10WUtVblJqTFdnZWVJR3o1bW5qbkVYNzIwSTZ3QTF5dkU1MGNtWnRxNVBkUHp0d211Tl9ZUzRoNG1nZTZER1JDd1R3Y3NJUy1pdVRza3FtU1ZJeFVqR2xwZjJDTkVNRFFXc3FVTGc1bkh0dTh4MnY4Q1NHQTJ5WkNXb0g0Z2FDYTBNdGM?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-28T18:03:00+00:00",
-     "link_real": null
-    },
-    {
      "name": "Jornal de Brasília",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVGhJdTVDWVRhSlVKVDdnbmRiMEFNbzFfRm9XWGJJTEVXYTVuZWZPZ2pXaHBfRG5wV2RhVE1NbVJ1YTFaTFhub1pUTWR3emdhS3RHN3hlbXNDMzZOV09wZklKeGxlc0tuWW1fRk9zQnBKQ0ZabHRsdlJhT3JvSlhpcGNkUldxTEpBNnhDNmg4VXoteUYtcXlLblB3TDdFWEJ4clhBTmJfV25Cc0M2ZGZtZElvTXhkTXltRUtQcnBKcEZFNEp2OXJpdi1ZZHE?oc=5",
      "type": "aberta",
@@ -3921,14 +3926,6 @@
     {
      "name": "EuQueroInvestir",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QUW9ldFZybnZoY3VQTWdXVXVKTFlCTVo0cGM1anBqTjc5NkVTaXdmMUoyWGRqOUpwMEQ2dDJWNl80ajloSkpEVE9ienpjVF9fR0VHaHhHUXE2ZEdmWGZTRkROY3ZXb3Z1N0JHZXdGYkM0dDBCYzhv?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-28T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Folha de S.Paulo",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2ZCRE1DNUd4dm5UU3VEdkJ3RlBBVnB4RnlLdXpYaU9kZERtem1jLVV5S3BMaGp1Ymo4Zl9LODNRcjlza2R3QTJxMHg4UjJnX0VfbThJNHdLOGlETjdacHJUNjhqQVo0N1AzOGRhVWdXQVBPenFpaC1OZmJtZnE2RWVvdUNaOHdiU3VLejZPbHJ1aTB4bGU1enlOS0ZfTE5BNUpqZTg4ckhHRlEwd2I1eEVwSUpVMUNEcmxEYkw1WWFnVlgy?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-10-28T07:00:00+00:00",
@@ -3967,22 +3964,6 @@
      "link_real": null
     },
     {
-     "name": "UOL Economia",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUzN3anZpMkpEODBQMFctODFkVW52Yml1WVgzRFRfYzRIU1JOdjJ0QUUtOTdQbmp3VHl6YnBfZnQxY0gtbW5obGdUWUIyV2ZCNlVjN0pwV3ZLQjJjWmhaN3g3SG5hbGNJemhkbkhseHJKeTUyc0FxMjJJbVBKS1JJZUZoZUZHemo0S3h5SGNHRGVNYkg5OUFYVkhseElJQ1VaaV9Sb2NIbkx0dm1xNWQ3N3ZhdXdtT1FLMG82aUVhTHlkVW9rTnJ2MUdOVkROcDFHLXROWQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-28T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Terra",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbEdNcS1aSVgxdFZoNmw5Sm9xNl9xUVg3M0pFWlhZS3VILURLeVBKLWFsNGpCMGlxOTNTX2FzOGN5ZzA3RlZtbnRiQWp0R0VtQ3A3dk95bVNNVVNScGFmdWJCNW1yV0dPRUNTQU9XY013Rm9PR0twQnpyRG5yYllBVHpCNWw4el91XzBmVFljM1FKRlpDbldUaURac1B6bGJqMDZoYmMzLWJRbDJQR2hKLTdYRXlOZXlrXzJpSlpzZVhFZEpxTGYyVlhnMHBvQnR5SjVFOFVqRnVyMjEybDBiS2Zrc2dQSDJ3dlE?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-28T07:00:00+00:00",
-     "link_real": null
-    },
-    {
      "name": "Estadão",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbEtyVWRJQ3RUZDRKVXFsakdjSXdEOHBTN3RqcEtlSmFYdC1ycHpxREMzc29xZzVwd3dNcXlLYXdkaE9aVThIU3d5ZU0yRDQ0cXBiQjNqTll0ZHZaUkJLZEh4MGdGalBLUTVrLTZfeUE2cHoxRUxTYjVEaVk5T0VVZFducEcxMFlLLUFrSFBVMzB0aG8xSXZ3ZGxqYXhYemQwNm5ycUZFYnlWdWtMUjR2bHFPQ3gxajVXSXQtQmRuaDNveG1NSlFrS0FuUVA3QUU?oc=5",
      "type": "aberta",
@@ -3997,22 +3978,6 @@
      "paid": false,
      "published": "2026-10-27T16:00:46+00:00",
      "link_real": "https://petronoticias.com.br/ppsa-realizara-novo-leilao-spot-com-oferta-de-45-milhoes-de-barris-de-petroleo-de-buzios/"
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/grande-empresa-chinesa-cooec-mira-primeiro-contrato-de-fpso-no-brasil-em-2027-apos-disputar-projeto-bilionario-da-petrobras-para-produzir-120-mil-barris-de-petroleo-por-dia-rpc95",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-27T12:47:26+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/grande-empresa-chinesa-cooec-mira-primeiro-contrato-de-fpso-no-brasil-em-2027-apos-disputar-projeto-bilionario-da-petrobras-para-produzir-120-mil-barris-de-petroleo-por-dia-rpc95"
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPUnVmYXlubUZtRXdVak9tWDgtakdHZ2JfZlFoWHp0aTBvSG40TzlzYXp5SmVGa1BqVXUtWUFsQktKbFZLaU8tUDd6TmZSOF9kUVlUYU5TVFgwVUw5a3ROX3ZlNjBmckk1ZkdRbl9YRjlWWVNFYUdCMTVESENZQTc3YWpVWmh5dEx1SWhZTzRqMFRtVVVrbEY0M0dQaHVwSlprZVhWWFZvOXlrLXVYNjhqSnlmVnhQQlk0dC1LV2FKNTNGVlF0NE5tckJVbXgtYWp5OWFFS0Y3SE96V2ZwRnNzNlBLcm9fTmR6NnFZR2tTT0JGZVVuVW9hZ3dtR2x5S1pMRzVndmFYRW5veElEZkNHSklzUjVTd2JENHRXQm9wV0pWWlExQ1FBREY1VjA3bkhua1BhdkZ6UQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-27T12:47:00+00:00",
-     "link_real": null
     },
     {
      "name": "Jornal de Brasília",
@@ -4079,38 +4044,6 @@
      "link_real": null
     },
     {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/petroleira-australiana-firma-acordo-com-gigante-submarina-para-desenvolver-campo-no-brasil-com-potencial-de-produzir-30-mil-barris-de-petroleo-por-dia-vml97",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-23T14:38:59+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/petroleira-australiana-firma-acordo-com-gigante-submarina-para-desenvolver-campo-no-brasil-com-potencial-de-produzir-30-mil-barris-de-petroleo-por-dia-vml97"
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/descoberta-de-petroleo-no-pre-sal-pode-mobilizar-ate-quatro-plataformas-gigantes-e-abrir-nova-frente-de-producao-offshore-para-a-bp-no-brasil-vml97",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-23T13:56:24+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/descoberta-de-petroleo-no-pre-sal-pode-mobilizar-ate-quatro-plataformas-gigantes-e-abrir-nova-frente-de-producao-offshore-para-a-bp-no-brasil-vml97"
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeVYyWUhLQTQwLWRQcmxrVENGODBNV2xsZG5zbC1MV3E0U2c4dk1qaHdIWG1Wci1mMU5JcGQtSnF5NDdyTDNFZlFzcWdUM1J1VElpRlgzbDVwUG9TdUJ0RXdEQ3RiRm5kTDBVdDgxVDlBWnRWamwtb0R4aUF6YklULWNZZ3ZWLUtwTEU4YnQ5enlzVzVlcGc3UkNPcXEtQUs5UjZqX3FSa2p0SGNqaGY5OS1qNkhwX0kzNXJJTkVUaFpyMjkyNmFaRmk5VEVkSHdYUXJHXzdsUkczNEhhTG1xUGpESC1QSzhQcUJJZHpseXljZXBkQkxrSW5UUUtIejRjTHVQNzZWbURwRGNnWFE?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-23T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOaW1vblJTQUZyTnRDU1p1YTJzNE1JV1hQb0Z0bUNnTU9XRndNR0oxTXVXTWNEYWZBVHRtWXZhTG9Fb3JoTDlXUXdmMW5PMDNaWkwwUzZGd3ROMlVob2NQN0VldVJjS29Eb1Jwbkk0U2E3NG40T2x4Z3NJZHhOUEpIU01yUkl4QmlvY053MHVKUUVFd1EtQm1NNkVQZzdMTFBjLXlZNHJkRkxMbmdndW1xUktNS1dqeXBBTzlnSDFYY0VjcEFycnhoNDBHdnpiYjMwLW43WDZidm1GeEtnOTdialpWRXhsYXY2TENFNnJXUGVwbjV5QktheUpCMUlKaGpwQUpYYzJXaVNFdUtFZ3RGVExwaVFadXBRV2c?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-23T07:00:00+00:00",
-     "link_real": null
-    },
-    {
      "name": "G1",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT2ctU2pqbnJxRHpjU2lQNC12TVBaT1prNlFGemNmeWVrRTdNSmR4ZnhBMVpEbFdrSWZWcGhfOXI4NWlaWmR4Z1MzLVFsRFViUkhKdVAzeU1FaUZ5MXNycEdRa2ptXzB0aklUTGR4RWRiVUgtWWVJdC13Mlc0OC12QV81bkJqT0l1UUUwY3Q3dGs5b1NxMW41aVIxVnptUUU4c2tJZEhxNGM1WEMwU3NhSEVOUTM0VFRMejJFb19WUkZSdlNTby00ZkU5OTZuMW5XckI3SUhLdVY5SE9QOXZETXMtVFJIX1FUNzVF0gH6AUFVX3lxTE1zRmFaUVFVYzZSa01WS0RjRDN4QXV5OEUwY0dzZ2M2OGxiYXd0WXNrLTRtWUl0X3JRWmZYbkZmVFp5SmFtbFVQUjBjZ1JPaGJFb0hZSFN2djdMQlVVUWd0T3hYS09CX3Q2MnZWYWJGZ250RXgxYjMxRnR2THhHSVYyWXJOcF9WVjJHdjd2RG9iVUN3XzdfSmJzRVZSSm00SlVvc2cxNHN1TVMxM19JRUszOExTRTBFMExQNW9MWkJJRy1sQ1c3eFUxYzY1Tm11cHdxcnMtbEpKbTU5ZTl2ZHRUSDNweEo2TkxqWGY0bk1TVnFsUlRVVVY1UXc?oc=5",
      "type": "aberta",
@@ -4127,67 +4060,11 @@
      "link_real": "https://petronoticias.com.br/apagao-de-profissionais-acende-alerta-e-leva-a-industria-a-investir-em-formacao-propria/"
     },
     {
-     "name": "Agência iNFRA",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVdOZWgxSG1YTlN1MlFJWm1KRUFYUDFlZ0ppc2xxM1VlcUdIY1ZmUG8ydjNZdmFQQkFGT2ZBZzZYeEVtdDM4MmIyekEzZWpQWnRRMmU3elM5bV9Wbjh4SFJlT2U5Q293aHBDYzF6THdrSEY3NHBKZFNheTNYcEVEWXRVcEZDZFVydE91SWdxXzltb1VNb05rWThkWQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-21T18:25:33+00:00",
-     "link_real": null
-    },
-    {
      "name": "Portal Amazônia",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tMUhNcXc1UHNMdHhtcVNXTk5pYUlaQ3BGTUs5aTVwNFVOY3U0QzBLQnduQ0dPaWszOElqRDZkcjEzb1pCWXJBRkMzbjIyeXh1MUpiTExpVnQwRkd3RUJIWVJIY2tRTmNmU2ZIeFBkZlRVQmE5?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-10-21T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "TN Petróleo",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWVDYySmo3b2lyZVV4aWo4VGVraGJCV0ZZQmtHY0I4ZTVlcmlxaVBqclB6bHFRbE5NOUd4X3ZVQ1VMb2JkdGlUNDVvWjFabzhOSTV3OEw3YXRVTWltTnNSWDk4eGpDcHA0aE04R25zSkVoZVhYZkxV?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-20T12:11:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Defesa em Foco",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnc2d0wwM2w2cmVWaEdNa0h2MWhHR2tDUkNGUURabnBKQ0R5dGtiMWdJejA2LWl0cHpTa1dGYTJSY1g4RlJMWkNTMTFvY1lXQ0hkV0hHU3BXVVFSWXZiTHpWOHRjV2tQakc2aEdGdWRyUE11R0RPUkx5UTZlZWFwNlhWLVdCV3lnY1ZDdHh2Mi05elVmUEUzd05iVkpkNklpMHc?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-20T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Mix Vale",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQVJ3VHp1azlrUmdoVnR4Tzc0ZVk5ZThWUS1MMDRVZWw3VUE1VEo4RFBhYUY1WFBoaVRyWG55eGt1QmFrb2FKM20tbEw0V01ILTAzQ184UHAxN0lTSzMyY2lhTE51VXU3WkhTeDJmYnhGTjlvZWdVaVl2b0M4NGJ6ay1ScVprZ0x2cFJXQm5uQzZuWlJ3dENGTjZYRS1GSmE00gGmAUFVX3lxTE1QbkUyZ1RzV1RWZmtvOWtWTjYzSjc4ZXJzSnBrZi00Z01jUi1OMFlCRFU4NVpJbF9lM0hrOHBIR2dNdlB4aHVsMUs1NVdBQ0N2VGRXVlNNUVdzeVYzT3V2Q3RVOFE5TlFCWndCdlp4RUlwak55cmVwR0Z1Z2lGWUFjVFBqVm9JRFNXbmNjZGpYNkgwX19Jbnpvam5DdnFEQVM3OTJwdUE?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-20T06:17:24+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Repórter Maceió",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUmtpcU90MVQ1UklSa21KS3JHa3NJTXBJV2RSTDM3VENLdy10ZTlybnRCNVVZU3J6Y0kxWFNvVHMwMzdVd0VNT2RKbDFQMTdKYnBENGpEMUZnTy15YW5VUE1PYkg0SERZZlAzcmtyUkE2ZW9jaGJEMHpNcEo4RExrbjBmTlVta2lYV0thZkg4WFNhSlhXM01lM3hhUTFYcTF5cC1mLUotUWFUVFFKdmRXbGI4cUVBQmhnN2pvTlhzYUFZaXJVT1lDTXkzbmU3VTNXRG5ubVZ2Y1ByUW9ndW5WWHJENF9xTWdIMjMzMi1GRTJOekk?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-20T01:25:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Cenário Energia",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEZrODI4RnVYSzl1ZjBNMVBuMDF5a1NGYTNHYmRrRGtDV3lSeXk5VDVKRmNvQUh5LWs5dld0NTdxTVAzaHhDWFNDVDQ0LVE4MzktVkZuSC1fZGUwVHdLT3hfa0pxbFlrZ0pKblRTRzluUXJuUFJPR096RVZKQ0NYSmdLLV9zclVqUExpN001M3Q4b0JQa1phVHpjRlBwSThWWE91cXJiRlRtZHI5N2kzQWlSaFpIQ25Pb0E?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T20:58:03+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Mix Vale",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUpSNmYzcU9FZjBPOWwzeGpKOGdCSDJXb05Da19oZ2oyWE9seFQ5MHpwN0xLaU56SFFRd29YdjlpUHg5NERQeTJPcTNsaXJFMWdrNlhsRlZ2TWNRdW5jV2h6QnlmNnRmSVpmdm1ZcVlWWnZzSElGcG5BUFQ1bDdjY2RHTGE4T3FpRXhvemNYSW5qTXlLM3dpMnZVRkw1NEwzeGlxOERXbmtiaGR5c3hHMXFoNXrSAbQBQVVfeXFMTXlKUjZmM3FPRWYwTzlsM3hqSjhnQkgyV29OQ2tfaGdqMlhPbHhUOTB6cDdMS2lOekhRUXdvWHY5aVB4OTREUHkyT3EzbGlyRTFnazZYbEZWdk1jUXVuY1doekJ5ZjZ0ZklaZnZtWXFZVlp2c0hJRnBuQVBUNWw3Y2NkR0xhOE9xaUV4b3pjWEluak15SzN3aTJ2VUZMNTRMM3hpcThEV25rYmhkeXN4RzFxaDV6?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T19:27:32+00:00",
      "link_real": null
     },
     {
@@ -4199,14 +4076,6 @@
      "link_real": null
     },
     {
-     "name": "ND Mais",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnZiZWJGeFZ3SEdaTldHMnJNMTRab0NYbVRnSk1FaVpoTWYzczA0dVI3dnJnQmFhWnR0dl9QaEVURVNVckduVko3OGxwT3U1a2E3NnVCa1lqNGtTT0l6R29lVnJlTXlBekxpaVpJQ2lkdTJIMHlid1pKY2g3U1l1WDd4RTdxOEFXenZucTBaYjVlNEU?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T19:11:21+00:00",
-     "link_real": null
-    },
-    {
      "name": "Petronotícias",
      "link": "https://petronoticias.com.br/producao-de-petroleo-da-uniao-atinge-313-mil-barris-por-dia-em-agosto",
      "type": "aberta",
@@ -4215,203 +4084,11 @@
      "link_real": "https://petronoticias.com.br/producao-de-petroleo-da-uniao-atinge-313-mil-barris-por-dia-em-agosto/"
     },
     {
-     "name": "Petronotícias",
-     "link": "https://petronoticias.com.br/a-petrobras-adia-o-acostamento-da-p-35-no-estaleiro-inhauma-e-se-prepara-para-receber-a-plataforma-p-82-que-saiu-de-cingapura-em-direcao-ao-brasil",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T18:00:48+00:00",
-     "link_real": "https://petronoticias.com.br/a-petrobras-adia-o-acostamento-da-p-35-no-estaleiro-inhauma-e-se-prepara-para-receber-a-plataforma-p-82-que-saiu-de-cingapura-em-direcao-ao-brasil/"
-    },
-    {
      "name": "Valor Econômico",
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONHpCNHp2N1ktdFBweVhpRFRNdHFZOTBHdTZHZTBYNTNUcXpQYVNCTGQxZ1p1TUxmbVZtclFBSDdpZDhsLXBwbjlzMzVlUS1MZkJCQXpkMExSOWd0LXp6ZnZ1NFB0NV81ak1YR3VaTHN4VGhvQVluVEFnYUZWaGxrZGRFbnprb0xYMUF4czU3QWpnd3g4bVRlQ2dhdHpQNFR3UXk2Zi1sQUxweWtqVkVzOEplZlZPa0lweDk1YVJ2WGVsTFIySFFGSHN5NUFUckpxNi1aSUZvbGMwc1YyWU5KdDVrbzR6cUxOTHZxTzdGRWJQakU0U3VmV3ZR0gGIAkFVX3lxTE9nLXNqMUdKSnQ0aFNmaktXSkRpVm95WVo2ZFBwYjZLOEFJV3VPdnhxNHJoLUVnNDNNV01nVnNraC1IZTNORHhzX2hFaUJwZmo3OUpjdjRPbUxwNGdqWjJkaVRRTTVNMjRUUlA0dFIyVUFKNjNFZEJWNGtiNkZaRnFDMExzR2pWUjlkenhDamFDOU80UFhKQmtwdnVWdmdVX1otb1FDb3I4SC0zeE5vdlJObmJBWWZIbzVXaWpaM01OSUhuRkFleGkzRU50SERPZk52OExETFowNmdnRlRyZjNvZlNvZS1xUTdZZXJoSTZsOWlaS19CM1dLeFpUTGVMNkY2WVlzR2UzeA?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-10-19T16:20:28+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Plantão Brasil",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kcFkyOWFMNElSRGV5aGdMT1pCekU4XzZZSkxMU0x1NVhDUGIxMm5WRVFVVUdNUWNja3hka2FxZlZVeEtHMkdoN0NqNWsweUdmNW1YWS1qanc?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T14:20:44+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFJvUjJIWVNYcGJIZ1VIclhQdDU2R2pteG93X1A0MFRkc2ZQaW1wbHQwZm1DY3BEczZVSnU5OHM5VmhodGZuaVJaWmctRlA5RkUzVnBkcTlRbV9mWE84TEQ0NG5fZGpEbTQyaVlWQjRuZ1U0V2VjSlQzUVJKcUdkcWhEelJRQTliaXBsbXcyaG9qYXNtaTZWcVZlR0h2dXlGYy1fN2otazBlcjFxeDlzbVNlbnl3bnF1N2hqWFQ5MkVTMlBuUmJkUnN3?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T14:20:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Tribuna de Petrópolis",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWk1NU3loMENXMHBXeE9HMjJCQVhNOXdWUGpKWTFhWjZVOXJrbmJCS0h3MkhYbTJ6WWhYQnpabnlkaF91M0kwWDNwVm1FcHJTWTkxNE53Zk14Y0FPbnVWMzVxYkdIa09Ia1RiazZzLVVQRFZkWjRHWHpVQU5wQWR2SHZ2dHJ6NU45NXdoR0E0SjVkZEZHemp4bFUyY0h4QUluYS1QcHNMUkhQZ1FLN2JlRHlwMDFpUlB1alhrWl95YjVJUjJEMzVLMWlHTkZ2UE9XSVB4eQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T13:03:38+00:00",
-     "link_real": null
-    },
-    {
-     "name": "BOL",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWTFIa0VpRlJGN0lYMnFIdlZ4NTNVZ3lDSTBWN3ZxbmZkUE5Db3NEOXowMjR5cTVoSmtpZ2huU1ltMWsxQTMwM3BXQXJXWHBhSjNidGFvVS11Y0lvOS1fOGZabGkwZzBDeVQ4U245S2J2YzQ3eUhpSWc3ZXJ0ZVJtaVB6VWdMRkt6SjdtUUJsQjZUNmNSVmM5YS1hUExxOU5CQUdXU3YyZkNVenptcnZLSTc4bU9DTkZFOXM4ZFppS2h5Wml4cGR1cWx4Nms5VThGel9sWEZPVUpzekd5UllWV2RR0gHiAUFVX3lxTE9ZMUhrRWlGUkY3SVgycUh2Vng1M1VneUNJMFY3dnFuZmRQTkNvc0Q5ejAyNHlxNWhKa2lnaG5TWW0xazFBMzAzcFdBcldYcGFKM2J0YW9VLXVjSW85LV84ZlpsaTBnMEN5VDhTbjlLYnZjNDd5SGlJZzdlcnRlUm1pUHpVZ0xGS3pKN21RQmxCNlQ2Y1JWYzlhLWFQTHE5TkJBR1dTdjJmQ1V6em1ydktJNzhtT0NORkU5czhkWmlLaHlaaXhwZHVxbHg2azlVOEZ6X2xYRk9VSnN6R3lSWVZXZFE?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T12:50:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "radioviramundo.com",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkhjdl85NlhRUk1NaUVxeXU0U3BrN3ZueUg0dkMycXEwX2t2Qmhjdmd1SnRkRXJuRkYtMzh2TkhFU3h6X3NlU1g4NkdUdHViNlJNUGpyZ0U4NDJfR3ZxVjFVZ2ZYVVNBTVN3QWV5T1kzMkNvYmVPRGhReEppeFhsdzE4ZGpaR1pqUU9iWFozVDAxaTJfbG5zdDFDQnprcUZwSEFqYU9DblZZQloxbEFSbjkyOU5McnEzdTJNQlpUeGdVTE8xeXVCckxlZ0NZdEk?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:56:48+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Agência Petrobras de Notícias",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV2VDZWJrWEVEYnNLNUVkN0xrbGUyQlNnWEFQcUxhcWhMWnpyTm1xQUJrZEY2MER3WFRzSWpyYXNhZnFoU1hNZERuZnZuQ090eFdKTzhKN2ZmMXRPdGVjcldfeWdoRERVcDF1YUY2eHRKaEJDRUdYbnJDaFplNjM2bmJMQkFEZnVTcmNEV19kbnZlQXR0WDJ1cndDbVpCbE1vWEJnRFQwSWhGSnVhQk9uY1gwRzJ4UQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Agência eixos",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlF0dXotRG9zdjYtU3JOb1hhVno4MkZBYlJLZlhzOHp5VE16TTQwWkFLemdSZVVYNmw5X1VneWRsRzQ3X2Q3NDh4dUk4RFV2N3JQNlUwdDlWbjZDRW5yWTFYYWM4RWdKM1R1T0o5S1owTXBsVjg0QlFFUkQ5ZVZMSjlITTd1eVI3S1hsbmlrSEdTVG9aX3pFNm9ZZGxVOURtc0J3UUhQcFc?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "UOL Economia",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbENnYjNfV2hlYmlSYnRLNHVuZjFTdW5EcGhMQXMxNjdVOTRtVGJmUGlSZnhpUTNPcDczUlQ4cVZyUUw1enhLcG4xYW5MVl9NUTlQdml4czREY1gwVGxSeHNBbkI1MXBfQXRVVkFPaXcxM1BRM2I1SHJCTmpzTTdhTVVFYk5LSUdjRlllR0twSHpUMFZGS2ZnWDhpbUR3bjlkYkRZcUdkb3BvQWpOZWtQMTFDWTZjcFMtcFItQW5CNVNxRGNqYnI2NzJhWXRCRUVyLVpfZ3MtOElNNWVpSkhWdFE4MGg3ZW55SE5wMUR3T0x5NDJP?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Brasil 247",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3VtQUVXaEc0dXVfTlc0X1Q2RDlVeHhoVmw1NjJQUHVHRENkbEtqZmpCLXVIOTY5OFl1M2Uyc01BdXUtZE9fbndEakx0SGhveDFlOGRILURJY2dnMHFId25OZEJmaDFPSFY5M0hPZ1JsYklkSHRuN2s0UHBYelV5YUxKOGFhMGRhamVyVmhhaHFOTjNBYVlLSQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "UOL Economia",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjQzdU9oVFVGTlBxWVh6cThscVdnbzB6RFNhQkxMWGJ6QlVUQ0cwX3EtNTZXQzlBQ0p4c3dKLWtManh6UUJZX0k4OVhYZU9nRm5QRmR0c2Jwd1FSUmEybUI3N1drSGtmRU8xVDI2X0E0SkNER1d3Vzd0Sjk3eHQ4MEppT2JjTjZoc3dWM09fa19abXRSdU1ILWI1N0pLYUZYUVpqaEtxcUJlMHkyb2RJSS1OZ09zR3Ita1FvZmpn?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Petronotícias",
-     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV1pwbzdKTzYzTFdMOWN4WnpvcG1qOWFzVE5xTHIzS21pS29taGh0X0U5ZVdIWE5kTXBxRzB4Wkd1dng4OHBuSDRJM3M1Q3lXQzlHVEZhNkFWRVl3Z293OUFOLTZPaU9sSHBXd3dyM2Y3anZsMnZGdGxlUF8wVmZYNDVueFlzOHBLV2o4Rk1LeHBLYnVFTEhQTnZaeDdjTTVlMGpSZVBJU1VJOHN4RFo1cVhjVFdYb1Z3MHpwMXRxeVMxalFjbVlLMWlWd3BLYmwwUFpra0JkQkthb3R0eHQ5ZkpnWEtROEdnUVY3bk9CMnV1NzIzczZLengybmxRN0dVNmxqdWdDcw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "BNamericas",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWRKb0pWZ3NPbGVPeWNrVFhzYVRySTE1THZXZGhUR251MHgtVGw0U1d4Z0FwZHZFN1Y5WEg1bW9aZHJsUktwLWdsenNpVnllUjVaYmp4aFF0LUM5dHU2dHk5OTJvd3BIN29wYUE3cl9ycE9rOTZCRTZWMXdrN2Jfb0N6TmlEN0hZVTVsNkRhSl9JQ21vcHRGRTlNM1JTVWJkamNOWl9lb2wzLTJJM3VyRE9Faw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "G1",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY0VxRWhRWEljeFFoN0EzRjNXMFFISElZUGtZdjFqVzVrTFVDRlJfWmMzelJWRzZpVFN6d0Q1NURTNmtGRGdMYkJKa2pPOHZ1Z2xYQ2hfS0FzWG11N3VVSlRaTWl2ZWpJZ3ppenZERWhqSFlQWnoxaVFvd2hmVnEyNGk0dFRic2hXME9ncFRud3J2akJzalF5ckdLemd4aHVEUlUwSmZfbk5TTVg0VVRXemNqbjlXc2h0RVNpakNlTWFka2R0cFBHN1ZmaVk4TTh4SXJwUHJWYWdFVXd5U0xrV1F6dW5XZ3Zq0gH3AUFVX3lxTE5Rem85UEdXb2I5T000MmVFQnBER1pHRHBxQTU4bnF0WEdLWDQtRFV1ODEzNGJJbzYtLXdqM2ZMeVhWTmJKNjdDMFpRMHVNd19JRXdMdTlmNl94b3h4WV9BbWpqTXp4dFlCZlJVaEdyODBWTnFQdnZneVlfMGc0MEVoWWlYV0R6UEk5SEZtdHF4RVpCcjZvVml1SmQxdUVXMXIxSTM1ZDN1VEEtdjhjQUlFLU1HQXFtSW14cDR3WUdrSVZwandfRWpmMXltdGtsMXl5UGM1RmJGdEZ2Q1p0Q0tFMWJBWnE1YmJXQWtVSHZVamFXU1RfVlk?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Jornal de Brasília",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGdRUnM5TUplTnp5b2twYWpCdGtXczJLcXFGSC02eFl3Z3BTTnY4UnNOdU1WZUVxYlZsX3oyWG5jUjZSMzNlREM4aUhnMWVQUHFvUEYwYU15WUFhUDJpT1l5NVFRM0pxRFdibWpOMlBmOVdBS0JKazNXUFFtaWtISkN3dlJteklJcUVrM3hwd1k4ZEJwcERZUlFfYUlud3FaTGY3TVRXOXZyWEUxc1gxdGtOcWlDUjFERGF4TGctUDJLQlloUW8xbDBmWnFva2tIc21yUE4yUS14S2l4?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Poder360",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGk2LVJtNjBxdmVvU2FlQ2dQLVBKTkdOMXNqWE05UVU5SmM1VEgwd2JGRTNnZkdpcHB3Z0JjdGlGUTloa1hKSHFMMUhZVWI5VHEyS2Z4SWxHZ0VScHVOdVk4VHo3LWcweW1wYlJBV1h1TEEtNGotU1VIeXNaT2w0cFJtTWczZ2ZHbHp6eHUyakV3Rmh2RDFlQ0FYOXhVa3NzV1RR?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Agência iNFRA",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTE5oeUMtQ0ZMSFRXSXFyT1d3UEFxU25RM01Hd3RvX0poOG1PT1JNbmpCVTRaTHJwSkx5YlEzU0JJWFdVSTF1S1lnQWZsbzh1bTBKUEp6OXN5eTZLTDA3djg4Tm9uelBxMGVuTUVkOG9YSy03ZXZrd3JfRllLVlVMd2s4MHBSb3RPS2FMd1plc2tnSDlKcFdQUUVB?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbFJvUjJIWVNYcGJIZ1VIclhQdDU2R2pteG93X1A0MFRkc2ZQaW1wbHQwZm1DY3BEczZVSnU5OHM5VmhodGZuaVJaWmctRlA5RkUzVnBkcTlRbV9mWE84TEQ0NG5fZGpEbTQyaVlWQjRuZ1U0V2VjSlQzUVJKcUdkcWhEelJRQTliaXBsbXcyaG9qYXNtaTZWcVZlR0h2dXlGYy1fN2otazBlcjFxeDlzbVNlbnl3bnF1N2hqWFQ5MkVTMlBuUmJkUnN3?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "TAGD Advogados",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMUZZV05iUEdzNHZBc2RPRU5UVFdCVlFZd2U4amo1LXJfemp1NzlxckZRVVRMd2Jkc0w1dThrbFoxNVYxZXhnWVVieUd2WGY3bmlMTUhVNllzTHpieTNtNHNCb2daY3Y1ZUVFVjM2MWJQbFV2ZVZYNlJBUFFrc2FyTy1vRFdlbTM2UTZkS25uMTdPQkVYeFBn?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Defesa em Foco",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXJyaWdkejhBWWQ3dmVTVlRwLW5zN0RVaDJlZDBnTk9uLWJiMm1EaUFwUGNTVFdhVTUxS2p1cFRndkhFenYxUUdreHpuRHdlY09Zb2U0UGpqa19hN2tQZ3VLQjNHZHJwRVp2QWZlR1VXbkRCM2VYT1oxVnJzc09sLWpUazYtTkQ2c01VMU1ndXBHZWFsNDY5OTNDVUpmTVlBclJlUkV0SmdJc0VBcUhfZw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Vitória News",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOczdZLXVQYWFRS0xIOUthMjJqa2d2TWlQQ3BfaUJvWEU1NGV3cjA4TmM5enlLcnk2TUExekhRZXRQejhybGR3Q0pkZFdaXy1IenVxMml6aWlGOGQxVXRNUl9mUEtjcV9KLUt6ck1NTlQweGJBWEE4eHhnVkV0RlUwRU93VVYyWmh4YVZZaF9kY0V3WWswZXh5SlVkQVh5a1FoVVQ4bFlnRHRFOTlRdmhWRXVjMU03aWoxajd2Nw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "G1",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY0VxRWhRWEljeFFoN0EzRjNXMFFISElZUGtZdjFqVzVrTFVDRlJfWmMzelJWRzZpVFN6d0Q1NURTNmtGRGdMYkJKa2pPOHZ1Z2xYQ2hfS0FzWG11N3VVSlRaTWl2ZWpJZ3ppenZERWhqSFlQWnoxaVFvd2hmVnEyNGk0dFRic2hXME9ncFRud3J2akJzalF5ckdLemd4aHVEUlUwSmZfbk5TTVg0VVRXemNqbjlXc2h0RVNpakNlTWFka2R0cFBHN1ZmaVk4TTh4SXJwUHJWYWdFVXd5U0xrV1F6dW5XZ3Zq?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Tribuna do Sertão",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTm42aVZrVV9vckY2WTUyZEhpeTFYUnZNREs3bk51YVo3ZHRZSGFCRG0wSjR1U2dOMVlVMlN0RjFqNEF5aHpqNU9xVHhkazE5ejFDRkhTSWVOblVXNEdOY0NoY05wOTB1NGY5dXRtdVBVV3BvazJ0MmxPbFViVWQtWVUzUlhiSmNFYkhWWmk4d3RGbTM1bTZ6blZYRVFMUzEwaENyMF9icFBLcXVjc2VJVGpZLVlxVm1qenhMUkhPOVdFZmJCNzhzSkZLQzJld01EOFo4Z3VsVzg?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
-    },
-    {
-     "name": "Agência Petrobras de Notícias",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbUJoMGhNODJmRmxwMFdKWF9la2dycGR3UUl2Zk1seENGSHlDMjBpVlg3emYtaFpJWjJ0aG1DZk41MjY1VEJ3SVB4SDNrMmptYXZxcFhmTktkUmhDdmhkVzVuTDYtWlhRYm16d1BWcmpvY2JoQjhLNzlqU180NW5WMUpSOXg3b0k2TDFSczhDekcwX29Mbnd0TWhIUFoyY05mSjlxUXRCS3BXX3p5SXFmaGlPRThYaTNubGc?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
      "link_real": null
     }
    ],
@@ -4655,6 +4332,297 @@
    "aviso_paga": ""
   },
   {
+   "id": "edbc631098a9ab43",
+   "title": "A PETROBRÁS ADIA O ACOSTAMENTO DA P-35 NO ESTALEIRO INHAÚMA E SE PREPARA PARA RECEBER A PLATAFORMA P-82 QUE SAIU DE CINGAPURA EM DIREÇÃO AO BRASIL",
+   "summary": "- Petroleira chinesa CNOOC ativa 9 projetos, faz 5 descobertas e bate recorde de 593,7 milhões de barris equivalentes com ajuda do Brasil - Shell planeja perfurar até 15 poços no pré-sal brasileiro para conectar a plataforma capaz de produzir 120 mil barris de petróleo por dia - Petrobras transfere 6,6 milhões de barris de petróleo em alto-mar em apenas um mês com navios que dispensam terminais em terra - Noruega destina US$ 428 milhões a projetos com 4 turbinas eólicas flutuantes de 18,5 MW capazes de atender 15 mil casas Além de preparar os testes no reservatório, a BP analisa a possibilidade de desenvolver um sistema de produção antecipada em Bumerangue, alternativa que poderia permitir a comercialização de petróleo e gás antes da implantação completa do empreendimento. - Petrobras encontra petróleo duas vezes no mesmo poço no Amapá e prepara nova sonda para realizar mais três perfurações em águas ultraprofundas - Petroleira australiana firma acordo com gigante submarina para desenvolver campo no Brasil com potencial de produzir 30 mil barris de petróleo por dia - A 1.500 metros no fundo do Pacífico, startup dos EUA fura poço geotérmico num vulcão submarino e faz usina de 3 toneladas gerar mais eletricidade do que consome por 8,7 segundos - Mais de 5 metros: o fundo do mar afundou sob o gigante do gás da Dinamarca, e a TotalEnergies esticou em 13 metros as pernas de 6 plataformas para manter a operação segura O estudo considera a utilização de quatro FPSOs, embarcações flutuantes que recebem o petróleo dos poços submarinos, fazem o processamento inicial, armazenam o produto e permitem sua transferência para navios. - Grande empresa da energia eólica no Mar do Norte avança: Seaway7 instala 95 cabos submarinos em projeto de 1,4 GW, a 69 km da costa, com 95 turbinas de 14,7 MW cada - Gigantesco parque eólico offshore instalado a até 70 km da costa de Taiwan conclui montagem de 73 turbinas, alcança 1 GW e gera energia para abastecer mais de 1 milhão de residências - Navio gigante Les Alizés usa guindaste de 5 mil toneladas e 160 metros de altura para instalar fundações de 90 metros no fundo do Mar do Norte - Keppel e Seatrium fecham acordo de mais de S$ 500 milhões para concluir quatro sondas offshore A proposta chinesa foi de US$ 2,84 bilhões, enquanto a malaia Yinson apresentou US$ 2,29 bilhões.",
+   "detalhes": {
+    "valores": [
+     "R$ 3,6 bilhões",
+     "US$ 428 milhões",
+     "US$ 120 milhões",
+     "US$ 2,84 bilhões",
+     "US$ 2,29 bilhões",
+     "US$ 550 milhões"
+    ],
+    "producao": [
+     "540 mil barris",
+     "120 mil barris",
+     "30 mil barris",
+     "40 mil barris",
+     "590 mil barris",
+     "50 mil barris"
+    ],
+    "percentual": [
+     "100%",
+     "50%"
+    ],
+    "profundidade": [
+     "2.372 metros",
+     "5.855 metros",
+     "2.343 metros",
+     "2.372 metros de profundidade",
+     "69 km",
+     "70 km"
+    ],
+    "datas": [
+     "novembro de 2026",
+     "agosto de 2025",
+     "Janeiro",
+     "fevereiro de 2026",
+     "2026",
+     "outubro de 2026"
+    ]
+   },
+   "category": "Descobertas",
+   "relevance": 100,
+   "entities": {
+    "campos_blocos": [
+     "Bacia de Campos",
+     "Bacia de Santos",
+     "Búzios"
+    ],
+    "operadoras": [
+     "BP",
+     "Karoon",
+     "Petrobras"
+    ],
+    "servicos": [
+     "TechnipFMC"
+    ]
+   },
+   "published": "2026-11-12T21:09:58+00:00",
+   "n_sources": 16,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/bp-oferece-a-petrobras-fatia-de-descoberta-com-8-bilhoes-de-barris-de-liquidos-no-pre-sal-mas-alto-co%e2%82%82-poe-negocio-em-duvida-asaf04",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-12T21:09:58+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/bp-oferece-a-petrobras-fatia-de-descoberta-com-8-bilhoes-de-barris-de-liquidos-no-pre-sal-mas-alto-co%E2%82%82-poe-negocio-em-duvida-asaf04/"
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMjczSTBJN3ZuNWN3aF9XVDllZzA0RGlxaVVaTlFfN3NzU1FuX2dYc3NpSmlZdXVFcWdDSGV5Tzd2SXZlZmJIdC1KSkhYTll3Y2FUdzhLQlh6N2licl9qb0Fiak5hNmN0NXByMmlyQm5HLUtvUHpHMFdwSnpxUTJ1LTBfVTRxTm5XU0p4SEVtdlBoRE5SeVE0TEdZSkVMbVhQSHZqMTJlVlFNdU1pR0dfU3YzSVFIZzRPRzF1U1RCdF9OcFo1aVlaRUM2ZDJwNGpPY2VENi02RkgyYm9zRGV6Nng5RTJBS25yUDRkY1VxZkpEbDlPZXpqYlB1MkFYdjZkZGVn?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-12T21:09:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "BPMoney",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPajdKakx2NXIteTlPa19yQU9wVzFRWUJERDlrTU9adlFPRHJnVFZKWXlISnNVeFV6MTNUUldkMDM1TlZERThoeDZMQ29RREN3MDRTRk9uYVpLNVFQRDVGVEJWaGs1ZGhjVGVWamtBSkVxMDJ5dFo1Q3FlSXctT2NlZ2JIUXhicWI2Q3h4NzFJMA?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-12T08:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Diário da Guanabara",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS1F1QVp3NGZfUnVwcjFOeEY1WHM4X0xBYUp4dHFoMGg4Q3NkamNEQmNOQ0RyaVJ0TFlaT1htY3R1WEtrMDFOOUw0Zmhobjc2a1M3VUE4U0tZNGNMeS1obi0zbUk3NXpKT0JySXJ5SVBzY1RRNWpGY2xEaHA4ZUYyZVBpTHhSUmxkRWhFT29KdjRydGZTalRhU2dXcWpsblk4YzhEdHBDWVJ5UlBhZnB0RzZZbEJvWU9UUmc?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-01T04:41:07+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/bp-preve-enviar-navio-sonda-para-avaliar-descoberta-no-pre-sal-brasileiro-ainda-em-2026-e-estuda-producao-antecipada-asaf04",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-01T01:42:43+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/bp-preve-enviar-navio-sonda-para-avaliar-descoberta-no-pre-sal-brasileiro-ainda-em-2026-e-estuda-producao-antecipada-asaf04"
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVEtpd2k3c1pvc2VDc3NSdzk2eDlZUTFjWk5UUkRhdGhNVi0xY0EyVmFXakRHNlZNdmJZMkRIQXRuRVRucUpLTkZpNV9EeTAwSlZDRTFaSkV4Qi16dk1rSXFHbzB2V2ZiZzVvaEhKNmppeHJMczhaaTVPbXJIbjBrdnF0UmtLRld5b0laVkl4bThOYzg3R0NlZVRIQmFPbTVJMGtsWGRrQVRLRTVrSjVHSWNETU9KLVA4eFhCSF9DTmRJUndBLTZoYkJ1TmE2RjZqYnFGTTdHWlEtQ21nQncyMmppQkdHVUlSdWxFeUdB?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-01T01:42:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZ1ZVc0RjSVREbWdoTWxIcTF0cHNyd1BHVmdXNDdzdEhXNXFrel9ZREZHdWNGVWN4SVpBanJhS0JJc0M4WWlVdlRIaUVTOXp6UkFUVFF6Y2VWQk9EMGM0QUZQczU0RXRuUDllZmVLdlkzcG9xd013QjRZYk5rakc4djF6T195NjlzMWt2R08wd1ZCOTl4VTRSSHVQR3oyR3BMNkFlaFdDV1dLa3ppMlpfTFR0QXRIR1l5VkhCTThxRXdaOFk1MHBNWTd1VEJhN3BDa0JsNjlVYnE2YTd1TDVPRFBzdzhnMno0cDdRYUp4WXVTbC1udlBZZHRibFZVZw?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-29T02:03:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRG1Jb2Q2MzFvN09xc01yYVp5U0k5enhuaWhfdk5DWWZfdVgyS1VBaUtJSDRQX1lkZnhLUXdjS0c1WUtSblJOd2NsZkd6d2V3OEY4VThLRjZzSHh1SmViYTB2cE81UWxneXRPc1ZxNUxiWjVUVjNuTEljRzRHR1gyMUQwMlVaRzU4NnlHX3M5cXRIaktOcHBic3RMUWNUR252Z2NyS2t5U1R6RGhxWWtxU1RKdzFoUUdOQlBoLTExMjVUTkt6d0FmVHZtVQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-28T19:01:36+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRG1Jb2Q2MzFvN09xc01yYVp5U0k5enhuaWhfdk5DWWZfdVgyS1VBaUtJSDRQX1lkZnhLUXdjS0c1WUtSblJOd2NsZkd6d2V3OEY4VThLRjZzSHh1SmViYTB2cE81UWxneXRPc1ZxNUxiWjVUVjNuTEljRzRHR1gyMUQwMlVaRzU4NnlHX3M5cXRIaktOcHBic3RMUWNUR252Z2NyS2t5U1R6RGhxWWtxU1RKdzFoUUdOQlBoLTExMjVUTkt6d0FmVHZtVdIB2gFBVV95cUxPTk5jc0dyTzBuMGdpUzU1UXdmZ3pHTmFlLW8tb2hwZTM5WXg3d052WkhMRGk0ZGlvcTBIS0g1a3k4NGFtYTA4SFBFaXBvaHRMZWhRY2g2YnQ5S3RYVFJSeVJGOTB6UDVISmQyeTlHZU5feXV0VEFmaFB2Q3pRUjZJaWFPeXZFSGM1LW5rU29MSE9CekEzM2pWXzF6T0lac1llTy1mWVhSWXBWZmY4dXA2RElMdmhVdHZKdU5EUktRdXk4V19xeGllbWNsTVhvcV8zOEdtV042cFhVZw?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-28T19:01:36+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcWZDVjNRQ2VvVEZUQ2pnTHFWcUNnZ2lOaV93Y2NnNDljVzFuMC13dzFIcE9GUnFfT21FcGRZNDRaQVlvRjVuaV9nZy10WUtVblJqTFdnZWVJR3o1bW5qbkVYNzIwSTZ3QTF5dkU1MGNtWnRxNVBkUHp0d211Tl9ZUzRoNG1nZTZER1JDd1R3Y3NJUy1pdVRza3FtU1ZJeFVqR2xwZjJDTkVNRFFXc3FVTGc1bkh0dTh4MnY4Q1NHQTJ5WkNXb0g0Z2FDYTBNdGM?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-28T18:03:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Folha de S.Paulo",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ2ZCRE1DNUd4dm5UU3VEdkJ3RlBBVnB4RnlLdXpYaU9kZERtem1jLVV5S3BMaGp1Ymo4Zl9LODNRcjlza2R3QTJxMHg4UjJnX0VfbThJNHdLOGlETjdacHJUNjhqQVo0N1AzOGRhVWdXQVBPenFpaC1OZmJtZnE2RWVvdUNaOHdiU3VLejZPbHJ1aTB4bGU1enlOS0ZfTE5BNUpqZTg4ckhHRlEwd2I1eEVwSUpVMUNEcmxEYkw1WWFnVlgy?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-28T07:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUzN3anZpMkpEODBQMFctODFkVW52Yml1WVgzRFRfYzRIU1JOdjJ0QUUtOTdQbmp3VHl6YnBfZnQxY0gtbW5obGdUWUIyV2ZCNlVjN0pwV3ZLQjJjWmhaN3g3SG5hbGNJemhkbkhseHJKeTUyc0FxMjJJbVBKS1JJZUZoZUZHemo0S3h5SGNHRGVNYkg5OUFYVkhseElJQ1VaaV9Sb2NIbkx0dm1xNWQ3N3ZhdXdtT1FLMG82aUVhTHlkVW9rTnJ2MUdOVkROcDFHLXROWQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-28T07:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Terra",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbEdNcS1aSVgxdFZoNmw5Sm9xNl9xUVg3M0pFWlhZS3VILURLeVBKLWFsNGpCMGlxOTNTX2FzOGN5ZzA3RlZtbnRiQWp0R0VtQ3A3dk95bVNNVVNScGFmdWJCNW1yV0dPRUNTQU9XY013Rm9PR0twQnpyRG5yYllBVHpCNWw4el91XzBmVFljM1FKRlpDbldUaURac1B6bGJqMDZoYmMzLWJRbDJQR2hKLTdYRXlOZXlrXzJpSlpzZVhFZEpxTGYyVlhnMHBvQnR5SjVFOFVqRnVyMjEybDBiS2Zrc2dQSDJ3dlE?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-28T07:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/grande-empresa-chinesa-cooec-mira-primeiro-contrato-de-fpso-no-brasil-em-2027-apos-disputar-projeto-bilionario-da-petrobras-para-produzir-120-mil-barris-de-petroleo-por-dia-rpc95",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-27T12:47:26+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/grande-empresa-chinesa-cooec-mira-primeiro-contrato-de-fpso-no-brasil-em-2027-apos-disputar-projeto-bilionario-da-petrobras-para-produzir-120-mil-barris-de-petroleo-por-dia-rpc95"
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPUnVmYXlubUZtRXdVak9tWDgtakdHZ2JfZlFoWHp0aTBvSG40TzlzYXp5SmVGa1BqVXUtWUFsQktKbFZLaU8tUDd6TmZSOF9kUVlUYU5TVFgwVUw5a3ROX3ZlNjBmckk1ZkdRbl9YRjlWWVNFYUdCMTVESENZQTc3YWpVWmh5dEx1SWhZTzRqMFRtVVVrbEY0M0dQaHVwSlprZVhWWFZvOXlrLXVYNjhqSnlmVnhQQlk0dC1LV2FKNTNGVlF0NE5tckJVbXgtYWp5OWFFS0Y3SE96V2ZwRnNzNlBLcm9fTmR6NnFZR2tTT0JGZVVuVW9hZ3dtR2x5S1pMRzVndmFYRW5veElEZkNHSklzUjVTd2JENHRXQm9wV0pWWlExQ1FBREY1VjA3bkhua1BhdkZ6UQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-27T12:47:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/petroleira-australiana-firma-acordo-com-gigante-submarina-para-desenvolver-campo-no-brasil-com-potencial-de-produzir-30-mil-barris-de-petroleo-por-dia-vml97",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-23T14:38:59+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/petroleira-australiana-firma-acordo-com-gigante-submarina-para-desenvolver-campo-no-brasil-com-potencial-de-produzir-30-mil-barris-de-petroleo-por-dia-vml97"
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/descoberta-de-petroleo-no-pre-sal-pode-mobilizar-ate-quatro-plataformas-gigantes-e-abrir-nova-frente-de-producao-offshore-para-a-bp-no-brasil-vml97",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-23T13:56:24+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/descoberta-de-petroleo-no-pre-sal-pode-mobilizar-ate-quatro-plataformas-gigantes-e-abrir-nova-frente-de-producao-offshore-para-a-bp-no-brasil-vml97"
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeVYyWUhLQTQwLWRQcmxrVENGODBNV2xsZG5zbC1MV3E0U2c4dk1qaHdIWG1Wci1mMU5JcGQtSnF5NDdyTDNFZlFzcWdUM1J1VElpRlgzbDVwUG9TdUJ0RXdEQ3RiRm5kTDBVdDgxVDlBWnRWamwtb0R4aUF6YklULWNZZ3ZWLUtwTEU4YnQ5enlzVzVlcGc3UkNPcXEtQUs5UjZqX3FSa2p0SGNqaGY5OS1qNkhwX0kzNXJJTkVUaFpyMjkyNmFaRmk5VEVkSHdYUXJHXzdsUkczNEhhTG1xUGpESC1QSzhQcUJJZHpseXljZXBkQkxrSW5UUUtIejRjTHVQNzZWbURwRGNnWFE?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-23T07:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOaW1vblJTQUZyTnRDU1p1YTJzNE1JV1hQb0Z0bUNnTU9XRndNR0oxTXVXTWNEYWZBVHRtWXZhTG9Fb3JoTDlXUXdmMW5PMDNaWkwwUzZGd3ROMlVob2NQN0VldVJjS29Eb1Jwbkk0U2E3NG40T2x4Z3NJZHhOUEpIU01yUkl4QmlvY053MHVKUUVFd1EtQm1NNkVQZzdMTFBjLXlZNHJkRkxMbmdndW1xUktNS1dqeXBBTzlnSDFYY0VjcEFycnhoNDBHdnpiYjMwLW43WDZidm1GeEtnOTdialpWRXhsYXY2TENFNnJXUGVwbjV5QktheUpCMUlKaGpwQUpYYzJXaVNFdUtFZ3RGVExwaVFadXBRV2c?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-23T07:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Agência iNFRA",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdVdOZWgxSG1YTlN1MlFJWm1KRUFYUDFlZ0ppc2xxM1VlcUdIY1ZmUG8ydjNZdmFQQkFGT2ZBZzZYeEVtdDM4MmIyekEzZWpQWnRRMmU3elM5bV9Wbjh4SFJlT2U5Q293aHBDYzF6THdrSEY3NHBKZFNheTNYcEVEWXRVcEZDZFVydE91SWdxXzltb1VNb05rWThkWQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-21T18:25:33+00:00",
+     "link_real": null
+    },
+    {
+     "name": "TN Petróleo",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWVDYySmo3b2lyZVV4aWo4VGVraGJCV0ZZQmtHY0I4ZTVlcmlxaVBqclB6bHFRbE5NOUd4X3ZVQ1VMb2JkdGlUNDVvWjFabzhOSTV3OEw3YXRVTWltTnNSWDk4eGpDcHA0aE04R25zSkVoZVhYZkxV?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-20T12:11:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Defesa em Foco",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZnc2d0wwM2w2cmVWaEdNa0h2MWhHR2tDUkNGUURabnBKQ0R5dGtiMWdJejA2LWl0cHpTa1dGYTJSY1g4RlJMWkNTMTFvY1lXQ0hkV0hHU3BXVVFSWXZiTHpWOHRjV2tQakc2aEdGdWRyUE11R0RPUkx5UTZlZWFwNlhWLVdCV3lnY1ZDdHh2Mi05elVmUEUzd05iVkpkNklpMHc?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-20T07:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Mix Vale",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQVJ3VHp1azlrUmdoVnR4Tzc0ZVk5ZThWUS1MMDRVZWw3VUE1VEo4RFBhYUY1WFBoaVRyWG55eGt1QmFrb2FKM20tbEw0V01ILTAzQ184UHAxN0lTSzMyY2lhTE51VXU3WkhTeDJmYnhGTjlvZWdVaVl2b0M4NGJ6ay1ScVprZ0x2cFJXQm5uQzZuWlJ3dENGTjZYRS1GSmE00gGmAUFVX3lxTE1QbkUyZ1RzV1RWZmtvOWtWTjYzSjc4ZXJzSnBrZi00Z01jUi1OMFlCRFU4NVpJbF9lM0hrOHBIR2dNdlB4aHVsMUs1NVdBQ0N2VGRXVlNNUVdzeVYzT3V2Q3RVOFE5TlFCWndCdlp4RUlwak55cmVwR0Z1Z2lGWUFjVFBqVm9JRFNXbmNjZGpYNkgwX19Jbnpvam5DdnFEQVM3OTJwdUE?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-20T06:17:24+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Repórter Maceió",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUmtpcU90MVQ1UklSa21KS3JHa3NJTXBJV2RSTDM3VENLdy10ZTlybnRCNVVZU3J6Y0kxWFNvVHMwMzdVd0VNT2RKbDFQMTdKYnBENGpEMUZnTy15YW5VUE1PYkg0SERZZlAzcmtyUkE2ZW9jaGJEMHpNcEo4RExrbjBmTlVta2lYV0thZkg4WFNhSlhXM01lM3hhUTFYcTF5cC1mLUotUWFUVFFKdmRXbGI4cUVBQmhnN2pvTlhzYUFZaXJVT1lDTXkzbmU3VTNXRG5ubVZ2Y1ByUW9ndW5WWHJENF9xTWdIMjMzMi1GRTJOekk?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-20T01:25:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Cenário Energia",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEZrODI4RnVYSzl1ZjBNMVBuMDF5a1NGYTNHYmRrRGtDV3lSeXk5VDVKRmNvQUh5LWs5dld0NTdxTVAzaHhDWFNDVDQ0LVE4MzktVkZuSC1fZGUwVHdLT3hfa0pxbFlrZ0pKblRTRzluUXJuUFJPR096RVZKQ0NYSmdLLV9zclVqUExpN001M3Q4b0JQa1phVHpjRlBwSThWWE91cXJiRlRtZHI5N2kzQWlSaFpIQ25Pb0E?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-19T20:58:03+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Mix Vale",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUpSNmYzcU9FZjBPOWwzeGpKOGdCSDJXb05Da19oZ2oyWE9seFQ5MHpwN0xLaU56SFFRd29YdjlpUHg5NERQeTJPcTNsaXJFMWdrNlhsRlZ2TWNRdW5jV2h6QnlmNnRmSVpmdm1ZcVlWWnZzSElGcG5BUFQ1bDdjY2RHTGE4T3FpRXhvemNYSW5qTXlLM3dpMnZVRkw1NEwzeGlxOERXbmtiaGR5c3hHMXFoNXrSAbQBQVVfeXFMTXlKUjZmM3FPRWYwTzlsM3hqSjhnQkgyV29OQ2tfaGdqMlhPbHhUOTB6cDdMS2lOekhRUXdvWHY5aVB4OTREUHkyT3EzbGlyRTFnazZYbEZWdk1jUXVuY1doekJ5ZjZ0ZklaZnZtWXFZVlp2c0hJRnBuQVBUNWw3Y2NkR0xhOE9xaUV4b3pjWEluak15SzN3aTJ2VUZMNTRMM3hpcThEV25rYmhkeXN4RzFxaDV6?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-19T19:27:32+00:00",
+     "link_real": null
+    },
+    {
+     "name": "ND Mais",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYnZiZWJGeFZ3SEdaTldHMnJNMTRab0NYbVRnSk1FaVpoTWYzczA0dVI3dnJnQmFhWnR0dl9QaEVURVNVckduVko3OGxwT3U1a2E3NnVCa1lqNGtTT0l6R29lVnJlTXlBekxpaVpJQ2lkdTJIMHlid1pKY2g3U1l1WDd4RTdxOEFXenZucTBaYjVlNEU?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-19T19:11:21+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-petrobras-adia-o-acostamento-da-p-35-no-estaleiro-inhauma-e-se-prepara-para-receber-a-plataforma-p-82-que-saiu-de-cingapura-em-direcao-ao-brasil",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-10-19T18:00:48+00:00",
+     "link_real": "https://petronoticias.com.br/a-petrobras-adia-o-acostamento-da-p-35-no-estaleiro-inhauma-e-se-prepara-para-receber-a-plataforma-p-82-que-saiu-de-cingapura-em-direcao-ao-brasil/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
    "id": "b31d2cf96b3c0d80",
    "title": "SBM Offshore eleva projeção de receitas a US$ 7,9 bilhões com expansão de negócios de FPSOs",
    "summary": "As duas unidades representam parte de um empreendimento com investimentos superiores a R$ 60 bilhões, anunciado pela Petrobras em maio. - Empresa brasileira coloca embarcação sem tripulação e robô submarino em exposição para mapear o fundo do mar e inspecionar estruturas offshore - Halliburton apresenta nova tecnologia de diagnóstico para poços offshore e aposta em sistemas capazes de identificar problemas nas operações submarinas de petróleo e gás - Governo abre prazo de 18 meses para avaliar nova fronteira de petróleo e gás no mar do Sul do Brasil e preparar futuros leilões offshore - EUA emprestam US$ 480 milhões para reativar 22 plataformas antigas no Golfo do México A SBM Offshore informou que o casco começou a ser construído em um estaleiro na China. Investimentos superiores a R$ 60 bilhões incluem produção de petróleo e gás A Petrobras anunciou em 29 de maio de 2026 a assinatura dos contratos para construção e operação das duas plataformas.",
@@ -4830,7 +4798,7 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3E1cTFQWmlySWx1eW1ubjRKLVAydkJlRnItM3FBei13ajlNOW1icU91NW40dmwxNDZ4UEJDVl8yMUFKZ3NjSER1ajNGNVZQTWg5UmZHcmJMTl9MeXZMdnZwUTVMWU1ZdHk1NjB3OXgtNXoyYnB2R0RTZFE0dXkyUFZNTDBXZ0ppN0ZZdUZYN1k5bkFhS3dxdXpKOWxPcXlVRldIR3lpcGRqU1lUajZ3b281Y0twdWdtaTFaY25DemE?oc=5",
      "type": "aberta",
      "paid": false,
-     "published": "2026-11-04T10:44:00+00:00",
+     "published": "2026-11-04T08:00:00+00:00",
      "link_real": null
     },
     {
@@ -4898,7 +4866,7 @@
      "link_real": null
     },
     {
-     "name": "Agência eixos",
+     "name": "agência eixos",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CM0R4Zk9NcTNweXFxQUhPVmxDQW5MMkF3cW5IQ01SUDE3blNLbmEzNHJ6WXZkV3JQTm12UHNCVTJ2ZHdKYkJ4OWVSR3JaWVZVRmZTSEFIYU5MUjBOQThDTjF4WXlMUGVyNEVCNUR5dXZlRzBsQ1lDVEZHQQ?oc=5",
      "type": "aberta",
      "paid": false,
@@ -5709,16 +5677,16 @@
      "link_real": "https://petronoticias.com.br/rina-fecha-contrato-com-a-petrobras-para-servicos-de-integridade-e-descomissionamento-submarino/"
     },
     {
-     "name": "Petronotícias",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0RsTDhnNU5jT3V4Rkp0OXMzYWJPXzBDX0FaSy10UmpiNTNxUTdFSm5lNjJvNXZOZm12V0wzSE92aFlXMFRSY0M5UFJFU3VBNnVuUXpsMlY0RHZHdEFRaEZjWFlqajRpUHprdjZScU5ubUdrUUllQ1k5dHZKLUdPbFlleEpwdjFJSVFuRmtqdFFKWXRpN081RHRRUnp0U0RFbkZ3S2NrcThTd25zdFJTTkRwUVRFT1BxS2ZtQXBwTlVmTEk?oc=5",
+     "name": "Naval Porto Estaleiro",
+     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQSDZpeVZhdllOZ3NqWURPNi1fZEVURkJ2R0xxUXlPaWZyQjlKQkJtbUpMR08yaG50MDlnN0QzeEpOX1hVR0pUbG9ZOUNaQjlGX01DMzhkZmdWbWI3Y3lmR21YZ0U0LVVzb3RsN09wbjl2bUtNSXd3Uk5rQ1N1OXBaS0s0dFVVVHM0TjdHSFNPWFZuMWxnV1ZfeDV0RzJPWENfYl9LaE05cWVVVGRRcnBoVXloTkdPa2xPemx0LXlvaUs2RFIzTnJPQ05pZEZ3bzBNSkhjbTRFLTl1TTA1UXdFVVdtOG9iWXBRMWphRlZ6REpYa0h5OVE2VndCMk5jQWRnX1FXU2NVT1N0aTZWaUwyTFR3WDdVQUMydDFkVlhMMUxRMzgtd1VCQmNmSGFnSjZFSnc?oc=5",
      "type": "aberta",
      "paid": false,
-     "published": "2026-11-05T21:00:00+00:00",
+     "published": "2026-11-05T08:00:00+00:00",
      "link_real": null
     },
     {
-     "name": "Naval Porto Estaleiro",
-     "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQSDZpeVZhdllOZ3NqWURPNi1fZEVURkJ2R0xxUXlPaWZyQjlKQkJtbUpMR08yaG50MDlnN0QzeEpOX1hVR0pUbG9ZOUNaQjlGX01DMzhkZmdWbWI3Y3lmR21YZ0U0LVVzb3RsN09wbjl2bUtNSXd3Uk5rQ1N1OXBaS0s0dFVVVHM0TjdHSFNPWFZuMWxnV1ZfeDV0RzJPWENfYl9LaE05cWVVVGRRcnBoVXloTkdPa2xPemx0LXlvaUs2RFIzTnJPQ05pZEZ3bzBNSkhjbTRFLTl1TTA1UXdFVVdtOG9iWXBRMWphRlZ6REpYa0h5OVE2VndCMk5jQWRnX1FXU2NVT1N0aTZWaUwyTFR3WDdVQUMydDFkVlhMMUxRMzgtd1VCQmNmSGFnSjZFSnc?oc=5",
+     "name": "Petronotícias",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa0RsTDhnNU5jT3V4Rkp0OXMzYWJPXzBDX0FaSy10UmpiNTNxUTdFSm5lNjJvNXZOZm12V0wzSE92aFlXMFRSY0M5UFJFU3VBNnVuUXpsMlY0RHZHdEFRaEZjWFlqajRpUHprdjZScU5ubUdrUUllQ1k5dHZKLUdPbFlleEpwdjFJSVFuRmtqdFFKWXRpN081RHRRUnp0U0RFbkZ3S2NrcThTd25zdFJTTkRwUVRFT1BxS2ZtQXBwTlVmTEk?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-11-05T08:00:00+00:00",
@@ -7853,46 +7821,6 @@
    "aviso_paga": ""
   },
   {
-   "id": "3bf9bc373735d5ce",
-   "title": "JOHN CRANE APOSTA NO CRESCIMENTO DO MERCADO BRASILEIRO DE ÓLEO E GÁS E DESTACA NOVAS TECNOLOGIAS PARA OPERAÇÕES OFFSHORE",
-   "summary": "Para atender a essa demanda crescente por equipamentos críticos em águas cada vez mais profundas — com explorações ultrapassando 2.000 metros —, a John Crane inaugurou, em abril de 2024, um novo centro de serviços especializado em selos a seco no Brasil. Em entrevista ao Petronotícias, Rogério Quirino, gerente regional da John Crane, e Julian Diosa, diretor de vendas para a América Latina, destacaram as novas tecnologias da companhia, como o Selo Coaxial de Separação, que reduz em até 80% o consumo de nitrogênio, e as soluções de monitoramento de equipamentos críticos. Em comparação com a tecnologia anterior, ela proporciona uma redução de até 80% no consumo de nitrogênio, além de proteger o sistema contra contaminações.",
-   "detalhes": {
-    "percentual": [
-     "80%"
-    ],
-    "profundidade": [
-     "2.000 metros"
-    ],
-    "datas": [
-     "abril de 2024"
-    ]
-   },
-   "category": "Prospectos e Investimentos",
-   "relevance": 47,
-   "entities": {
-    "campos_blocos": [
-     "Margem Equatorial"
-    ],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T08:00:15+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "Petronotícias",
-     "link": "https://petronoticias.com.br/john-crane-aposta-no-crescimento-do-mercado-brasileiro-de-oleo-e-gas-e-destaca-novas-tecnologias-para-operacoes-offshore",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T08:00:15+00:00",
-     "link_real": "https://petronoticias.com.br/john-crane-aposta-no-crescimento-do-mercado-brasileiro-de-oleo-e-gas-e-destaca-novas-tecnologias-para-operacoes-offshore/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
    "id": "df872e97e9b546d8",
    "title": "Corrosão offshore custa até US$ 2,5 trilhões por ano à economia global e desafia plataformas de petróleo: empresa brasileira aposta em robôs, sensores e tecnologia que suporta até 500 °C",
    "summary": "- Petrobras avança com projeto de nova plataforma FPSO para revitalizar o campo de Tupi e pretende reutilizar engenharia da P-68, que já opera na Bacia de Santos - Foresea moderniza sonda Norbe VIII para operar em águas rasas sem ancoragem no fundo do mar - Empresa japonesa prepara instalação de três boias a até 65 km da costa do Rio Grande do Sul para investigar ondas e sons submarinos com inteligência artificial antes de testar turbina eólica flutuante no Brasil - Oil States fecha contrato de 19 meses para fabricar jumpers rígidos do projeto Búzios 11, da Petrobras Nas plataformas, parte do desgaste acontece em locais difíceis de observar. Corrosão offshore custa até US$ 2,5 trilhões por ano à economia global e desafia plataformas de petróleo: empresa brasileira aposta em robôs, sensores e tecnologia que suporta até 500 °C. Segundo dados atribuídos à Association for Materials Protection and Performance (AMPP), o custo global da corrosão chega a US$ 2,5 trilhões por ano.",
@@ -8141,24 +8069,18 @@
   },
   {
    "id": "7855ae4530799798",
-   "title": "ENTREVISTA DEVASTADORA DE ROBERTA LUSCHINGER MOSTRA CORRUPÇÃO NO GOVERNO COM ENVOLVIMENTO DE LULINHA NA PETROBRÁS E DO PRÓPRIO PRESIDENTE",
-   "summary": "33% no consórcio – cerca de € 230 mi diretos; Valor Total do Contrato R$ 4,4 bilhões – cerca de € 700 milhões. R$ 0,2 bilhão – cerca de € 35 milhões – 5 meses (extensão) – 100% ECB; 3- Manutenção de Plataformas Offshore: manutenção, construção e montagem em plataformas – instalação de dutos, fabricação e instalação de estruturas metálicas, caldeiraria (vasos, tanques, torres), andaimes, pintura, elétrica, instrumentação e automação. 100% ECB – R$ 1,61 bilhão- US$ 283 mi – 48 meses – Manutenção de Plataformas Offshore: manutenção, construção e montagem em plataformas – instalação de dutos, fabricação e instalação de estruturas metálicas, caldeiraria (vasos, tanques, torres), andaimes, pintura, elétrica, instrumentação e automação.",
+   "title": "PETROBRÁS NÃO SE PRONUNCIA E DEIXA EM DÚVIDAS OS CONTRATOS DA MOTA-ENGIL INFLUENCIADOS POR LULINHA A CINCO DIAS DA ELEIÇÃO PRESIDENCIAL",
+   "summary": "De acordo com informações da investigação, entre março de 2023 e julho de 2024 Leo repassou à lobista R$ 1,26 milhão, sem contar presentes como pagamentos extras e diárias de hotel. Em 2025, o grupo comprou 100% da companhia. Ainda em 2025, a ECB assinou um contrato com a Petrobrás para uma série de intervenções na Reduc (Refinaria Duque de Caxias), no Rio(esquerda).",
    "detalhes": {
     "valores": [
      "R$ 100 mi",
      "R$ 25 milhões",
      "R$ 500 milhões",
      "R$ 1,26 milhão",
-     "R$ 5 bilhões",
-     "€ 1,2 bilhão"
+     "R$ 5 bilhões"
     ],
     "percentual": [
-     "100%",
-     "26%",
-     "33%"
-    ],
-    "profundidade": [
-     "420 km"
+     "100%"
     ],
     "datas": [
      "março de 2023",
@@ -8187,14 +8109,6 @@
      "paid": false,
      "published": "2026-10-21T13:00:30+00:00",
      "link_real": "https://petronoticias.com.br/petrobras-nao-se-pronuncia-e-deixa-em-duvidas-os-contratos-da-mota-engil-influenciados-por-lulinha-ha-cinco-dias-da-eleicao-presidencial/"
-    },
-    {
-     "name": "Petronotícias",
-     "link": "https://petronoticias.com.br/entrevista-devastadora-de-roberta-luschinger-mostra-da-corrupcao-no-governo-com-envolvimento-de-lulinha-na-petrobras-e-do-proprio-presidente",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-18T15:40:05+00:00",
-     "link_real": "https://petronoticias.com.br/entrevista-devastadora-de-roberta-luschinger-mostra-da-corrupcao-no-governo-com-envolvimento-de-lulinha-na-petrobras-e-do-proprio-presidente/"
     }
    ],
    "has_paid": false,
@@ -8249,6 +8163,34 @@
      "paid": false,
      "published": "2026-10-28T18:59:14+00:00",
      "link_real": "https://clickpetroleoegas.com.br/brasil-constroi-navio-de-103-metros-para-enfrentar-aguas-da-antartica-com-autonomia-de-70-dias-longe-dos-portos-btl96"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "3fcb218197afda48",
+   "title": "Por que o pré-sal de Santos segue como a principal aposta em águas profundas do país?",
+   "summary": "Por que o pré-sal de Santos segue como a principal aposta em águas profundas do país?.",
+   "detalhes": {},
+   "category": "Operadoras e IOCs",
+   "relevance": 35,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T12:46:08+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "BNamericas",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYllPTWMyS1M3VElvOE5jRGlRa2hzeDFkbUowZDNaVDczSGQzdC15bHBTYjF0WEduZW5GR3Jta3lzWjQtdDhwaVVHU2JOdUtDSGdUYm5zQ2NadWJvRU93WU9IWnZEV1dKaFA2WF9kVDNReFlqRkJNbHUtY0VwMEhZMVVDc2JyakdyY2tqdlc4YmtleW5xTFE1aExTeGxSb0UyVFBGX1hnVVY2UG5BT0ZrZXBsUFk3cWRtTmxCUVJJV2xKODVl?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T12:46:08+00:00",
+     "link_real": null
     }
    ],
    "has_paid": false,
@@ -9692,34 +9634,6 @@
    "aviso_paga": ""
   },
   {
-   "id": "86efadd37de69e0f",
-   "title": "ANP aprova estudos que podem abrir caminho para nova oferta de área no pré-sal",
-   "summary": "ANP aprova estudos que podem abrir caminho para nova oferta de área no pré-sal.",
-   "detalhes": {},
-   "category": "Operadoras e IOCs",
-   "relevance": 35,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-18T21:00:00+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "Times Brasil | CNBC",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRU9WS1V3a2pWN3pMTDRyd1hlN2RaeEZ5WGR1RHh3b2hDYTNtMmp4TU1ibUdTbTRuZEd4eDlpREU5RUtqZ0Q4dGxoNVlLRDdfTE5jVmh1ODFnQTJNRUhrMkp2d3VpT0hndWMtbzlmNU01bkoyc0lYV2JuQzFfZjBJb19QbjNYX3lGN3hPRG0yb3FlellYdXJYMnVSZk0wOVA3OGd6R3FMWXBhbGhWOGM2UWdOLW1mMkt2Q0hhMmpRNkNxaGhra0JrN1BFUnFBR3c?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-18T21:00:00+00:00",
-     "link_real": null
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
    "id": "db6b5d8ce20a238b",
    "title": "JEAN PAUL PRATES ALERTA QUE AUMENTO DO ORÇAMENTO DA PETROBRÁS NÃO REPRESENTA INTEGRALMENTE A CONTRATAÇÃO DE NOVOS PROJETOS",
    "summary": "A Petrobrás anunciou a aquisição de 42% da empresa por R$ 2,8 bilhões, sujeita a condições precedentes e ajustes contratuais. O Plano de Negócios 2027 – 2031 reúne investimentos de US$ 122 bilhões e decisões sobre produção, refino, logística, fertilizantes e novos negócios. – O crescimento de aproximadamente 12% em relação aos US$ 109 bilhões anteriores também precisa ser lido com a reconciliação apresentada pela companhia.",
@@ -9807,7 +9721,7 @@
     "servicos": []
    },
    "published": "2026-11-25T22:05:29+00:00",
-   "n_sources": 12,
+   "n_sources": 13,
    "sources": [
     {
      "name": "CompreRural",
@@ -9884,6 +9798,14 @@
     {
      "name": "UOL Economia",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbmlFRDhvLXZkUjRsajFyVGVIRTV0Nld4blJGcnY2UGJfeGV5TDkwNDdINVAtTmVZT2NyLU5ycHdUQTBOaEo1Ml80WUhYeHVlRzYyMXZpdV9UNVJYY0gzOUE0NzBGQjQ0UzdQa3ZYaFYtZy1EYl83Sy14SnhpV3Q2SHFsR0tTWDVEUF9fZ1UyeWF6SXNvMjJ3S205cjNDeFZKRTVTOFNQRHI5dDMwdDVOcy1oZTd6d2tkMGhKb0VNOFY2VGJaTXljNjRSSTI0ZlpDSC1FbVdDRFhKaFVCWGdjNkwtSmowQWNsRzYydU1tRQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-11-23T23:06:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Tribuna do Agreste",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd3JQZmk5LXhLUWRpOVd1YUZsQjJrbjNvU005Qmt6M01OYjE4ZjhpT3ZJWk82VEdmZ0ZoQllmdU85MGlDWEltQWF5RTMzWXc4a2Q5eDN3MmsxNmp6djd4TjNYWUxOY2dtWDFRMnJJdEZWa3kwRGFoMUR2ZDk5SnhSYVpzRmYzcTZSOWxheTF0WmZlc2lnWVBfYWxBUS1nZXFQcXNjdnEyWWM2OXZid1RwejBRZU1CX25kcXdxNWxpcUhiaDNI?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-11-23T23:06:00+00:00",
@@ -10260,6 +10182,66 @@
    "aviso_paga": ""
   },
   {
+   "id": "bcdab6992b755f96",
+   "title": "O que está por trás das novas opções de contratos de gás da Petrobras",
+   "summary": "A Petrobras reajustou em 0,8% o preço médio de venda do querosene de aviação às distribuidoras a partir de terça-feira (1º/12), com aumento de R$ 0,05 por litro, para cerca de R$ 6,74 por litro. - Nos últimos anos, a chegada de novos concorrentes levou a um movimento de desconcentração e o market share da estatal chegou a cair para menos de 70% do gás firme contratado pelas distribuidoras no Brasil em 2024, com reflexos sobre a rentabilidade do negócio para a companhia. Além disso, prevê a entrada de Raia (Bacia de Campos) em 2028 e de Sergipe Águas Profundas (SEAP) em 2030.",
+   "detalhes": {
+    "valores": [
+     "US$ 94,79",
+     "US$ 4,35,",
+     "US$ 96,",
+     "R$ 11,012 bilhões",
+     "R$ 4,36",
+     "R$ 4,46"
+    ],
+    "producao": [
+     "270 mil barris",
+     "4,2 mil barris",
+     "2,1 mil barris"
+    ],
+    "percentual": [
+     "70%",
+     "90%",
+     "0,5%",
+     "1%",
+     "4,7%",
+     "11,4%"
+    ],
+    "datas": [
+     "2027",
+     "2024",
+     "2028",
+     "2030",
+     "2031",
+     "dezembro"
+    ]
+   },
+   "category": "Contratos e Concorrentes",
+   "relevance": 27,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [
+     "Petrobras"
+    ],
+    "servicos": []
+   },
+   "published": "2026-12-02T10:00:00+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/newsletters/comece-seu-dia/o-que-esta-por-tras-das-novas-opcoes-de-contratos-de-gas-da-petrobras",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T10:00:00+00:00",
+     "link_real": "https://eixos.com.br/newsletters/comece-seu-dia/o-que-esta-por-tras-das-novas-opcoes-de-contratos-de-gas-da-petrobras/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
    "id": "ef03b3a47b018484",
    "title": "Petrobras poderá usar conteúdo local de Tupi para cobrir déficit de R$ 1,5 bilhão, prevê minuta da ANP",
    "summary": "Petrobras poderá usar conteúdo local de Tupi para cobrir déficit de R$ 1,5 bilhão, prevê minuta da ANP.",
@@ -10606,40 +10588,6 @@
      "paid": false,
      "published": "2026-10-21T15:43:05+00:00",
      "link_real": "https://clickpetroleoegas.com.br/enfil-contrato-petrobras-ufn-iii-fertilizantes-phsn84"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "eeea9ce587b45528",
-   "title": "Petrobras atinge R$ 800 bilhões com novas descobertas de petróleo",
-   "summary": "Petrobras atinge R$ 800 bilhões com novas descobertas de petróleo.",
-   "detalhes": {
-    "valores": [
-     "R$ 800 bilhões"
-    ]
-   },
-   "category": "Descobertas",
-   "relevance": 27,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [
-     "Petrobras"
-    ],
-    "servicos": []
-   },
-   "published": "2026-10-19T08:20:03+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "Correio do Povo Penedo",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT0dfWkpSbGVqWklTT0JCSWVkaWFYQ2dFVjc1amM2cGpYSk9OX0UtY1d4ZEpCM19LRzlrekRzaUp6eUdtZnJmLUM1bTV2RXJDN1Zkek43cnJVXy1wS0xNeEtvel9ha0tFdm9rXzJqLTdiRVQ4M2FJdF9MOHpQUkE2a21mZEh1RE9VaW4yeFhtSHpRRFZCLTdKM0lrY21YZjJxNElnaGVJdnFoaldWUTB2V2VhdXE3dw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T08:20:03+00:00",
-     "link_real": null
     }
    ],
    "has_paid": false,
@@ -11204,6 +11152,137 @@
    "aviso_paga": ""
   },
   {
+   "id": "ea8d540f9a632dcb",
+   "title": "Empresa da Petrobras com 131 mulheres a bordo de navios recebe mais de 182 mil inscrições de mulheres e terá paridade de gênero em concurso",
+   "summary": "- Empresa da Petrobras com 131 mulheres a bordo de navios recebe mais de 182 mil inscrições de mulheres e terá paridade de gênero em concurso - Capital do petróleo abre 910 vagas para quem arruma quartos, prepara comida, dirige caminhões, solda tubulações e até opera guindastes - Cidade que virou base da Petrobras em águas profundas tem US$ 22 bilhões em investimentos previstos pela estatal até 2028 - Mineradora que opera a 60% prepara mais de 700 vagas para quem trabalha com máquinas, elétrica e manutenção em 2027 É a maior participação feminina dos últimos dez anos nos processos seletivos da empresa. A Transpetro informou nesta quarta-feira, 2 de dezembro de 2026, que as mulheres somam cerca de 40% das mais de 451 mil inscrições do concurso, a maior participação feminina em dez anos Tem cada vez mais mulher querendo trabalhar em navio, duto e terminal de petróleo. No concurso de 2023, as mulheres eram 33% dos inscritos.",
+   "detalhes": {
+    "valores": [
+     "US$ 22 bilhões"
+    ],
+    "percentual": [
+     "40%",
+     "60%",
+     "33%",
+     "18%",
+     "25%",
+     "2%"
+    ],
+    "datas": [
+     "dezembro de 2026",
+     "2026",
+     "2028",
+     "2027",
+     "2023",
+     "Janeiro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 15,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [
+     "Petrobras"
+    ],
+    "servicos": []
+   },
+   "published": "2026-12-02T20:27:55+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/empresa-da-petrobras-com-131-mulheres-a-bordo-de-navios-recebe-mais-de-182-mil-inscricoes-de-mulheres-e-tera-paridade-de-genero-em-concurso-btl96-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:27:55+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/empresa-da-petrobras-com-131-mulheres-a-bordo-de-navios-recebe-mais-de-182-mil-inscricoes-de-mulheres-e-tera-paridade-de-genero-em-concurso-btl96-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "fdd19c4f46ac170b",
+   "title": "Empresa da Petrobras que recebeu 62 navios em 2000 opera cerca de 8,4 mil km de dutos e possui 46 terminais",
+   "summary": "- Empresa da Petrobras com 131 mulheres a bordo de navios recebe mais de 182 mil inscrições de mulheres e terá paridade de gênero em concurso - Capital do petróleo abre 910 vagas para quem arruma quartos, prepara comida, dirige caminhões, solda tubulações e até opera guindastes - Cidade que virou base da Petrobras em águas profundas tem US$ 22 bilhões em investimentos previstos pela estatal até 2028 - Mineradora que opera a 60% prepara mais de 700 vagas para quem trabalha com máquinas, elétrica e manutenção em 2027 Multimodal quer dizer que ela usa mais de um tipo de transporte. Empresa da Petrobras que recebeu 62 navios em 2000 opera cerca de 8,4 mil km de dutos e possui 46 terminais. A Transpetro nasceu em 1998, é a maior subsidiária da Petrobras e move petróleo, combustíveis e biocombustíveis por cerca de 8,4 mil km de dutos, 46 terminais e 33 navios O nome Transpetro está na boca de muita gente agora por causa do concurso.",
+   "detalhes": {
+    "valores": [
+     "US$ 22 bilhões",
+     "R$ 471 milhões",
+     "R$ 1,1 bilhão"
+    ],
+    "percentual": [
+     "60%"
+    ],
+    "profundidade": [
+     "8,4 mil km",
+     "9 mil km"
+    ],
+    "datas": [
+     "2028",
+     "2027",
+     "2025",
+     "junho",
+     "2022",
+     "2023"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 15,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [
+     "Petrobras"
+    ],
+    "servicos": []
+   },
+   "published": "2026-12-02T20:14:37+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/empresa-da-petrobras-que-recebeu-62-navios-em-2000-opera-cerca-de-8-4-mil-km-de-dutos-e-possui-46-terminais-btl96-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:14:37+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/empresa-da-petrobras-que-recebeu-62-navios-em-2000-opera-cerca-de-8-4-mil-km-de-dutos-e-possui-46-terminais-btl96-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "17e44df94f26e0f2",
+   "title": "O imbróglio de um navio estratégico para os negócios da Petrobras",
+   "summary": "O imbróglio de um navio estratégico para os negócios da Petrobras.",
+   "detalhes": {},
+   "category": "Operadoras e IOCs",
+   "relevance": 15,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [
+     "Petrobras"
+    ],
+    "servicos": []
+   },
+   "published": "2026-12-02T17:00:21+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "VEJA",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGxDOU5NblM4SkVJVDZVRUJyLXRkT3JBUzJNel83X1VVeHY3UnZ6SExWS3ltYTczQzRCaGoxVEs4dkV6Q041ZUgtVjVUeDJkSXdzbnJTMU1nZmR2NEZzQmRnXzhHQjcxOW41a2VHOXdDbDlTbWZDcFBldm1JNkFSYk5IZEE4dTQzaDF4RFBNUVNSakMyVWRUb0VNLXJ1UHptdWpZ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T17:00:21+00:00",
+     "link_real": null
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
    "id": "f92c0bfdf062ee78",
    "title": "Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas dia 7 para reciclagem",
    "summary": "Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas para reciclagem. Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas dia 7 para reciclagem.",
@@ -11218,7 +11297,7 @@
     "servicos": []
    },
    "published": "2026-12-01T21:59:04+00:00",
-   "n_sources": 2,
+   "n_sources": 3,
    "sources": [
     {
      "name": "InfoMoney",
@@ -11226,6 +11305,14 @@
      "type": "aberta",
      "paid": false,
      "published": "2026-12-01T21:59:04+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Folha PE",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbkhSTjBrMWRtcGJPSnJmb09fQ1Zld2tIWFhOVDVJcjFoMFpHNXlpVHA0MWRkU0xEcENXRmd2U0F6Q3BrbnZ0blJpdGVkWm53UUpIcU01T2k3QWxHNjhWdjIzM3kxQ19lcTVjaGxJVTdySjUxSnVOTHhWT0xLblpTdEhlajFQaE8ySTBCTEFYSTcxZXRyeTVtWW10Nkw5UVRKUXpMRWxEQzlrTjRGTGdvMFlsb21BUdIBtgFBVV95cUxQbkhSTjBrMWRtcGJPSnJmb09fQ1Zld2tIWFhOVDVJcjFoMFpHNXlpVHA0MWRkU0xEcENXRmd2U0F6Q3BrbnZ0blJpdGVkWm53UUpIcU01T2k3QWxHNjhWdjIzM3kxQ19lcTVjaGxJVTdySjUxSnVOTHhWT0xLblpTdEhlajFQaE8ySTBCTEFYSTcxZXRyeTVtWW10Nkw5UVRKUXpMRWxEQzlrTjRGTGdvMFlsb21BUQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-01T21:36:00+00:00",
      "link_real": null
     },
     {
@@ -15148,7 +15235,7 @@
     "servicos": []
    },
    "published": "2026-10-19T18:28:44+00:00",
-   "n_sources": 2,
+   "n_sources": 1,
    "sources": [
     {
      "name": "TV Prefeito",
@@ -15157,14 +15244,6 @@
      "paid": false,
      "published": "2026-10-19T18:28:44+00:00",
      "link_real": null
-    },
-    {
-     "name": "Agência Gov",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDkybXgwOFpuN1ZqVDZ6ajF2ZjJRTkVXaUgxSTlxVXUybW1EM2JPaGkyNzJFa3NkNFM2TnFCMmt6R3M0ZGdQbk9TeHVjZ1ZRYnBSMGJ2SUNkTDdnNjJHWmQ4blVOcTlHT0QwZ1l3SHlZS1dLTDhOOHpZSHRGelNXd0t3bnBiUjZjX2o1MktNVE0zRnZxaVlFbGUyMDY2aDhBZ1RKemZwaXN6ZXU1V2x4YjRDYw?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T03:00:00+00:00",
-     "link_real": null
     }
    ],
    "has_paid": false,
@@ -15172,29 +15251,225 @@
    "aviso_paga": ""
   },
   {
-   "id": "4178f453d0e87ecf",
-   "title": "Petrobras recebe plataforma de Singapura, e empregos ficam no exterior",
-   "summary": "Petrobras recebe plataforma de Singapura, e empregos ficam no exterior.",
-   "detalhes": {},
-   "category": "Operadoras e IOCs",
-   "relevance": 15,
+   "id": "a2f7d552b27f38b6",
+   "title": "Araçuaí, Pirapora e Pedro Leopoldo levam 18 projetos do primeiro leilão de baterias e Minas fica atrás só da Bahia em potência contratada",
+   "summary": "Onde ficam os projetos Os 18 projetos mineiros estão em três cidades, segundo a FIEMG: - Araçuaí, Pirapora e Pedro Leopoldo levam 18 projetos do primeiro leilão de baterias e Minas fica atrás só da Bahia em potência contratada - Por que usinas solares e eólicas no Brasil são obrigadas a desligar mesmo com sol e vento sobrando e quem perde com a energia jogada fora - ENGIE leva dois projetos no primeiro leilão de baterias do Brasil e vai investir cerca de R$ 1,94 bilhão na Bahia com entrega a partir de 2028 - O que são as baterias gigantes que guardam a energia do sol e do vento para os horários de pico e que o Brasil contratou em leilão inédito - Araçuaí: 9 projetos, no Vale do Jequitinhonha; - Pirapora: 6 projetos, no Norte de Minas; - Pedro Leopoldo: 3 projetos, na Região Metropolitana de Belo Horizonte. O preço médio caiu 53,58% em relação ao preço inicial, e o investimento previsto é de R$ 14,91 bilhões. Os projetos mineiros somam 544,4 MW e investimento estimado de R$ 2,9 bilhões, e metade deles fica no Vale do Jequitinhonha, a região do lítio O primeiro leilão de baterias do Brasil não foi só da Bahia.",
+   "detalhes": {
+    "valores": [
+     "R$ 2,9 bilhões",
+     "R$ 1,94 bilhão",
+     "R$ 14,91 bilhões",
+     "R$ 50 bilhões"
+    ],
+    "percentual": [
+     "53,58%"
+    ],
+    "datas": [
+     "dezembro de 2026",
+     "2028",
+     "dezembro",
+     "2025",
+     "2026",
+     "agosto de 2028"
+    ]
+   },
+   "category": "Bids e Licitações",
+   "relevance": 14,
    "entities": {
     "campos_blocos": [],
-    "operadoras": [
-     "Petrobras"
-    ],
+    "operadoras": [],
     "servicos": []
    },
-   "published": "2026-10-19T07:00:00+00:00",
+   "published": "2026-12-03T15:04:16+00:00",
    "n_sources": 1,
    "sources": [
     {
-     "name": "Monitor Mercantil",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQllMWlpwOFNpV3hsZ2tZN1pFZlYzQldPbnRUMXZZSXlTTmZUMzFUX0ZtQlFEcUFhbkRKX0s0QTAzN0ZtaDJmSHNKSmp0alpvdkR4TVEwWkF6OXBqVmxsU1locjYwdEFyaEFZb290bUhuMGJvb0h4NFZfbE5EaHFVSXFWR0sxeUVtajhYT3gwVVNjYnpQQUFCQ0FOa05Xb1I2dWl3bg?oc=5",
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/aracuai-pirapora-e-pedro-leopoldo-levam-18-projetos-do-primeiro-leilao-de-baterias-e-minas-fica-atras-so-da-bahia-em-potencia-contratada-mhbb01",
      "type": "aberta",
      "paid": false,
-     "published": "2026-10-19T07:00:00+00:00",
-     "link_real": null
+     "published": "2026-12-03T15:04:16+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/aracuai-pirapora-e-pedro-leopoldo-levam-18-projetos-do-primeiro-leilao-de-baterias-e-minas-fica-atras-so-da-bahia-em-potencia-contratada-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "ea0045d548942368",
+   "title": "LEILÃO DE SISTEMAS DE ARMAZENAMENTO DE ENERGIA REFORÇA ABASTECIMENTO E INJETA BILHÕES NA ECONOMIA",
+   "summary": "Ele registrou um deságio médio de 53,58% em relação ao preço-teto de R$ 1,76 milhão por MW ao ano, com preço médio de contratação de R$ 817,03 mil por MW ao ano. A contratação assegura à empresa uma Receita Fixa anual consolidada de aproximadamente R$ 263,7 milhões ao longo de 15 anos, com início de suprimento previsto para agosto de 2028. LEILÃO DE SISTEMAS DE ARMAZENAMENTO DE ENERGIA REFORÇA ABASTECIMENTO E INJETA BILHÕES NA ECONOMIA O primeiro leilão de contratação de sistemas de armazenamento de energia elétrica em baterias do Brasil, movimentou R$ 14,91 bilhões em investimentos previstos, com a contratação de 2,17 gigawatts (GW) de potência, distribuídos em 69 empreendimentos em nove estados do País.",
+   "detalhes": {
+    "valores": [
+     "R$ 14,91 bilhões",
+     "R$ 1,76 milhão",
+     "R$ 817,03 mi",
+     "R$ 33,57 bilhões",
+     "R$ 1,94 bilhão",
+     "R$ 263,7 milhões"
+    ],
+    "percentual": [
+     "53,58%",
+     "53%"
+    ],
+    "datas": [
+     "agosto de 2028",
+     "2026"
+    ]
+   },
+   "category": "Bids e Licitações",
+   "relevance": 14,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T15:00:54+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/leilao-de-sistemas-de-armazenamento-de-energia-reforca-abastecimento-e-injeta-bilhoes-na-economia",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T15:00:54+00:00",
+     "link_real": "https://petronoticias.com.br/leilao-de-sistemas-de-armazenamento-de-energia-reforca-abastecimento-e-injeta-bilhoes-na-economia/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "498dcdbcffce7ccc",
+   "title": "ENGIE leva dois projetos no primeiro leilão de baterias do Brasil e vai investir cerca de R$ 1,94 bilhão na Bahia com entrega a partir de 2028",
+   "summary": "ENGIE leva dois projetos no primeiro leilão de baterias do Brasil e vai investir cerca de R$ 1,94 bilhão na Bahia com entrega a partir de 2028. Os dois projetos As duas baterias ficam na Bahia, segundo a ENGIE: - Araçuaí, Pirapora e Pedro Leopoldo levam 18 projetos do primeiro leilão de baterias e Minas fica atrás só da Bahia em potência contratada - Por que usinas solares e eólicas no Brasil são obrigadas a desligar mesmo com sol e vento sobrando e quem perde com a energia jogada fora - ENGIE leva dois projetos no primeiro leilão de baterias do Brasil e vai investir cerca de R$ 1,94 bilhão na Bahia com entrega a partir de 2028 - O que são as baterias gigantes que guardam a energia do sol e do vento para os horários de pico e que o Brasil contratou em leilão inédito - Campo Largo (BA): 180 MW de potência comercializada e receita anual de R$ 164,3 milhões; - Juazeiro (BA): 120 MW de potência comercializada e receita anual de R$ 99,4 milhões. O preço médio caiu 53,58% em relação ao preço inicial, o que a agência calcula como uma economia de R$ 33,57 bilhões.",
+   "detalhes": {
+    "valores": [
+     "R$ 1,94 bilhão",
+     "R$ 263,7 milhões",
+     "R$ 164,3 milhões",
+     "R$ 99,4 milhões",
+     "R$ 33,57 bilhões"
+    ],
+    "percentual": [
+     "53,58%"
+    ],
+    "datas": [
+     "2028",
+     "dezembro de 2026",
+     "agosto de 2028",
+     "dezembro"
+    ]
+   },
+   "category": "Bids e Licitações",
+   "relevance": 14,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T14:56:40+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/engie-leva-dois-projetos-no-primeiro-leilao-de-baterias-do-brasil-e-vai-investir-cerca-de-r-1-94-bilhao-na-bahia-com-entrega-a-partir-de-2028-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T14:56:40+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/engie-leva-dois-projetos-no-primeiro-leilao-de-baterias-do-brasil-e-vai-investir-cerca-de-r-1-94-bilhao-na-bahia-com-entrega-a-partir-de-2028-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "48e9e1657920c5b1",
+   "title": "O que são as baterias gigantes que guardam a energia do sol e do vento para os horários de pico e que o Brasil contratou em leilão inédito",
+   "summary": "Segundo a Agência Brasil, do governo federal, eles são parecidos com contêineres e abrigam três coisas: - Araçuaí, Pirapora e Pedro Leopoldo levam 18 projetos do primeiro leilão de baterias e Minas fica atrás só da Bahia em potência contratada - Por que usinas solares e eólicas no Brasil são obrigadas a desligar mesmo com sol e vento sobrando e quem perde com a energia jogada fora - ENGIE leva dois projetos no primeiro leilão de baterias do Brasil e vai investir cerca de R$ 1,94 bilhão na Bahia com entrega a partir de 2028 - O que são as baterias gigantes que guardam a energia do sol e do vento para os horários de pico e que o Brasil contratou em leilão inédito - Módulos de baterias: onde a energia fica guardada; - Inversores: aparelhos que convertem a corrente elétrica; - Sistemas de controle e de refrigeração: que comandam a carga e a descarga e seguram a temperatura. Como funciona na prática O leilão que o Brasil fez em 2 de dezembro de 2026 mostra o que o governo espera dessas baterias. O edital exigiu, segundo o Ministério de Minas e Energia: - Tamanho mínimo: 30 megawatts (MW) de potência por projeto; - Fôlego: pelo menos 4 horas de operação contínua a cada ciclo; - Uso: até 2 ciclos por dia e no máximo 366 por ano; - Eficiência: pelo menos 85% da energia que entra tem de voltar para a rede; - Recarga: em até 6 horas; - Comando: carga e descarga seguem as ordens do ONS, na programação do dia e em tempo real.",
+   "detalhes": {
+    "valores": [
+     "R$ 1,94 bilhão",
+     "R$ 14,91 bilhões"
+    ],
+    "percentual": [
+     "85%"
+    ],
+    "datas": [
+     "2028",
+     "dezembro de 2026",
+     "agosto de 2028",
+     "dezembro"
+    ]
+   },
+   "category": "Bids e Licitações",
+   "relevance": 14,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T14:54:55+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/o-que-sao-as-baterias-gigantes-que-guardam-a-energia-do-sol-e-do-vento-para-os-horarios-de-pico-e-que-o-brasil-contratou-em-leilao-inedito-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T14:54:55+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/o-que-sao-as-baterias-gigantes-que-guardam-a-energia-do-sol-e-do-vento-para-os-horarios-de-pico-e-que-o-brasil-contratou-em-leilao-inedito-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "d62c647f6c59c04c",
+   "title": "Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano",
+   "summary": "Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano. Depois de cerca de sete horas de disputa, o deságio chegou a 52,13%, e o preço corrente caiu do teto de R$ 1,76 milhão para cerca de R$ 842 mil por megawatt ao ano, segundo acompanhamento do Canal Solar. - Segundo leilão de baterias, marcado para sexta, pode ser cancelado, e a conta dos dois certames cai no colo dos geradores de energia - Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano - O que é o RenovaBio e como funciona o CBIO, o crédito que distribuidoras de combustível são obrigadas a comprar - Lei do Combustível do Futuro: o que muda na gasolina, no diesel, no gás e na aviação, e quem decide Depois disso, o preço caiu rápido.",
+   "detalhes": {
+    "valores": [
+     "R$ 842 mi",
+     "R$ 1,76 milhão",
+     "R$ 933 mi",
+     "R$ 839.305.",
+     "R$ 920 mi",
+     "R$ 1,58 milhão"
+    ],
+    "percentual": [
+     "52%",
+     "40%",
+     "52,13%",
+     "47%",
+     "52,31%",
+     "12%"
+    ],
+    "datas": [
+     "agosto de 2028"
+    ]
+   },
+   "category": "Bids e Licitações",
+   "relevance": 14,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T22:40:03+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/primeiro-leilao-baterias-brasil-desagio-52-por-cento-ctl01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T22:40:03+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/primeiro-leilao-baterias-brasil-desagio-52-por-cento-ctl01"
     }
    ],
    "has_paid": false,
@@ -17567,6 +17842,1137 @@
      "paid": false,
      "published": "2026-10-28T07:00:00+00:00",
      "link_real": null
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "dcbf148e9ea32d11",
+   "title": "BYD ANUNCIA O MARCO DE DEZ MIL EMPREGOS E A PRODUÇÃO DE 160 MIL CARROS COM POUCO MAIS DE UM ANO DE SUA FÁBRICA EM CAMAÇARI, NA BAHIA",
+   "summary": "Dezembro começa com um quadro de funcionários quase três vezes maior que o de março e um motivo especial de orgulho: 96% deles são baianos e 49% são de Camaçari. Em março, eram 3,5 mil colaboradores. Em setembro, já eram 8 mil.",
+   "detalhes": {
+    "percentual": [
+     "96%",
+     "49%"
+    ],
+    "datas": [
+     "março",
+     "setembro",
+     "Dezembro",
+     "julho"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T16:00:16+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/byd-anuncia-o-marco-de-dez-mil-empregos-e-a-producao-de-160-mil-carros-com-pouco-mais-de-um-ano-de-sua-fabrica-em-camacari-na-bahia",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T16:00:16+00:00",
+     "link_real": "https://petronoticias.com.br/byd-anuncia-o-marco-de-dez-mil-empregos-e-a-producao-de-160-mil-carros-com-pouco-mais-de-um-ano-de-sua-fabrica-em-camacari-na-bahia/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "2630d9dc5bf7c4ff",
+   "title": "Por que usinas solares e eólicas no Brasil são obrigadas a desligar mesmo com sol e vento sobrando e quem perde com a energia jogada fora",
+   "summary": "- Araçuaí, Pirapora e Pedro Leopoldo levam 18 projetos do primeiro leilão de baterias e Minas fica atrás só da Bahia em potência contratada - Por que usinas solares e eólicas no Brasil são obrigadas a desligar mesmo com sol e vento sobrando e quem perde com a energia jogada fora - ENGIE leva dois projetos no primeiro leilão de baterias do Brasil e vai investir cerca de R$ 1,94 bilhão na Bahia com entrega a partir de 2028 - O que são as baterias gigantes que guardam a energia do sol e do vento para os horários de pico e que o Brasil contratou em leilão inédito Quem dá a ordem é o Operador Nacional do Sistema Elétrico (ONS), entidade privada sem fins lucrativos que funciona sob regulação da Agência Nacional de Energia Elétrica (ANEEL). De 2024 para 2025, a geração somada das usinas solares e eólicas passou de 23,7% para 26,4% de tudo o que foi gerado no país, segundo a Empresa de Pesquisa Energética (EPE), citada pela Agência Brasil. No mesmo período, as hidrelétricas, principal fonte do país, caíram de 56,1% para 51,7%.",
+   "detalhes": {
+    "valores": [
+     "R$ 1,94 bilhão"
+    ],
+    "percentual": [
+     "23,7%",
+     "26,4%",
+     "56,1%",
+     "51,7%"
+    ],
+    "datas": [
+     "2028",
+     "2024",
+     "2025",
+     "dezembro de 2026",
+     "agosto de 2028"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T15:01:27+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/por-que-usinas-solares-e-eolicas-no-brasil-sao-obrigadas-a-desligar-mesmo-com-sol-e-vento-sobrando-e-quem-perde-com-a-energia-jogada-fora-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T15:01:27+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/por-que-usinas-solares-e-eolicas-no-brasil-sao-obrigadas-a-desligar-mesmo-com-sol-e-vento-sobrando-e-quem-perde-com-a-energia-jogada-fora-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "ddc903f03296c5e1",
+   "title": "Como uma falha numa linha do Ceará virou o apagão que deixou cerca de 29 milhões de brasileiros sem luz em 25 estados e no DF em 2023",
+   "summary": "- Araçuaí, Pirapora e Pedro Leopoldo levam 18 projetos do primeiro leilão de baterias e Minas fica atrás só da Bahia em potência contratada - Por que usinas solares e eólicas no Brasil são obrigadas a desligar mesmo com sol e vento sobrando e quem perde com a energia jogada fora - ENGIE leva dois projetos no primeiro leilão de baterias do Brasil e vai investir cerca de R$ 1,94 bilhão na Bahia com entrega a partir de 2028 - O que são as baterias gigantes que guardam a energia do sol e do vento para os horários de pico e que o Brasil contratou em leilão inédito Na primeira nota, divulgada naquela mesma manhã, o Ministério de Minas e Energia falava em 16 mil MW interrompidos no Norte e no Nordeste, com efeito também no Sudeste. Em 24 de novembro de 2026, a agência confirmou mais de R$ 146,43 milhões em multas ligadas ao apagão, em 34 processos. Em 1º de dezembro de 2026, ainda negou recursos e manteve outras multas que, somadas, passam de R$ 6 milhões, contra 34 usinas, segundo a ANEEL.",
+   "detalhes": {
+    "valores": [
+     "R$ 1,94 bilhão",
+     "R$ 146,43 milhões",
+     "R$ 6 milhões"
+    ],
+    "percentual": [
+     "27%",
+     "70%"
+    ],
+    "datas": [
+     "2023",
+     "agosto de 2023",
+     "2028",
+     "outubro de 2023",
+     "novembro de 2026",
+     "dezembro de 2026"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T14:45:58+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/como-uma-falha-numa-linha-do-ceara-virou-o-apagao-que-deixou-cerca-de-29-milhoes-de-brasileiros-sem-luz-em-25-estados-e-no-df-em-2023-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T14:45:58+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/como-uma-falha-numa-linha-do-ceara-virou-o-apagao-que-deixou-cerca-de-29-milhoes-de-brasileiros-sem-luz-em-25-estados-e-no-df-em-2023-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "7c8683d7e17c7608",
+   "title": "Gigante chinesa do túnel Santos–Guarujá recebe do governo a lista de rodovias e ferrovias que o Brasil quer conceder e promete estudar",
+   "summary": "O ministro dos Transportes, George Santoro, apresentou em 1º de dezembro de 2026 a carteira de projetos do governo à CCCC, e o presidente da empresa, Hailiang Song, disse que os técnicos vão analisar o material Uma das maiores construtoras da China saiu de Brasília com a lista de projetos de transporte que o governo federal quer tirar do papel. Na terça-feira, 1º de dezembro de 2026, o ministro dos Transportes, George Santoro, recebeu uma comitiva da China Communications Construction Company (CCCC) e apresentou as oportunidades de investimento na carteira de ativos logísticos do governo federal. Segundo o ministério, ela já participa de dois projetos grandes no país: - Gigante chinesa do túnel Santos–Guarujá recebe do governo a lista de rodovias e ferrovias que o Brasil quer conceder e promete estudar - Quem é a CCCC, a gigante chinesa que liga estradas e trilhos a portos e está no túnel Santos–Guarujá e na ponte Salvador–Itaparica - ANTT prevê 11 leilões de rodovias federais em 2027 e quer chegar a metade da malha concedida até 2030 com contratos de 30 anos e pedágio sem cancela - Como funciona a concessão de rodovias e o que a empresa privada precisa fazer em troca do pedágio que cobra de quem passa - Túnel Santos–Guarujá (SP): em parceria com o grupo português Mota-Engil, ajuda a implantar o túnel imerso que vai ligar as duas cidades do litoral paulista; - Ponte Salvador–Ilha de Itaparica (BA): integra o consórcio responsável pela construção e pela operação da ponte.",
+   "detalhes": {
+    "datas": [
+     "dezembro de 2026",
+     "2027",
+     "2030"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T14:34:01+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/gigante-chinesa-do-tunel-santos-guaruja-recebe-do-governo-a-lista-de-rodovias-e-ferrovias-que-o-brasil-quer-conceder-e-promete-estudar-btl96",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T14:34:01+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/gigante-chinesa-do-tunel-santos-guaruja-recebe-do-governo-a-lista-de-rodovias-e-ferrovias-que-o-brasil-quer-conceder-e-promete-estudar-btl96"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "8556009310374ac1",
+   "title": "Quem é a CCCC, a gigante chinesa que liga estradas e trilhos a portos e está no túnel Santos–Guarujá e na ponte Salvador–Itaparica",
+   "summary": "- Gigante chinesa do túnel Santos–Guarujá recebe do governo a lista de rodovias e ferrovias que o Brasil quer conceder e promete estudar - Quem é a CCCC, a gigante chinesa que liga estradas e trilhos a portos e está no túnel Santos–Guarujá e na ponte Salvador–Itaparica - ANTT prevê 11 leilões de rodovias federais em 2027 e quer chegar a metade da malha concedida até 2030 com contratos de 30 anos e pedágio sem cancela - Como funciona a concessão de rodovias e o que a empresa privada precisa fazer em troca do pedágio que cobra de quem passa A CCCC é uma estatal. Foi uma das quatro primeiras empresas chinesas a disputar obras fora do país; - 1980: nasce a China Harbor Engineering, especializada em portos; - 2005: em dezembro, os grupos das duas se fundem e formam o CCCG; - 2006: em dezembro, a CCCC, braço do grupo, abre capital na Bolsa de Hong Kong. Segundo o portal, em 2020 a revista americana ENR, especializada em engenharia, apontou o grupo como a maior empreiteira da Ásia pelo 14º ano seguido.",
+   "detalhes": {
+    "percentual": [
+     "80%"
+    ],
+    "datas": [
+     "2027",
+     "2030",
+     "dezembro",
+     "2020",
+     "dezembro de 2019",
+     "dezembro de 2026"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T14:31:29+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/quem-e-a-cccc-a-gigante-chinesa-que-liga-estradas-e-trilhos-a-portos-e-esta-no-tunel-santos-guaruja-e-na-ponte-salvador-itaparica-btl96",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T14:31:29+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/quem-e-a-cccc-a-gigante-chinesa-que-liga-estradas-e-trilhos-a-portos-e-esta-no-tunel-santos-guaruja-e-na-ponte-salvador-itaparica-btl96/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "69901114ed1983ef",
+   "title": "Por que o Brasil desperdiça 660 mil barris por dia no mar?",
+   "summary": "Por que o Brasil desperdiça 660 mil barris por dia no mar?. Pelo menos 11 plataformas marítimas (FPSOs) em operação nas bacias de Campos, Santos e Espírito Santo acumulam hoje uma capacidade ociosa de 660 mil barris de petróleo por dia, segundo a Empresa de Pesquisa Energética (EPE). Em termos práticos, é quase 20% de toda a produção nacional.",
+   "detalhes": {
+    "producao": [
+     "660 mil barris"
+    ],
+    "percentual": [
+     "20%"
+    ],
+    "datas": [
+     "2020"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T09:00:00+00:00",
+   "n_sources": 2,
+   "sources": [
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/por-que-o-brasil-desperdica-660-mil-barris-por-dia-no-mar",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T09:00:00+00:00",
+     "link_real": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/por-que-o-brasil-desperdica-660-mil-barris-por-dia-no-mar/"
+    },
+    {
+     "name": "agência eixos",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYkQ2c29hRkxGTy1EQVFiT0RCa1N6ZUhmSWJMWURrbTNKLUJWeHVCQ2w2SUFaNS1ZcnBWYUlMWXNDdGhLNDJFOXRtblM0NWQyZFNmblZnTjFnT0djdC1YQVVUOWhabmVQWlZaM3NoWS1aLUtvRjZsblhnQVZJcDN6TWg3SWVxYXJ2TzhiM3J2U2JiNW9zX1BnUFptVWZPX0RmOTJTM1RuRlpWV3NfbFQxMQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T09:00:00+00:00",
+     "link_real": null
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "e8f3d2c10a964b0c",
+   "title": "O CRESCIMENTO DO USO DE BIODIESEL NO BRASIL EM 2027 DEPENDE MAIS DE SUA REGULAÇÃO DO QUE DA CAPACIDADE INSTALADA NO PAÍS",
+   "summary": "O Estado produziu cerca de 1,47 bilhões de litros no primeiro semestre de 2026, o que representa um aumento de aproximadamente 11,10% sobre o ano anterior (2025) com produção de 1,29 bilhões de litros, destacando que o Estado possui capacidade autorizada de 1,95 bilhões de litros ao ano e havia uma expectativa que o setor em Mato Grosso assumisse a liderança nacional de produção neste ano de 2026. Já no plano nacional, a estimativa da ANP apontava uma produção de 10,7 bilhões de litros para 2026, contra 9,8 bilhões realizados em 2025, um aumento equivalente a 8,6%, com utilização média de 69% da capacidade instalada. A produção nacional de setembro de 2026, por exemplo, foi de 910,3 mil metros cúbicos, leve queda frente a agosto, o que reflete a dinâmica normal de programação, contratos e retiradas pelas distribuidoras, e não um choque provocado pelos eventos políticos ou esportivos.",
+   "detalhes": {
+    "percentual": [
+     "11,10%",
+     "8,6%",
+     "69%",
+     "15%",
+     "16%",
+     "25,7%"
+    ],
+    "profundidade": [
+     "910,3 mil metros"
+    ],
+    "datas": [
+     "2027",
+     "2026",
+     "2025",
+     "2024",
+     "setembro de 2026",
+     "agosto"
+    ]
+   },
+   "category": "Opinião e Regulatório",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T07:00:41+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/291074-2",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T07:00:41+00:00",
+     "link_real": "https://petronoticias.com.br/291074-2/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "3e268cf546023a4c",
+   "title": "Vitória supera São Paulo e Rio de Janeiro e lidera ranking de imóveis mais caros entre 22 capitais, com metro quadrado de R$ 15.979",
+   "summary": "- Reserva de emergência de petróleo dos EUA cai a 270 milhões de barris e empata com o nível de agosto de 1982 - Após 14 anos de espera, Quênia inicia produção de petróleo com projeto de US$ 14 bilhões e prevê alcançar 50 mil barris por dia até 2032 - Vitória supera São Paulo e Rio de Janeiro e lidera ranking de imóveis mais caros entre 22 capitais, com metro quadrado de R$ 15.979 - Niterói reúne especialistas para discutir o futuro da Economia Azul no Brasil e oportunidades de negócios nos portos, na indústria naval e no turismo Desenvolvido pela Fundação Instituto de Pesquisas Econômicas (Fipe) em parceria com o Grupo OLX, o levantamento acompanha os preços anunciados de imóveis residenciais em 56 cidades brasileiras. A diferença estimada entre apartamentos de 100 metros quadrados em Vitória e no Rio de Janeiro chega a R$ 453.300. Vitória supera São Paulo e Rio de Janeiro e lidera ranking de imóveis mais caros entre 22 capitais, com metro quadrado de R$ 15.979.",
+   "detalhes": {
+    "valores": [
+     "R$ 15.979.",
+     "US$ 14 bilhões",
+     "R$ 15.979",
+     "R$ 10.100",
+     "R$ 13.747.",
+     "R$ 20 mi"
+    ],
+    "producao": [
+     "50 mil barris"
+    ],
+    "percentual": [
+     "12,60%",
+     "58%",
+     "30%",
+     "39,6%",
+     "0,25%",
+     "12,55%"
+    ],
+    "profundidade": [
+     "100 metros"
+    ],
+    "datas": [
+     "Janeiro",
+     "novembro de 2026",
+     "agosto",
+     "2032",
+     "2026",
+     "novembro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T02:00:58+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/vitoria-supera-sao-paulo-e-rio-de-janeiro-e-lidera-ranking-de-imoveis-mais-caros-entre-22-capitais-com-metro-quadrado-de-r-15-979-fpsv",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T02:00:58+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/vitoria-supera-sao-paulo-e-rio-de-janeiro-e-lidera-ranking-de-imoveis-mais-caros-entre-22-capitais-com-metro-quadrado-de-r-15-979-fpsv"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "b4ca92ab677d8aeb",
+   "title": "Niterói reúne especialistas para discutir o futuro da Economia Azul no Brasil e oportunidades de negócios nos portos, na indústria naval e no turismo",
+   "summary": "- Reserva de emergência de petróleo dos EUA cai a 270 milhões de barris e empata com o nível de agosto de 1982 - Após 14 anos de espera, Quênia inicia produção de petróleo com projeto de US$ 14 bilhões e prevê alcançar 50 mil barris por dia até 2032 - Vitória supera São Paulo e Rio de Janeiro e lidera ranking de imóveis mais caros entre 22 capitais, com metro quadrado de R$ 15.979 - Niterói reúne especialistas para discutir o futuro da Economia Azul no Brasil e oportunidades de negócios nos portos, na indústria naval e no turismo As discussões colocaram em evidência um desafio econômico brasileiro: ampliar a participação das atividades marítimas no desenvolvimento nacional sem comprometer os recursos naturais que sustentam essas cadeias produtivas. Segundo o Banco Nacional de Desenvolvimento Econômico e Social (BNDES), desde o lançamento do programa BNDES Azul, em 2024, foram mobilizados R$ 455 milhões em iniciativas socioambientais relacionadas à Economia Azul. Entre as ações anunciadas pelo banco em 2026 estão: - R$ 32 milhões: apoio ao Planejamento Espacial Marinho brasileiro; - R$ 47 milhões: iniciativas de conservação dos manguezais; - R$ 256 milhões: apoio a 17 projetos relacionados a corais e ilhas oceânicas.",
+   "detalhes": {
+    "valores": [
+     "US$ 14 bilhões",
+     "R$ 15.979",
+     "R$ 455 milhões",
+     "R$ 32 milhões",
+     "R$ 47 milhões",
+     "R$ 256 milhões"
+    ],
+    "producao": [
+     "50 mil barris"
+    ],
+    "datas": [
+     "Janeiro",
+     "2026",
+     "novembro",
+     "agosto",
+     "2032",
+     "2024"
+    ]
+   },
+   "category": "Novas Tecnologias",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-03T01:42:54+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/niteroi-reune-especialistas-para-discutir-o-futuro-da-economia-azul-no-brasil-e-oportunidades-de-negocios-nos-portos-na-industria-naval-e-no-turismo-fpsv",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-03T01:42:54+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/niteroi-reune-especialistas-para-discutir-o-futuro-da-economia-azul-no-brasil-e-oportunidades-de-negocios-nos-portos-na-industria-naval-e-no-turismo-fpsv"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "3efe0123a81f9b09",
+   "title": "Mercado regulado de carbono pode começar com cotas gratuitas no Brasil",
+   "summary": "Encerrado nesta noite, o LRCAP de baterias contratou 2 GW, com receita fixa de R$ 820,3 mil/MW.ano, valor 53,4% abaixo do preço-teto e 65,8% inferior à média das termelétricas contratadas em março. Com deságio acima de 50%, a Absae calcula economia de R$ 4,1 bilhões por ano em benefícios ao consumidor. A agência eixos apurou que a definição do órgão caminha junto com a formação da equipe de Lula 4, e a MP pode ficar para 2027.",
+   "detalhes": {
+    "valores": [
+     "R$ 820,3 mi",
+     "R$ 4,1 bilhões"
+    ],
+    "percentual": [
+     "53,4%",
+     "65,8%",
+     "50%"
+    ],
+    "datas": [
+     "2027",
+     "outubro",
+     "janeiro de 2027",
+     "2026",
+     "março"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T23:46:55+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/newsletters/dialogos-da-transicao/mercado-regulado-de-carbono-pode-comecar-com-cotas-gratuitas-no-brasil",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T23:46:55+00:00",
+     "link_real": "https://eixos.com.br/newsletters/dialogos-da-transicao/mercado-regulado-de-carbono-pode-comecar-com-cotas-gratuitas-no-brasil/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "d4192d126a92208c",
+   "title": "Segundo leilão de baterias, marcado para sexta, pode ser cancelado, e a conta dos dois certames cai no colo dos geradores de energia",
+   "summary": "- Segundo leilão de baterias, marcado para sexta, pode ser cancelado, e a conta dos dois certames cai no colo dos geradores de energia - Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano - O que é o RenovaBio e como funciona o CBIO, o crédito que distribuidoras de combustível são obrigadas a comprar - Lei do Combustível do Futuro: o que muda na gasolina, no diesel, no gás e na aviação, e quem decide A diferença está na origem dos equipamentos. Por que o certame pode ser cancelado O primeiro leilão terminou a quarta-feira com deságio acima de 52%, segundo acompanhamento da imprensa especializada, e preço corrente perto de R$ 842 mil por MW ao ano. Se for mantido, o certame de sexta será aberto a qualquer sistema de baterias, sem exigência de conteúdo nacional, com preço-teto de R$ 1,58 milhão por megawatt ao ano.",
+   "detalhes": {
+    "valores": [
+     "R$ 1,58 milhão",
+     "R$ 842 mi",
+     "R$ 1,76 milhão",
+     "R$ 6,26 bilhões",
+     "R$ 94 bilhões",
+     "R$ 5,5 bilhões"
+    ],
+    "percentual": [
+     "52%",
+     "11%",
+     "50%"
+    ],
+    "datas": [
+     "agosto de 2028",
+     "2025",
+     "2027",
+     "novembro",
+     "2026"
+    ]
+   },
+   "category": "Bids e Licitações",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T23:01:02+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/leilao-baterias-sexta-quem-paga-conta-geradores-ctl01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T23:01:02+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/leilao-baterias-sexta-quem-paga-conta-geradores-ctl01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "0cbc81a0cb2ca875",
+   "title": "O que é o RenovaBio e como funciona o CBIO, o crédito que distribuidoras de combustível são obrigadas a comprar",
+   "summary": "- Segundo leilão de baterias, marcado para sexta, pode ser cancelado, e a conta dos dois certames cai no colo dos geradores de energia - Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano - O que é o RenovaBio e como funciona o CBIO, o crédito que distribuidoras de combustível são obrigadas a comprar - Lei do Combustível do Futuro: o que muda na gasolina, no diesel, no gás e na aviação, e quem decide Diferentemente das misturas obrigatórias, como o etanol na gasolina e o biodiesel no diesel, o RenovaBio não mexe na composição do combustível. Segundo a ANP, o objetivo de longo prazo do programa é reduzir em 10% a intensidade de carbono da matriz de combustíveis do transporte brasileiro até 2030. Em termos de redução da intensidade de carbono, em relação a 2018, o percentual vai de 4,6% em 2026 para 11,8% em 2035.",
+   "detalhes": {
+    "valores": [
+     "R$ 842 mi"
+    ],
+    "percentual": [
+     "52%",
+     "10%",
+     "4,6%",
+     "11,8%",
+     "94%",
+     "99%"
+    ],
+    "datas": [
+     "2026",
+     "2035",
+     "dezembro de 2017",
+     "2030",
+     "2025",
+     "abril de 2026"
+    ]
+   },
+   "category": "Opinião e Regulatório",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T22:34:05+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/o-que-e-o-renovabio-e-como-funciona-o-cbio-o-credito-que-distribuidoras-de-combustivel-sao-obrigadas-a-comprar-ctl01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T22:34:05+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/o-que-e-o-renovabio-e-como-funciona-o-cbio-o-credito-que-distribuidoras-de-combustivel-sao-obrigadas-a-comprar-ctl01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "e2c5e9f469cfffad",
+   "title": "Lei do Combustível do Futuro: o que muda na gasolina, no diesel, no gás e na aviação, e quem decide",
+   "summary": "Lei 14.993/2024 autoriza até 35% de etanol na gasolina e 25% de biodiesel no diesel, cria metas para companhias aéreas e produtores de gás e deixa o CNPE no centro das decisões. - Segundo leilão de baterias, marcado para sexta, pode ser cancelado, e a conta dos dois certames cai no colo dos geradores de energia - Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano - O que é o RenovaBio e como funciona o CBIO, o crédito que distribuidoras de combustível são obrigadas a comprar - Lei do Combustível do Futuro: o que muda na gasolina, no diesel, no gás e na aviação, e quem decide Os programas criados são quatro: o ProBioQAV, para o combustível sustentável de aviação; o Programa Nacional de Diesel Verde; o programa de descarbonização dos produtores e importadores de gás natural e de incentivo ao biometano; e as regras para captura e estocagem geológica de carbono. A mistura obrigatória ficou assim: 15% a partir de março de 2025, 16% em março de 2026, 17% em março de 2027, 18% em março de 2028, 19% em março de 2029 e 20% em março de 2030.",
+   "detalhes": {
+    "valores": [
+     "R$ 842 mi",
+     "R$ 100 mi",
+     "R$ 50 milhões"
+    ],
+    "percentual": [
+     "35%",
+     "25%",
+     "52%",
+     "27%",
+     "22%",
+     "15%"
+    ],
+    "datas": [
+     "2024",
+     "outubro de 2024",
+     "agosto de 2025",
+     "agosto de 2026",
+     "2026",
+     "2030"
+    ]
+   },
+   "category": "Opinião e Regulatório",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T22:22:02+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/lei-do-combustivel-do-futuro-o-que-muda-na-gasolina-no-diesel-no-gas-e-na-aviacao-e-quem-decide-ctl01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T22:22:02+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/lei-do-combustivel-do-futuro-o-que-muda-na-gasolina-no-diesel-no-gas-e-na-aviacao-e-quem-decide-ctl01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "623c6b3f54984b38",
+   "title": "Gasolina com 32% de etanol vence no fim de janeiro e governo precisa decidir se prorroga a mistura",
+   "summary": "Gasolina com 32% de etanol vence no fim de janeiro e governo precisa decidir se prorroga a mistura. Resolução do CNPE criou a E32 de forma temporária, por 180 dias a partir de 1º de agosto; prorrogação depende de ato do presidente do conselho e coincide com a entressafra da cana A gasolina E32, que leva 32% de etanol anidro e é vendida em todos os postos do país desde agosto, tem prazo de validade. - Segundo leilão de baterias, marcado para sexta, pode ser cancelado, e a conta dos dois certames cai no colo dos geradores de energia - Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano - O que é o RenovaBio e como funciona o CBIO, o crédito que distribuidoras de combustível são obrigadas a comprar - Lei do Combustível do Futuro: o que muda na gasolina, no diesel, no gás e na aviação, e quem decide O primeiro fixa, “em caráter excepcional e temporário”, a mistura obrigatória de 32% de etanol anidro na gasolina comum em todo o território nacional.",
+   "detalhes": {
+    "valores": [
+     "R$ 842 mi"
+    ],
+    "percentual": [
+     "32%",
+     "30%",
+     "52%",
+     "14,68%",
+     "40%",
+     "35%"
+    ],
+    "datas": [
+     "janeiro",
+     "agosto",
+     "2026",
+     "agosto de 2026",
+     "janeiro de 2027",
+     "julho de 2026"
+    ]
+   },
+   "category": "Opinião e Regulatório",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T22:13:02+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/gasolina-com-32-de-etanol-vence-no-fim-de-janeiro-e-governo-precisa-decidir-se-prorroga-a-mistura-ctl01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T22:13:02+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/gasolina-com-32-de-etanol-vence-no-fim-de-janeiro-e-governo-precisa-decidir-se-prorroga-a-mistura-ctl01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "117ea3d131983976",
+   "title": "Brasil vai responder por 40% do crescimento do etanol no transporte mundial até 2031, projeta Agência Internacional de Energia",
+   "summary": "- Segundo leilão de baterias, marcado para sexta, pode ser cancelado, e a conta dos dois certames cai no colo dos geradores de energia - Primeiro leilão de baterias do Brasil passa de 52% de deságio e preço cai para cerca de R$ 842 mil por MW ao ano - O que é o RenovaBio e como funciona o CBIO, o crédito que distribuidoras de combustível são obrigadas a comprar - Lei do Combustível do Futuro: o que muda na gasolina, no diesel, no gás e na aviação, e quem decide Pelas contas da IEA, a energia renovável usada no transporte passa de 5,5 exajoules em 2025 para quase 9 exajoules em 2031. Brasil vai responder por 40% do crescimento do etanol no transporte mundial até 2031, projeta Agência Internacional de Energia. É o que mostra o relatório Renewables 2026, da Agência Internacional de Energia (IEA, na sigla em inglês), que coloca o Brasil como responsável por 40% de todo o aumento do uso de etanol no transporte rodoviário até 2031.",
+   "detalhes": {
+    "valores": [
+     "R$ 842 mi"
+    ],
+    "percentual": [
+     "40%",
+     "25%",
+     "30%",
+     "20%",
+     "70%",
+     "52%"
+    ],
+    "profundidade": [
+     "41 mil metros",
+     "70 mil metros",
+     "29 mil metros"
+    ],
+    "datas": [
+     "2031",
+     "2026",
+     "2025",
+     "2030",
+     "agosto de 2026",
+     "novembro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T22:04:07+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/brasil-40-por-cento-crescimento-etanol-mundo-iea-2031-ctl01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T22:04:07+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/brasil-40-por-cento-crescimento-etanol-mundo-iea-2031-ctl01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "714f3623112dc1f1",
+   "title": "Mulheres assumem o caixa no campo: participação na gestão financeira do agro salta de 5% para 30% em dez anos",
+   "summary": "- Mulheres assumem o caixa no campo: participação na gestão financeira do agro salta de 5% para 30% em dez anos - Brasil registra maior volume de importação de soja em 23 anos e aproveita safra recorde do Paraguai - Brasil amplia participação no comércio agrícola mundial, exporta US$ 169,2 bilhões e mira liderança global com produtos de maior valor agregado - Brasil amplia rede de representantes agrícolas de 29 para 40 e firma acordos de R$ 26,6 milhões para impulsionar exportações do agronegócio Para medir essa evolução, os pesquisadores confrontaram os dados de 301 mulheres ouvidas em 2016 com as respostas de 311 participantes em 2026. Divulgada em novembro de 2026 pela Associação Brasileira do Agronegócio (ABAG), uma pesquisa mostra que a atuação das entrevistadas na gestão financeira saltou de 5% para 30% em dez anos. Entre as ouvidas na pesquisa de 2026, 60% concordam, totalmente ou em parte, que homens e mulheres não têm as mesmas oportunidades de trabalho.",
+   "detalhes": {
+    "valores": [
+     "US$ 169,2 bilhões",
+     "R$ 26,6 milhões"
+    ],
+    "percentual": [
+     "5%",
+     "30%",
+     "91%",
+     "63%",
+     "9%",
+     "34%"
+    ],
+    "datas": [
+     "novembro de 2026",
+     "2026"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T21:25:05+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/mulheres-assumem-o-caixa-no-campo-participacao-na-gestao-financeira-do-agro-salta-de-5-para-30-em-dez-anos-rpc95",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T21:25:05+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/mulheres-assumem-o-caixa-no-campo-participacao-na-gestao-financeira-do-agro-salta-de-5-para-30-em-dez-anos-rpc95"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "0eac180f06fafd46",
+   "title": "Brasil registra maior volume de importação de soja em 23 anos e aproveita safra recorde do Paraguai",
+   "summary": "- Mulheres assumem o caixa no campo: participação na gestão financeira do agro salta de 5% para 30% em dez anos - Brasil registra maior volume de importação de soja em 23 anos e aproveita safra recorde do Paraguai - Brasil amplia participação no comércio agrícola mundial, exporta US$ 169,2 bilhões e mira liderança global com produtos de maior valor agregado - Brasil amplia rede de representantes agrícolas de 29 para 40 e firma acordos de R$ 26,6 milhões para impulsionar exportações do agronegócio No Paraná, a pressão sobre a oferta aparece na demanda, que continuou forte mesmo depois de uma excelente colheita. Mesmo sendo o maior produtor e exportador de soja do mundo, o Brasil comprou cerca de 1 milhão de toneladas do grão no exterior entre janeiro e 20 de novembro de 2026. Safra histórica do Paraguai leva o Brasil perto do recorde de importação A colheita do Paraguai na temporada 2025/2026 foi estimada em 12 milhões de toneladas, a maior já registrada no país.",
+   "detalhes": {
+    "valores": [
+     "US$ 169,2 bilhões",
+     "R$ 26,6 milhões"
+    ],
+    "percentual": [
+     "5%",
+     "30%"
+    ],
+    "datas": [
+     "janeiro",
+     "novembro de 2026",
+     "2025",
+     "2026"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T20:58:04+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/brasil-registra-maior-volume-de-importacao-de-soja-em-23-anos-rmrm97",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:58:04+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/brasil-registra-maior-volume-de-importacao-de-soja-em-23-anos-rmrm97"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "52f8ac17782b96e1",
+   "title": "BMW chega a 60 mil unidades do X1 produzidas em Santa Catarina após 12 anos; fábrica de Araquari já soma 125 mil veículos",
+   "summary": "- BMW chega a 60 mil unidades do X1 produzidas em Santa Catarina após 12 anos; fábrica de Araquari já soma 125 mil veículos - Geely lança SUV híbrido plug-in flex feito na fábrica da Renault por R$ 194.990, com 262 cv, até 111 km elétricos e três versões - Fiat inicia produção do novo Argo X em Betim após mais de 1 milhão de km de testes e prepara lançamento com nova identidade visual - Toyota convoca recall da Hilux no Brasil por risco de santo-antônio se soltar com o veículo em movimento Desde então, o SUV mudou de geração sem sair do programa de fabricação catarinense. SUV de 204 cv lidera as vendas da marca em 2026, enquanto a fábrica acumula 125 mil veículos de diferentes modelos produzidos no Brasil. O marco foi anunciado em 30 de novembro de 2026 e reúne toda a fabricação nacional do SUV desde 2014, ao longo de três gerações do modelo.",
+   "detalhes": {
+    "valores": [
+     "R$ 194.990,"
+    ],
+    "percentual": [
+     "60,5%"
+    ],
+    "profundidade": [
+     "111 km"
+    ],
+    "datas": [
+     "2026",
+     "novembro de 2026",
+     "outubro",
+     "novembro",
+     "setembro de 2014",
+     "janeiro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T20:34:04+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/bmw-chega-a-60-mil-unidades-do-x1-fabricadas-em-santa-catarina-apos-12-anos-e-revela-peso-do-suv-em-fabrica-brasileira-que-ja-produziu-125-mil-carros-de-luxo-nmb91",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:34:04+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/bmw-chega-a-60-mil-unidades-do-x1-fabricadas-em-santa-catarina-apos-12-anos-e-revela-peso-do-suv-em-fabrica-brasileira-que-ja-produziu-125-mil-carros-de-luxo-nmb91"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "5bbce51e20f2173f",
+   "title": "Obras, máquinas e compras das famílias entram na conta que o IBGE faz a cada três meses para medir a economia brasileira",
+   "summary": "- Paraná usa rocha detonada para firmar a pista de uma rodovia nova de 14 km que vai contornar Pato Branco em obra de R$ 148,9 milhões - Exército coloca asfalto em estrada que liga Minas Gerais ao extremo sul da Bahia em obra com R$ 97 milhões previstos - Órgão que substituiu o DNER em 2001 cuida de estradas federais, ferrovias e hidrovias e aplica multas com balanças e lombadas eletrônicas - Obras, máquinas e compras das famílias entram na conta que o IBGE faz a cada três meses para medir a economia brasileira No Brasil, quem calcula é o IBGE, a cada trimestre, pelo Sistema de Contas Nacionais. No terceiro trimestre de 2026, segundo o IBGE, ela ficou em 16,8%, abaixo dos 17,1% do mesmo período de 2025. Obras, máquinas e compras das famílias entram na conta que o IBGE faz a cada três meses para medir a economia brasileira.",
+   "detalhes": {
+    "valores": [
+     "R$ 148,9 milhões",
+     "R$ 97 milhões"
+    ],
+    "percentual": [
+     "16,8%",
+     "17,1%"
+    ],
+    "profundidade": [
+     "14 km"
+    ],
+    "datas": [
+     "2026",
+     "2025"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T20:19:06+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/obras-maquinas-e-compras-das-familias-entram-na-conta-que-o-ibge-faz-a-cada-tres-meses-para-medir-a-economia-brasileira-btl96",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:19:06+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/obras-maquinas-e-compras-das-familias-entram-na-conta-que-o-ibge-faz-a-cada-tres-meses-para-medir-a-economia-brasileira-btl96"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "d7852e927941dac1",
+   "title": "Mineradora da Vale e da BHP transporta minério por quase 400 km de tubulação que atravessa 24 municípios entre Minas Gerais e Espírito Santo",
+   "summary": "- Empresa da Petrobras com 131 mulheres a bordo de navios recebe mais de 182 mil inscrições de mulheres e terá paridade de gênero em concurso - Capital do petróleo abre 910 vagas para quem arruma quartos, prepara comida, dirige caminhões, solda tubulações e até opera guindastes - Cidade que virou base da Petrobras em águas profundas tem US$ 22 bilhões em investimentos previstos pela estatal até 2028 - Mineradora que opera a 60% prepara mais de 700 vagas para quem trabalha com máquinas, elétrica e manutenção em 2027 A sede fica em Belo Horizonte, e as unidades estão em Minas Gerais e no Espírito Santo. – O bombeamento começou em 11 de maio de 1977; – o primeiro embarque saiu em agosto de 1977, pelo terminal de Ubu; – o mineroduto tem quase 400 km, de Mariana (MG) até Anchieta (ES); – ele passa por 24 municípios; – por mais de três décadas, foi o maior mineroduto do mundo para minério de ferro. Mineradora da Vale e da BHP transporta minério por quase 400 km de tubulação que atravessa 24 municípios entre Minas Gerais e Espírito Santo.",
+   "detalhes": {
+    "valores": [
+     "US$ 22 bilhões"
+    ],
+    "percentual": [
+     "60%",
+     "100%"
+    ],
+    "profundidade": [
+     "400 km"
+    ],
+    "datas": [
+     "2028",
+     "2027",
+     "maio",
+     "agosto"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T20:17:46+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/mineradora-da-vale-e-da-bhp-transporta-minerio-por-quase-400-km-de-tubulacao-que-atravessa-24-municipios-entre-minas-gerais-e-espirito-santo-btl96-mhbb01",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:17:46+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/mineradora-da-vale-e-da-bhp-transporta-minerio-por-quase-400-km-de-tubulacao-que-atravessa-24-municipios-entre-minas-gerais-e-espirito-santo-btl96-mhbb01"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "775aaa5a8b46fda1",
+   "title": "A SIATT LANÇOU COM O SUCESSO O MÍSSIL CONTRA NAVIOS MANSUP-ER EM UMA APESENTAÇÃO PARA POUCOS.",
+   "summary": "Enquanto a versão original tem alcance de até 70 km, o MANSUP-ER foi projetado para atingir alvos a mais de 200 km. A SIATT LANÇOU COM O SUCESSO O MÍSSIL CONTRA NAVIOS MANSUP-ER EM UMA APESENTAÇÃO PARA POUCOS.. A SIATT, empresa brasileira especializada em armas inteligentes e sistemas para defesa e segurança, realizou com sucesso o primeiro lançamento do Missil MANSUP-ER, desenvolvido pela empresa no Brasil em parceria com o Grupo EDGE e a Marinha do Brasil.",
+   "detalhes": {
+    "profundidade": [
+     "70 km",
+     "200 km"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T20:00:14+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-siatt-lancou-com-o-sucesso-o-missil-contra-navios-mansup-er-em-uma-apesentacao-para-poucos",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T20:00:14+00:00",
+     "link_real": "https://petronoticias.com.br/a-siatt-lancou-com-o-sucesso-o-missil-contra-navios-mansup-er-em-uma-apesentacao-para-poucos/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "af02d12d3d43e246",
+   "title": "Brasil amplia participação no comércio agrícola mundial, exporta US$ 169,2 bilhões e mira liderança global com produtos de maior valor agregado",
+   "summary": "Com 8,2% de participação no comércio agrícola mundial e 733 novos mercados abertos desde 2023, o Brasil pretende diversificar suas exportações, agregar valor aos produtos agropecuários e assumir a liderança global no fornecimento de alimentos De 2023 a 2025, as exportações do agronegócio brasileiro foram de US$ 167 bilhões para US$ 169,2 bilhões, elevando de 7,9% para 8,2% a fatia do país no comércio agropecuário mundial. - Mulheres assumem o caixa no campo: participação na gestão financeira do agro salta de 5% para 30% em dez anos - Brasil registra maior volume de importação de soja em 23 anos e aproveita safra recorde do Paraguai - Brasil amplia participação no comércio agrícola mundial, exporta US$ 169,2 bilhões e mira liderança global com produtos de maior valor agregado - Brasil amplia rede de representantes agrícolas de 29 para 40 e firma acordos de R$ 26,6 milhões para impulsionar exportações do agronegócio Segundo o balanço oficial do Ministério da Agricultura e Pecuária (Mapa), o agronegócio respondeu por 48,5% das exportações brasileiras em 2025 e gerou um superávit comercial de US$ 149,07 bilhões. Entre janeiro e setembro de 2026, as vendas externas do setor já alcançaram US$ 133,6 bilhões.",
+   "detalhes": {
+    "valores": [
+     "US$ 169,2 bilhões",
+     "US$ 167 bilhões",
+     "R$ 26,6 milhões",
+     "US$ 149,07 bilhões",
+     "US$ 133,6 bilhões",
+     "US$ 5 bilhões"
+    ],
+    "percentual": [
+     "8,2%",
+     "7,9%",
+     "5%",
+     "30%",
+     "48,5%"
+    ],
+    "datas": [
+     "2023",
+     "2025",
+     "2026",
+     "janeiro",
+     "setembro de 2026",
+     "dezembro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T19:33:57+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/brasil-amplia-participacao-no-comercio-agricola-mundial-exporta-us-1692-bilhoes-e-mira-lideranca-global-com-produtos-de-maior-valor-agregado-rpc95",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T19:33:57+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/brasil-amplia-participacao-no-comercio-agricola-mundial-exporta-us-1692-bilhoes-e-mira-lideranca-global-com-produtos-de-maior-valor-agregado-rpc95"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "9c3b087b20b9279a",
+   "title": "Quem é Mauricio Lyrio, o diplomata da energia cotado para chanceler",
+   "summary": "Considerado um protegido de Vieira, Lyrio se articula em paralelo para assumir o ministério já em janeiro de 2027. Os três deixaram os ministérios para disputar as eleições de 2026 e perderam. Quem é Mauricio Lyrio Carioca, Mauricio Carvalho Lyrio é formado em Comunicação Social e mestre em Relações Internacionais pela Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio).",
+   "detalhes": {
+    "datas": [
+     "janeiro de 2027",
+     "2026",
+     "Janeiro",
+     "2023",
+     "2025",
+     "2024"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T19:17:17+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/politica/eleicoes/eleicoes-2026/quem-e-mauricio-lyrio-diplomata-da-energia-cotado-para-chanceler",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T19:17:17+00:00",
+     "link_real": "https://eixos.com.br/politica/eleicoes/eleicoes-2026/quem-e-mauricio-lyrio-diplomata-da-energia-cotado-para-chanceler/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "94408cf5d245cafe",
+   "title": "A ENGIE BRASIL COMEMORA A CONQUISTA PELO SEGUNDO ANO CONSECUTIVO DA NOTA MÁXIMA POR GOVERNANÇA EM ÁGUA E CLIMA",
+   "summary": "A companhia obteve a nota máxima (“A”) nas duas categorias em que foi avaliada na edição 2026: “Mudança Climática” e “Segurança Hídrica“, reconhecimento concedido a organizações que demonstram transparência, governança corporativa e eficácia na gestão ambiental, como explicou em destaque o CEO da ENGIE Brasil, Eduardo Sattamini: “Para os nossos investidores e demais stakeholders, essa conquista demonstra que a gestão de riscos climáticos e hídricos está plenamente integrada à nossa estratégia financeira e operacional, garantindo previsibilidade, resiliência e geração de valor sustentável no longo prazo.” Em sua jornada de aprimoramento contínuo da divulgação de informações relacionadas à sustentabilidade e ao clima, a companhia afirma que busca o alinhamento com referências internacionais que sejam amplamente reconhecidas, como as diretrizes do ISSB (International Sustainability Standards Board), a IFRS S2 (International Financial Reporting Standards) e as recomendações da TCFD (Task Force on Climate-related Financial Disclosures), reforçando seu compromisso com a transparência e a prestação de contas ao mercado e à sociedade. “Como geradora de energia 100% renovável, temos o compromisso de liderar uma transição energética justa na prática. A ENGIE BRASIL COMEMORA A CONQUISTA PELO SEGUNDO ANO CONSECUTIVO DA NOTA MÁXIMA POR GOVERNANÇA EM ÁGUA E CLIMA.",
+   "detalhes": {
+    "percentual": [
+     "100%"
+    ],
+    "datas": [
+     "2026"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T18:00:32+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-engie-brasil-comemora-a-conquista-pelo-segundo-ano-consecutivo-da-nota-maxima-por-governanca-em-agua-e-clima",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T18:00:32+00:00",
+     "link_real": "https://petronoticias.com.br/a-engie-brasil-comemora-a-conquista-pelo-segundo-ano-consecutivo-da-nota-maxima-por-governanca-em-agua-e-clima/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "3b391c9d4bcb30c8",
+   "title": "A ECONOMIA BRASILEIRA DEFINHA EM VELOCIDADE PORQUE ESTÁ VIVENDO A EPIDEMIA DO “NINGUÉM PAGA NINGUÉM”",
+   "summary": "3º trimestre sozinho: 252 pedidos Spacemoney.com.br – Falência requerida – Serasa: 1º semestre 2026: 327 processos, 335 empresas – queda de 19,1% vs 2025Jan a Set 2026: 1.143 pedidos de falência, alta de 10% vs mesmo período de 2025 – Recuperação Extrajudicial – a bomba de 2026: 67 pedidos em 2026 até 11 de novembro, somando R$ 312,5 bilhões em dívidas – 16x o volume de 2025 e recorde histórico. Dívida média por empresa: R$ 26.400, com 7 contas atrasadas em média 95,2% são micro e pequenas: 9 milhões de CNPJs, com R$ 220,3 bilhões Em agosto já eram 9,3 milhões e R$ 244, 4 bilhões. - PEDIDOS NOVOS EM 2026 (até agora) Recuperação Judicial – Serasa Experian: 1º semestre 2026: 435 processos, envolvendo 1.099 CNPJs – queda de 14,5% vs 1º sem/2025Jan a Set 2026: 749 pedidos que reuniram mais de 1.000 empresas.",
+   "detalhes": {
+    "valores": [
+     "R$ 312,5 bilhões",
+     "R$ 254,2 bilhões",
+     "R$ 26.400,",
+     "R$ 220,3 bilhões",
+     "R$ 244,",
+     "R$ 244,4 bilhões"
+    ],
+    "percentual": [
+     "85%",
+     "98 %",
+     "14,5%",
+     "19,1%",
+     "10%",
+     "32,9%"
+    ],
+    "datas": [
+     "2023",
+     "2026",
+     "2025",
+     "novembro",
+     "março de 2023",
+     "setembro de 2026"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-02T17:00:45+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-economia-brasileira-definha-em-velocidade-porque-esta-vivendo-a-epidemia-do-ninguem-paga-ninguem",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-02T17:00:45+00:00",
+     "link_real": "https://petronoticias.com.br/a-economia-brasileira-definha-em-velocidade-porque-esta-vivendo-a-epidemia-do-ninguem-paga-ninguem/"
     }
    ],
    "has_paid": false,
@@ -43158,374 +44564,6 @@
      "paid": false,
      "published": "2026-10-19T16:57:46+00:00",
      "link_real": "https://clickpetroleoegas.com.br/lalamove-registra-crescimento-de-32-no-transporte-de-cargas-maiores-no-rio-de-janeiro-e-abre-novo-escritorio-rmrm97/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "1fa8d97637dab593",
-   "title": "Tem um Jac na garagem? Montadora chegou ao Brasil prometendo fábricas agora pede recuperação por R$ 239,5 milhões; veja o que muda para quem tem um carro da marca",
-   "summary": "- Fiat corta R$ 40.500 do Fastback híbrido, que cai de R$ 174.490 para R$ 133.990 até 16 de novembro em oferta limitada a 50 unidades - Harley-Davidson lança moto de um cilindro para os EUA pela primeira vez desde 1978: Sprint 440 custa na faixa dos R$ 33 mil no exterior - Donos de carro em São Paulo que pagarem o IPVA 2027 à vista em janeiro ganham 3% de desconto, com vencimentos do dia 11, para placa final 1, ao dia 22, para final 0, e quem parcelar divide o imposto em até 5 vezes sem abatimento - Donos de BYD deram 87,85 à oferta de peças, a pior nota do pós-venda em Os Eleitos 2026, e a marca ficou em último entre 14, enquanto a GWM lidera com 99,03 pontos O conglomerado já havia enfrentado uma recuperação anterior, encerrada em maio de 2025. Segundo o UOL, foram 101 caminhões elétricos emplacados de janeiro a julho de 2026, o que deu à marca 57,39% desse mercado específico, apesar do volume pequeno em números absolutos. Montadora chegou ao Brasil prometendo fábricas agora pede recuperação por R$ 239,5 milhões; veja o que muda para quem tem um carro da marca.",
-   "detalhes": {
-    "valores": [
-     "R$ 239,5 milhões",
-     "R$ 130,66 milhões",
-     "R$ 40.500",
-     "R$ 174.490",
-     "R$ 133.990",
-     "R$ 33 mi"
-    ],
-    "percentual": [
-     "3%",
-     "51,1%",
-     "57,39%"
-    ],
-    "datas": [
-     "outubro de 2026",
-     "novembro",
-     "2027",
-     "janeiro",
-     "2026",
-     "maio de 2025"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T16:03:58+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/tem-um-jac-na-garagem-montadora-chegou-ao-brasil-prometendo-fabricas-agora-pede-recuperacao-por-r-2395-milhoes-veja-o-que-muda-para-quem-tem-um-carro-da-marca-fcmo87",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T16:03:58+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/tem-um-jac-na-garagem-montadora-chegou-ao-brasil-prometendo-fabricas-agora-pede-recuperacao-por-r-2395-milhoes-veja-o-que-muda-para-quem-tem-um-carro-da-marca-fcmo87/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "d38b8cff45699de8",
-   "title": "Trinta anos depois do fim da produção, o Fusca desafia o tempo: Brasil ainda tem 1.939.314 registros do clássico, quase o dobro de Kombis, mas o número esconde uma surpresa",
-   "summary": "- Fiat corta R$ 40.500 do Fastback híbrido, que cai de R$ 174.490 para R$ 133.990 até 16 de novembro em oferta limitada a 50 unidades - Harley-Davidson lança moto de um cilindro para os EUA pela primeira vez desde 1978: Sprint 440 custa na faixa dos R$ 33 mil no exterior - Donos de carro em São Paulo que pagarem o IPVA 2027 à vista em janeiro ganham 3% de desconto, com vencimentos do dia 11, para placa final 1, ao dia 22, para final 0, e quem parcelar divide o imposto em até 5 vezes sem abatimento - Donos de BYD deram 87,85 à oferta de peças, a pior nota do pós-venda em Os Eleitos 2026, e a marca ficou em último entre 14, enquanto a GWM lidera com 99,03 pontos O levantamento de 2026 encontrou quase 1,94 milhão de registros ativos na base por família de modelo. O levantamento publicado pela colunista Paula Gama, do UOL, usa a base da Secretaria Nacional de Trânsito (Senatran) de julho de 2026. Segundo o mesmo levantamento da Senatran, entre os veículos com ano de fabricação conhecido, 32% têm mais de 20 anos.",
-   "detalhes": {
-    "valores": [
-     "R$ 40.500",
-     "R$ 174.490",
-     "R$ 133.990",
-     "R$ 33 mi"
-    ],
-    "percentual": [
-     "3%",
-     "32%"
-    ],
-    "datas": [
-     "julho de 2026",
-     "novembro",
-     "2027",
-     "janeiro",
-     "2026"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T15:51:53+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/trinta-anos-depois-do-fim-da-producao-o-fusca-desafia-o-tempo-brasil-ainda-tem-1-939-314-registros-do-classico-quase-o-dobro-de-kombis-mas-o-numero-esconde-uma-surpresa-fcmo87",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T15:51:53+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/trinta-anos-depois-do-fim-da-producao-o-fusca-desafia-o-tempo-brasil-ainda-tem-1-939-314-registros-do-classico-quase-o-dobro-de-kombis-mas-o-numero-esconde-uma-surpresa-fcmo87/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "2290d8b86d0347ea",
-   "title": "Comprar ou vender? Seu carro perdeu valor sem sair da garagem: preços dos carros usados despencam no Brasil, 22.737 versões ficam mais baratas e pesa na troca por um zero",
-   "summary": "- Fiat corta R$ 40.500 do Fastback híbrido, que cai de R$ 174.490 para R$ 133.990 até 16 de novembro em oferta limitada a 50 unidades - Harley-Davidson lança moto de um cilindro para os EUA pela primeira vez desde 1978: Sprint 440 custa na faixa dos R$ 33 mil no exterior - Donos de carro em São Paulo que pagarem o IPVA 2027 à vista em janeiro ganham 3% de desconto, com vencimentos do dia 11, para placa final 1, ao dia 22, para final 0, e quem parcelar divide o imposto em até 5 vezes sem abatimento - Donos de BYD deram 87,85 à oferta de peças, a pior nota do pós-venda em Os Eleitos 2026, e a marca ficou em último entre 14, enquanto a GWM lidera com 99,03 pontos Há um detalhe que muda o jeito de ler esse número: a tabela traz um preço para cada modelo, versão, motorização e ano-modelo, inclusive referências de carros novos. Em uma simulação, seu carro aparecia por R$ 100 mil na Fipe de setembro e a loja oferecia 80% disso: R$ 80 mil. Em outubro, a referência cai para R$ 99 mil, e a loja passa a oferecer 75%: R$ 74.250.",
-   "detalhes": {
-    "valores": [
-     "R$ 40.500",
-     "R$ 174.490",
-     "R$ 133.990",
-     "R$ 33 mi",
-     "R$ 88 mi",
-     "R$ 3 mi"
-    ],
-    "percentual": [
-     "76,2%",
-     "1,11%",
-     "68,3%",
-     "0,32%",
-     "3%",
-     "22,2%"
-    ],
-    "datas": [
-     "outubro de 2026",
-     "setembro",
-     "outubro",
-     "novembro",
-     "2027",
-     "janeiro"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T15:39:48+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/comprar-ou-vender-seu-carro-perdeu-valor-sem-sair-da-garagem-precos-dos-carros-usados-despencam-no-brasil-22-737-versoes-ficam-mais-baratas-e-pesar-na-troca-por-um-zero-fcmo87",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T15:39:48+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/comprar-ou-vender-seu-carro-perdeu-valor-sem-sair-da-garagem-precos-dos-carros-usados-despencam-no-brasil-22-737-versoes-ficam-mais-baratas-e-pesar-na-troca-por-um-zero-fcmo87/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "28aa9c87237274d4",
-   "title": "Adeus telas dobráveis, maçanetas escondidas e bancos que viram cama: China quer barrar tecnologias que tomaram conta dos carros modernos e Brasil pode sentir o efeito",
-   "summary": "- Fiat corta R$ 40.500 do Fastback híbrido, que cai de R$ 174.490 para R$ 133.990 até 16 de novembro em oferta limitada a 50 unidades - Harley-Davidson lança moto de um cilindro para os EUA pela primeira vez desde 1978: Sprint 440 custa na faixa dos R$ 33 mil no exterior - Donos de carro em São Paulo que pagarem o IPVA 2027 à vista em janeiro ganham 3% de desconto, com vencimentos do dia 11, para placa final 1, ao dia 22, para final 0, e quem parcelar divide o imposto em até 5 vezes sem abatimento - Donos de BYD deram 87,85 à oferta de peças, a pior nota do pós-venda em Os Eleitos 2026, e a marca ficou em último entre 14, enquanto a GWM lidera com 99,03 pontos A proposta chinesa prevê avaliações sobre distração, falhas e resistência a colisões para telas grandes e sistemas de projeção de informações no para-brisa. Em 10 de outubro de 2026, quatro órgãos chineses abriram uma consulta pública sobre novas exigências para aprovação de veículos. O texto estará aberto a comentários até 10 de novembro, segundo o Ministério da Indústria e Tecnologia da Informação da China.",
-   "detalhes": {
-    "valores": [
-     "R$ 40.500",
-     "R$ 174.490",
-     "R$ 133.990",
-     "R$ 33 mi"
-    ],
-    "percentual": [
-     "3%"
-    ],
-    "datas": [
-     "outubro de 2026",
-     "novembro",
-     "2027",
-     "janeiro",
-     "2026",
-     "fevereiro de 2026"
-    ]
-   },
-   "category": "Novas Tecnologias",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T15:01:15+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/adeus-telas-dobraveis-macanetas-escondidas-e-bancos-que-viram-cama-china-prepara-uma-freada-nas-tecnologias-que-tomaram-conta-dos-carros-e-brasil-pode-sentir-o-efeito-fcmo87",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T15:01:15+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/adeus-telas-dobraveis-macanetas-escondidas-e-bancos-que-viram-cama-china-prepara-uma-freada-nas-tecnologias-que-tomaram-conta-dos-carros-e-brasil-pode-sentir-o-efeito-fcmo87/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "0e9a487729e9fb4c",
-   "title": "Projeto bilionário de mais de R$ 5 bilhões prevê extrair potássio a 2.500 metros abaixo do fundo do mar em Sergipe e produzir 2 milhões de toneladas por ano para abastecer o agronegócio brasileiro",
-   "summary": "Projeto bilionário de mais de R$ 5 bilhões prevê extrair potássio a 2.500 metros abaixo do fundo do mar em Sergipe e produzir 2 milhões de toneladas por ano para abastecer o agronegócio brasileiro. Um depósito mineral localizado a aproximadamente 2.500 metros abaixo do fundo do mar, na costa de Sergipe, poderá receber um projeto de mineração estimado em mais de R$ 5 bilhões, destinado à produção de cloreto de potássio, matéria-prima essencial para fertilizantes agrícolas. No relatório de gestão publicado em 2026, a agência estadual apresentou o projeto com investimento estimado superior a R$ 5 bilhões e capacidade prevista de produzir até 2 milhões de toneladas anuais de cloreto de potássio.",
-   "detalhes": {
-    "valores": [
-     "R$ 5 bilhões",
-     "US$ 400 milhões"
-    ],
-    "profundidade": [
-     "2.500 metros",
-     "30 metros de profundidade"
-    ],
-    "datas": [
-     "outubro de 2026",
-     "2026",
-     "2024"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T14:39:54+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/projeto-bilionario-de-mais-de-r-5-bilhoes-preve-extrair-potassio-a-2-500-metros-abaixo-do-fundo-do-mar-em-sergipe-vml97",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T14:39:54+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/projeto-bilionario-de-mais-de-r-5-bilhoes-preve-extrair-potassio-a-2-500-metros-abaixo-do-fundo-do-mar-em-sergipe-vml97/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "ce5c72c7fc1738ab",
-   "title": "Chevrolet Captiva híbrida é flagrada sem disfarces no Brasil terá motor a gasolina de 204 cv, tomada e será montado no Ceará para enfrentar SUVs da BYD e Geely",
-   "summary": "A Chevrolet confirmou que o modelo será montado ainda em 2026 na Planta Automotiva do Ceará, em Horizonte. - Depois de quase 10 anos fora de linha, Fiat estuda trazer o Punto de volta para enfrentar o Renault Clio e recuperar mercado perdido - Montadora reduz preços de sete versões de SUVs no Brasil, corta R$ 10 mil dos híbridos e deixa Tiggo 5X abaixo de R$ 120 mil - Renault aposenta Oroch após 11 anos e abre pré-venda da nova Niagara no Brasil com quatro versões e motor turbo - Picape fabricada em Pernambuco desembarca na Europa, abre pedidos por mais de R$ 280 mil e conta com rede de vendas em 17 países As imagens feitas em São Paulo mostram um veículo de testes muito próximo de sua aparência de produção. Até 90 km movido a eletricidade: e se acabar a bateria?",
-   "detalhes": {
-    "valores": [
-     "R$ 10 mi",
-     "R$ 120 mi",
-     "R$ 280 mi"
-    ],
-    "profundidade": [
-     "90 km",
-     "1.000 km",
-     "4,74 metros",
-     "2,80 metros"
-    ],
-    "datas": [
-     "2026",
-     "agosto"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T14:07:03+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/chevrolet-captiva-hibrida-e-flagrada-sem-disfarces-no-brasil-tera-motor-a-gasolina-de-204-cv-tomada-e-sera-montado-no-ceara-para-enfrentar-suvs-da-byd-e-geely-fcmo87",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T14:07:03+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/chevrolet-captiva-hibrida-e-flagrada-sem-disfarces-no-brasil-tera-motor-a-gasolina-de-204-cv-tomada-e-sera-montado-no-ceara-para-enfrentar-suvs-da-byd-e-geely-fcmo87/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "08952da765aa41d2",
-   "title": "Mineradora australiana negocia aquisição de área de 17.796 hectares na Paraíba para explorar terras raras, titânio e monazita e amplia corrida internacional por minerais estratégicos brasileiros",
-   "summary": "- Ferrovia da MRS é ocupada pelo segundo dia por atingidos da barragem da Vale em Brumadinho, que cobram a volta do auxílio suspenso pelo STJ - ANM libera britagem e transporte na Mina de Viga, da Vale, em Congonhas, interditada após vazamento de janeiro, com 60 dias para cumprir exigência - Área da Sudene tem 92% do investimento em pesquisa de terras raras nas mãos de 17 grupos estrangeiros, 11 deles listados na bolsa da Austrália - ANM manda a Vale cumprir exigências técnicas em quatro barragens de mineração, em ordem publicada no Diário Oficial que não detalha os prazos A propriedade mineral reúne nove licenças de pesquisa já concedidas, distribuídas em uma área total de aproximadamente 17.796 hectares. Em setembro de 2026, as partes assinaram um termo vinculante de opção que concedeu à Enova exclusividade para avaliar a compra de uma participação de 100% no empreendimento. Enova Mining negocia aquisição de projeto de terras raras e titânio com 17.796 hectares na Paraíba e prorroga estudos até dezembro de 2026.",
-   "detalhes": {
-    "percentual": [
-     "100%",
-     "92%"
-    ],
-    "datas": [
-     "dezembro de 2026",
-     "outubro de 2026",
-     "janeiro",
-     "setembro de 2026",
-     "outubro",
-     "setembro"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T13:24:48+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/mineradora-australiana-negocia-aquisicao-de-area-de-17-796-hectares-na-paraiba-para-explorar-terras-raras-titanio-e-monazita-vml97",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T13:24:48+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/mineradora-australiana-negocia-aquisicao-de-area-de-17-796-hectares-na-paraiba-para-explorar-terras-raras-titanio-e-monazita-vml97"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "1751a6e13306a436",
-   "title": "Brasil amplia presença entre cientistas mais influentes do mundo e alcança 1.510 representantes; crescimento de 3,4% ante a edição anterior reforça avanço da participação brasileira",
-   "summary": "A Universidade de São Paulo (USP) permanece como a instituição brasileira com maior número de pesquisadores nessa relação: são 284 nomes, equivalentes a 18,8% do total brasileiro identificado na lista anual. Esse total corresponde a 18,8% dos 1.510 perfis brasileiros presentes na avaliação anual. O número corresponde a 31,5% do total nacional na lista anual.",
-   "detalhes": {
-    "percentual": [
-     "3,4%",
-     "18,8%",
-     "31,5%",
-     "20,5%"
-    ],
-    "profundidade": [
-     "73 metros",
-     "14,5 metros de profundidade"
-    ],
-    "datas": [
-     "outubro de 2026",
-     "outubro",
-     "2025",
-     "Janeiro",
-     "agosto de 2026"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-10-19T12:42:48+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/brasil-amplia-presenca-entre-cientistas-mais-influentes-do-mundo-e-alcanca-1-510-representantes-crescimento-de-34-ante-a-edicao-anterior-reforca-avanco-da-participacao-brasileira-btl96",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-10-19T12:42:48+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/brasil-amplia-presenca-entre-cientistas-mais-influentes-do-mundo-e-alcanca-1-510-representantes-crescimento-de-34-ante-a-edicao-anterior-reforca-avanco-da-participacao-brasileira-btl96/"
     }
    ],
    "has_paid": false,
