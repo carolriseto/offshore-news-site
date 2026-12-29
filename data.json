@@ -1,28 +1,28 @@
 {
  "meta": {
-  "gerado_em": "2026-12-28T23:51:17.874783+00:00",
-  "total_grupos": 892,
-  "total_noticias": 1461,
+  "gerado_em": "2026-12-29T21:08:15.586438+00:00",
+  "total_grupos": 903,
+  "total_noticias": 1500,
   "janela_dias": 45
  },
  "metricas": {
-  "total_grupos": 892,
+  "total_grupos": 903,
   "por_categoria": {
-   "Operadoras e IOCs": 581,
+   "Operadoras e IOCs": 590,
    "Novas Tecnologias": 69,
-   "Prospectos e Investimentos": 65,
+   "Prospectos e Investimentos": 66,
    "Bids e Licitações": 40,
-   "Contratos e Concorrentes": 36,
+   "Contratos e Concorrentes": 35,
    "Opinião e Regulatório": 25,
    "Resultados Trimestrais": 13,
    "Perfuração e Poços": 12,
    "Projetos Futuros": 12,
+   "Descomissionamento": 10,
    "SURF": 9,
-   "Descomissionamento": 7,
    "Campanhas e Blocos": 7,
-   "FIDs e PADs": 6,
    "Descobertas": 5,
-   "Brent e Commodities": 5
+   "Brent e Commodities": 5,
+   "FIDs e PADs": 5
   },
   "com_fonte_paga": 0,
   "alta_relevancia": 31
@@ -33,12 +33,6 @@
     "topico": "Lula",
     "atual": 3,
     "anterior": 1,
-    "delta": 2
-   },
-   {
-    "topico": "Subsea7",
-    "atual": 2,
-    "anterior": 0,
     "delta": 2
    },
    {
@@ -54,10 +48,16 @@
     "delta": 2
    },
    {
-    "topico": "Allseas",
+    "topico": "Prio",
+    "atual": 3,
+    "anterior": 2,
+    "delta": 1
+   },
+   {
+    "topico": "Brava Energia",
     "atual": 2,
-    "anterior": 0,
-    "delta": 2
+    "anterior": 1,
+    "delta": 1
    },
    {
     "topico": "Altera",
@@ -69,20 +69,14 @@
   "baixa": [
    {
     "topico": "Petrobras",
-    "atual": 13,
-    "anterior": 23,
-    "delta": -10
+    "atual": 12,
+    "anterior": 24,
+    "delta": -12
    },
    {
     "topico": "Total",
     "atual": 2,
     "anterior": 3,
-    "delta": -1
-   },
-   {
-    "topico": "Prio",
-    "atual": 1,
-    "anterior": 2,
     "delta": -1
    },
    {
@@ -92,13 +86,13 @@
     "delta": -1
    },
    {
-    "topico": "Ecopetrol",
+    "topico": "Bacia de Pelotas",
     "atual": 0,
     "anterior": 1,
     "delta": -1
    },
    {
-    "topico": "Bacia de Pelotas",
+    "topico": "Ecopetrol",
     "atual": 0,
     "anterior": 1,
     "delta": -1
@@ -107,9 +101,9 @@
  },
  "mercado": {
   "brent": {
-   "atual": 88.08,
+   "atual": 86.92,
    "moeda": "US$",
-   "variacao_pct": -3.0,
+   "variacao_pct": -3.58,
    "serie": [
     95.66,
     94.79,
@@ -130,16 +124,16 @@
     93.9,
     90.65,
     90.8,
-    88.08
+    90.15,
+    86.92
    ],
    "fonte": "Yahoo"
   },
   "usd": {
-   "atual": 5.6777,
+   "atual": 5.6804,
    "moeda": "R$",
-   "variacao_pct": 0.5,
+   "variacao_pct": 0.05,
    "serie": [
-    5.7053,
     5.7821,
     5.8186,
     5.892,
@@ -168,16 +162,16 @@
     5.6769,
     5.652,
     5.6492,
-    5.6777
+    5.6777,
+    5.6804
    ],
    "fonte": "Frankfurter"
   },
   "eur": {
-   "atual": 6.0621,
+   "atual": 6.0564,
    "moeda": "R$",
-   "variacao_pct": 0.34,
+   "variacao_pct": -0.09,
    "serie": [
-    6.2838,
     6.3539,
     6.3818,
     6.4765,
@@ -206,15 +200,16 @@
     6.0686,
     6.0352,
     6.0418,
-    6.0621
+    6.0621,
+    6.0564
    ],
    "fonte": "Frankfurter"
   }
  },
  "analise": {
-  "texto": "## Panorama do dia\n892 assuntos no radar, 31 de alta relevância. Tópicos em alta: Lula, Subsea7, Karoon, Ocyan, Allseas, Altera. Em baixa: Petrobras, Total, Prio, Equinor, Ecopetrol, Bacia de Pelotas.\n\n## Leitura por operadora\n- Acompanhe as notícias de Petrobras e IOCs nas categorias específicas abaixo (a leitura fina exige a IA, ainda não ligada).\n\n## Oportunidades para serviços subsea\n- **SURF** (9 assunto(s)): instalação submarina (dutos, risers, umbilicais).\n- **FIDs e PADs** (6 assunto(s)): decisões de investimento — janelas de contratação.\n- **Bids e Licitações** (40 assunto(s)): leilões/licitações — pipeline de novos blocos.\n- **Descomissionamento** (7 assunto(s)): remoção de dutos e abandono de poços.\n- **Perfuração e Poços** (12 assunto(s)): campanhas de perfuração — demanda por sondas/embarcações.\n- **Descobertas** (5 assunto(s)): novas acumulações — desenvolvimento futuro.\n\n## Sinais de atenção\n- Categoria regulatória/opinião: 25 assunto(s) — fique de olho em mudanças de regra.\n- Para a leitura cruzada e nuançada (postura das operadoras, implicações finas), ligue a IA (Opus 4.8).",
+  "texto": "## Panorama do dia\n903 assuntos no radar, 31 de alta relevância. Tópicos em alta: Lula, Karoon, Ocyan, Prio, Brava Energia, Altera. Em baixa: Petrobras, Total, Equinor, Bacia de Pelotas, Ecopetrol.\n\n## Leitura por operadora\n- Acompanhe as notícias de Petrobras e IOCs nas categorias específicas abaixo (a leitura fina exige a IA, ainda não ligada).\n\n## Oportunidades para serviços subsea\n- **SURF** (9 assunto(s)): instalação submarina (dutos, risers, umbilicais).\n- **FIDs e PADs** (5 assunto(s)): decisões de investimento — janelas de contratação.\n- **Bids e Licitações** (40 assunto(s)): leilões/licitações — pipeline de novos blocos.\n- **Descomissionamento** (10 assunto(s)): remoção de dutos e abandono de poços.\n- **Perfuração e Poços** (12 assunto(s)): campanhas de perfuração — demanda por sondas/embarcações.\n- **Descobertas** (5 assunto(s)): novas acumulações — desenvolvimento futuro.\n\n## Sinais de atenção\n- Categoria regulatória/opinião: 25 assunto(s) — fique de olho em mudanças de regra.\n- Para a leitura cruzada e nuançada (postura das operadoras, implicações finas), ligue a IA (Opus 4.8).",
   "fonte": "Automática por regras (IA não configurada)",
-  "gerado_em": "2026-12-28T23:51:24.075829+00:00"
+  "gerado_em": "2026-12-29T21:08:17.932142+00:00"
  },
  "companhias": [
   {
@@ -335,7 +330,7 @@
    "fonte": "Automática por regras (IA não configurada)",
    "gerado_em": "2026-12-23T19:52:04.297780+00:00",
    "com_release": false,
-   "n_noticias": 1
+   "n_noticias": 2
   },
   {
    "id": "allseas",
@@ -415,7 +410,7 @@
    "fonte": "Automática por regras (IA não configurada)",
    "gerado_em": "2026-12-18T18:42:33.084771+00:00",
    "com_release": false,
-   "n_noticias": 13
+   "n_noticias": 15
   },
   {
    "id": "modec",
@@ -472,83 +467,83 @@
  },
  "series": {
   "semanas": [
-   "09/11",
-   "16/11",
-   "23/11",
-   "30/11",
-   "07/12",
-   "14/12",
-   "21/12",
-   "28/12"
+   "10/11",
+   "17/11",
+   "24/11",
+   "01/12",
+   "08/12",
+   "15/12",
+   "22/12",
+   "29/12"
   ],
   "total": [
    0,
-   47,
-   196,
+   65,
+   224,
+   262,
    287,
-   266,
-   234,
-   251,
-   180
+   218,
+   258,
+   186
   ],
   "categorias": {
    "Operadoras e IOCs": [
     0,
-    26,
-    114,
-    182,
-    189,
-    168,
-    171,
-    131
+    37,
+    123,
+    180,
+    206,
+    159,
+    169,
+    143
    ],
    "Prospectos e Investimentos": [
     0,
     8,
-    26,
-    24,
-    5,
+    38,
     11,
-    11,
-    8
+    6,
+    10,
+    14,
+    7
    ],
    "Bids e Licitações": [
     0,
-    7,
-    12,
-    12,
-    29,
+    8,
+    11,
+    14,
+    28,
     16,
     14,
-    3
+    2
    ],
    "Novas Tecnologias": [
     0,
-    4,
+    6,
     10,
-    14,
-    10,
-    10,
-    12,
-    10
+    13,
+    8,
+    11,
+    15,
+    6
    ],
    "Contratos e Concorrentes": [
     0,
     2,
     6,
-    6,
-    7,
-    9,
-    10,
-    9
+    5,
+    11,
+    5,
+    11,
+    8
    ],
    "Perfuração e Poços": [
     0,
-    0,
-    5,
-    13,
-    10,
-    4,
+    2,
+    8,
+    8,
+    11,
+    3,
     4,
     1
    ]
@@ -556,52 +551,52 @@
  },
  "grupos": [
   {
-   "id": "180cc821fc19b77a",
+   "id": "05120158a3c7f7f3",
    "title": "Paroli defende partilha na exploração de óleo e gás na Margem Equatorial e replicar regime para minerais críticos",
-   "summary": "- Após pesquisa com mais de 7 mil horas de gravações na Bacia de Santos, Marinha prevê produção nacional de sistema acústico submarino em parceria com a OceanPact Tech, além de novos veículos autônomos - Intermoor e Navvik firmam aliança para disputar contratos offshore no Brasil com engenharia submarina e navios de ancoragem de até 259 toneladas de força de tração - Foresea acumula US$ 1,7 bilhão em contratos de perfuração offshore, mantém cinco sondas próprias contratadas pela Petrobras até 2027 e amplia operações com cinco unidades da PRIO - Japonesa MODEC conclui quase um mês antes do prazo o casco de gigantesco navio-plataforma da Shell que poderá produzir 120 mil barris de petróleo por dia no pré-sal brasileiro O campo de Mero, na Bacia de Santos, foi responsável por 180,72 mil barris diários, o equivalente a 69% da parcela federal especificamente no regime de partilha. - China perfura poço de 5.770 metros no fundo do mar, encontra gás em rochas vulcânicas e registra vazão de 800 mil m³ por dia em teste - Após encontrar petróleo e indícios de gás a 3 mil metros, TotalEnergies ganha prazo até novembro de 2027 em bloco offshore arrematado por R$ 4 bilhões - Maior petroleira independente do Brasil planeja perfurar ao menos 8 poços offshore em 2027 para sustentar produção no litoral do Rio - ExxonMobil aprova US$ 12,5 bilhões para instalar plataforma gigante na Guiana, perfurar 45 poços e produzir 250 mil barris de condensado por dia Segundo informações publicadas pela Brasil Energia, a tecnologia, chamada PACI-e, deverá ser aplicada inicialmente em até dez poços de Búzios, antes de uma expansão planejada para os campos de Sépia, Atapu e Mero. - Intermoor e Navvik firmam aliança para disputar contratos offshore no Brasil com engenharia submarina e navios de ancoragem de até 259 toneladas de força de tração - Foresea acumula US$ 1,7 bilhão em contratos de perfuração offshore, mantém cinco sondas próprias contratadas pela Petrobras até 2027 e amplia operações com cinco unidades da PRIO - União recebe 291 mil barris de petróleo por dia enquanto produção dos contratos de partilha no pré-sal alcança 1,95 milhão de barris diários e Mero lidera a arrecadação em óleo - Japonesa MODEC conclui quase um mês antes do prazo o casco de gigantesco navio-plataforma da Shell que poderá produzir 120 mil barris de petróleo por dia no pré-sal brasileiro Equipamento nacional poderá ampliar o monitoramento abaixo da superfície do mar Uma das frentes da cooperação é o Sistema Autônomo de Aquisição de Sinais Submarinos (SAASS), desenvolvido pelo Instituto de Pesquisas da Marinha (IPqM).",
+   "summary": "- Após pesquisa com mais de 7 mil horas de gravações na Bacia de Santos, Marinha prevê produção nacional de sistema acústico submarino em parceria com a OceanPact Tech, além de novos veículos autônomos - Intermoor e Navvik firmam aliança para disputar contratos offshore no Brasil com engenharia submarina e navios de ancoragem de até 259 toneladas de força de tração - Foresea acumula US$ 1,7 bilhão em contratos de perfuração offshore, mantém cinco sondas próprias contratadas pela Petrobras até 2027 e amplia operações com cinco unidades da PRIO - Japonesa MODEC conclui quase um mês antes do prazo o casco de gigantesco navio-plataforma da Shell que poderá produzir 120 mil barris de petróleo por dia no pré-sal brasileiro O campo de Mero, na Bacia de Santos, foi responsável por 180,72 mil barris diários, o equivalente a 69% da parcela federal especificamente no regime de partilha. - Intermoor e Navvik firmam aliança para disputar contratos offshore no Brasil com engenharia submarina e navios de ancoragem de até 259 toneladas de força de tração - Foresea acumula US$ 1,7 bilhão em contratos de perfuração offshore, mantém cinco sondas próprias contratadas pela Petrobras até 2027 e amplia operações com cinco unidades da PRIO - União recebe 291 mil barris de petróleo por dia enquanto produção dos contratos de partilha no pré-sal alcança 1,95 milhão de barris diários e Mero lidera a arrecadação em óleo - Japonesa MODEC conclui quase um mês antes do prazo o casco de gigantesco navio-plataforma da Shell que poderá produzir 120 mil barris de petróleo por dia no pré-sal brasileiro Equipamento nacional poderá ampliar o monitoramento abaixo da superfície do mar Uma das frentes da cooperação é o Sistema Autônomo de Aquisição de Sinais Submarinos (SAASS), desenvolvido pelo Instituto de Pesquisas da Marinha (IPqM). - ANP arrecada R$ 3,54 bilhões em leilões de petróleo e gás, Petrobras leva 19 dos 49 blocos da concessão e partilha bate recorde com sete áreas arrematadas no pré-sal - Brasil mira mercado de 15 mil navios até 2032 após Senado aprovar convenção que abre oportunidades para estaleiros nacionais - Multinacional escocesa prepara expansão no Brasil e usa tecnologia antialagamento em duto submarino na Bacia de Campos - Shell vende 20% de projeto do pré-sal com 370 milhões de barris à estatal do Kuwait e mantém operação na Bacia de Santos A empresa atribui o resultado a três fatores: - mais eficiência operacional, a melhor desde o quarto trimestre de 2018; - expansão da produção nos campos de Búzios e Mero, no pré-sal da Bacia de Santos; - menos perdas causadas por paradas para manutenção.",
    "detalhes": {
     "valores": [
-     "€ 5 bilhões",
-     "€ 3,9 bilhões",
-     "US$ 450 milhões",
      "US$ 30 milhões",
-     "US$ 1,1 bilhão",
-     "US$ 350 milhões"
+     "US$ 450 milhões",
+     "US$122 bilhões",
+     "US$ 2,5 bilhões",
+     "€ 5 bilhões",
+     "€ 3,9 bilhões"
     ],
     "producao": [
-     "130 mil barris",
-     "55 mil barris",
-     "180 mil barris",
-     "212 mil barris",
-     "32 mil barris",
-     "769 mil barris"
+     "804 mil barris",
+     "800 MIL BARRIS",
+     "804,6 mil bpd",
+     "180 mil bpd",
+     "268 mil barris",
+     "225 mil barris"
     ],
     "percentual": [
+     "34%",
      "100%",
-     "50%",
-     "1%",
-     "3%",
-     "68%",
-     "15%"
+     "75%",
+     "70%",
+     "20%",
+     "50%"
     ],
     "profundidade": [
+     "1.160 km",
+     "345,3 metros",
+     "60 metros",
+     "2.800 metros",
      "1.620 metros",
-     "670 metros de profundidade",
-     "345 metros",
-     "180 metros",
-     "180 km",
-     "2 mil metros de profundidade"
+     "670 metros de profundidade"
     ],
     "datas": [
-     "NOVEMBRO",
-     "dezembro de 2026",
-     "2026",
+     "abril",
+     "2022",
+     "novembro",
      "dezembro",
-     "2027",
-     "2030"
+     "outubro",
+     "Novembro de 2026"
     ]
    },
-   "category": "FIDs e PADs",
+   "category": "Descomissionamento",
    "relevance": 100,
    "entities": {
     "campos_blocos": [
@@ -618,7 +613,6 @@
      "Marlim",
      "Mero",
      "Raia",
-     "Sépia",
      "Tupi"
     ],
     "operadoras": [
@@ -652,9 +646,209 @@
      "Yinson"
     ]
    },
-   "published": "2026-12-28T22:00:56+00:00",
-   "n_sources": 171,
+   "published": "2026-12-29T20:11:00+00:00",
+   "n_sources": 173,
    "sources": [
+    {
+     "name": "Tribuna do Sertão",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRF9iNTgtbHZBRmM3anhTdExXZUhkUzVFRHBvV2JtWlljWGdhNTVobm5tRzE4T1RNazhVQ0VNTFlxSDhJTktOSmh2Y2lrell6clc1Rk1EV0kzemVISWxhUklIc0Z6S0RvT2hpaDdiYkQ1OWxRdUJPa2RpNHRudUhDMmFuVjBiczdkVjlsYkxURnhsYWc0QXB3ekttNHdzM3QxajJqbl9malpZaUNnSTg3UFBPN0RJbzlrRTRYM2FOTnNFMTVJSlVpMU90Tm0yc1QzM2c?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T20:11:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-petrobras-comemora-a-chegada-a-marca-de-800-mil-barris-de-petroleo-por-dia-apenas-no-campo-de-mero",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T20:00:45+00:00",
+     "link_real": "https://petronoticias.com.br/a-petrobras-comemora-a-chegada-a-marca-de-800-mil-barris-de-petroleo-por-dia-apenas-no-campo-de-mero/"
+    },
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/equinor-retoma-producao-de-bacalhau-apos-ficar-um-mes-parado-por-falha-operacional",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T19:11:43+00:00",
+     "link_real": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/equinor-retoma-producao-de-bacalhau-apos-ficar-um-mes-parado-por-falha-operacional/"
+    },
+    {
+     "name": "eixos",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUDdvam5SSTlTZm04QnM5ZXZKR2FlMHViQjdHZDhvcHo4Zk9ia2xIZ0ZlNHlzSFZGWnp1MG1FY0NKcnI1dVdaeGdDWTdoSkxFSHFxb3FCVG05RjBHR3FDc1lJTUYwUlplbXFZMmJULUFZOGt1QUxXYVJOV1lCY09XMVIzcDZieHRkYjhqT05LdGF1NFh5TEN6MmJxZTdiVE1qbEJfX1RzZ3BpN3NHV0tVNElGSVJjcUYxSkRFaXo2QUw0SWkwUW1uNm9sa1FtbW1sb2c?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T19:11:43+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Agência Petrobras de Notícias",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDRqcy02OHlEU3BiNXQzeVpKOFozaDRlMC00U3lMTHdGMVVUWXhjQnhSUUZ2bUZFakpPUmdUcHpKTlpZQ3UxM1NQWGN2VlBKd1cxWEZjQjJrZnVsazdVRUh0cHA0aE1CYmZOeE1BYXlCNWFRclZ3WDI3dXlvem9GQjMwSHlHRmxBT0FHZDBPSTc1TGVFRUU0STF0T1VYWlEzNXdnSldlUEprXzcwQW5QR2R6VE9yMlpXZVZIVQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T18:56:15+00:00",
+     "link_real": null
+    },
+    {
+     "name": "tmc.com.br",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5Q1dSek9WZzhaLUJ3WDctVjRpX241RnJCWE0xdkw5UEpzS1hPcWVLaVZrWTR3dHN5Z0Q1VFJpNmhaWE10d1E1d0VXZzNlYm1WN213RUlaeEpDeHQxRVdxZE50empYTVhvc3hoX3BiWWd4QQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T18:51:34+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdUxoOFU0TUxEQmdxRU0xMVhISmt5NE92VkNLb0ZJUmY5TFljaVVNRlhGVU9LZUZuUnE2Y0VZU3ZZcThuc0Y5VU84VTdERjZ2WDZXdzQ2YnRMQ0R0WE9vMzQwZ0ZjYllYVDRPTDZfSzJtU0tGcDl1UjJfZE5mWnlYLVJTeDlFcGYtVkh6c0tTVzlSRlRaTEVIUlpKV3VzcTRxVXB1d2ViakpBblc5cTRWNG5pTVB6UHVFNFJUU1JvOTRXMnJDcmhNSTduTUh6ZnViNHYzTFZIQ2x1eWtUXy0yVE1sVFptUdIB9AFBVV95cUxNRmEySmJoMGVheGJLaGNGTXE4N1Q3eUpoa0dFcjlHR2hOSWJ4ak42MDJ1LTlPN2duSkViQmdCVjBZUGVCaUJtOTZVbkRZVlVreGh1SGdld19YMnBVaENhWVBHb1BEeEFPNEtBNWJ4ajkzcWRQV1Q4V0tZRjNlT2VTaUpyUHQ1ZXVjR1M1dDZ6MzRvbEcwc0pocGpqRks4RGx6YXF6THBFTm1PeFdrV3R3ekx2aldPTnZSSHJpcmtlTzE5eVM3NExJQ0luWVFsMzFJUF9nWHhxUVl0OFFqT2VJeUUxLWt3UDBGTEZhODNRVnJKTWFx?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T18:23:43+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Brasil 247",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWjFTQUdDdXFrRnRlQzNHQlhkeXp2azNZZ1Uta1JjRDg4SEYtTGhLYWNFNFMwZjlaT3o4SnZBaEM2a3NXSjVlR1QzZmxqdFpRd2ZGUEtWdHlweU9FZzN4c21CcFhGa29yRUF6dUhBZ0FnMi1najZ1dVRfYVRqMjRIMTdSSTBpdTFaSS1mU3h0YkpRWUl0eFE2OXRCWEpJQ0RjMk5Zc3JHQXBGWkJTMllONlFEbVhGdXdl?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T17:55:18+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/petrobras-anuncia-chegada-da-plataforma-p-82-ao-campo-de-buzios-rpc95",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T17:18:52+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/petrobras-anuncia-chegada-da-plataforma-p-82-ao-campo-de-buzios-rpc95"
+    },
+    {
+     "name": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRUdBQjZZdjRfeEhVTkdJcU9iMVdNSUU5MDBHU1lVZjZEWnVMYUNNcXVQQVQxQVd6QTJiT2laZ2lCTS05UGxjd0xDc3ZwcFJrbWFUQVRXV0VfdllBOGYxaDFBUURLcHdkaEZsdTZlcFo4MDFSRlR6QUxHZUcyeE1tY255cktoV19ndDlXU1oxWklYbHp0bGpHRk5EQ2FHNjM4RlI3b04yaUMtWXNvbUJPUHd6MjZsbHdNckMzVE9MNDRia1NvOFV2S2p3VQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T17:05:35+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZnZ3OWlndHREMnFtdmZGX2JNOUE4RDBfcmt0LW11ZWxUT3J3NzAycTFSeHJmTXZQUnh2bDJiRXRJVVdPMzNuVWJlejQ0UnFibHI2N3BxVzVvOHB3Z1pveGxYMTlHOWVJa2VZUDB3MU5Fb0tyNlNMRHpidndkbWZmNkp0azhiWXhhc3lnTXNYSVVRQU5TeDNhakF1UEdNRXpKbE56STJ2M3F2d05wckFz0gG-AUFVX3lxTE9mTk9CaV9RdmlsTlVjd0ZXYWVKQnl4NDQ4TEZCdHd0N0RkSzdvNTRVOG5NMkNlQUFONzYyY3EwQmlXUmYzUEItbHRkVlp5blRmS2RMOHAySTZzMmx2Ul9rY1ExbzVJQ0FrUUotdEVrajNIXzBJSjl4UHFYNWx1TmdTaXJITXZSNy1GWGxKQkdfQ0p2MVU4ZnhkZnNiM1ZUT0s5N2haQmxiZXltMzAwblJ6MTU0MzhJc3RhXy15OUE?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:55:45+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Terra",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVDRISTVETzJacEhyMzZxa0tVN2xlOEFYck9yTGhMTGNNY3V1c2E0b0tEM19zNE5DS3c4ZGRmQVp2UmlXUXIzdmpQZHdSWjFoNDZQeHdvOE5vZW5IcUk2MkctTDVocER0UlRTT29XSVdjSC0zVjhOWVhlbmdrUXpLV0JVM2hxSzVyWHFjLTMtRU1NNm5odnEyOGRhMlUwcVRENjZJUU5PZmNXaU9XUHczeXZRRDl0cEVhb2xzdlVZRWZENGtaZnRlaWhlc3o4UQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:13:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzRZOHMyRjFta3lHXzRSNGQyR1pTb2phdktJQUhNQmZfQ3hlYzNwS0hfSjBzWEJzcTJicFBua2l6TjhhdjVPcWExN25HUV9vQUdtZE1BMWNnN0Q4ZDZxbHl5RG1FeEEweDhtZFJXSEJnaWd4WHhfNnRUcllrQ3RmNF9DcElIQ0FVUkUzMXh2bllMS3hCN25SVnl2ZkxFaU1OMGhpSVlnNGxmcTZzVmE3VzRpRQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:12:48+00:00",
+     "link_real": null
+    },
+    {
+     "name": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JZmFFV2ZhMXFCVldpTHl3azYyWGxPUjZId25FcFlYdS1aLWJ4dmdSdV9ZeTlMT3NKTmc3bURkVzhHVTlKaHdodWdwazZkczA5anFxU010Nkd6LVBGWFVhT3ctOXNhY0NyVEpSem1sekZVTERJeDNR?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:10:44+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Portos e Navios",
+     "link": "https://www.portosenavios.com.br/noticias/offshore/p-82-chega-ao-campo-de-buzios-e-deve-comecar-a-produzir-em-2027",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:47:00+00:00",
+     "link_real": "https://www.portosenavios.com.br/noticias/offshore/p-82-chega-ao-campo-de-buzios-e-deve-comecar-a-produzir-em-2027"
+    },
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/decima-plataforma-de-buzios-chega-ao-campo-do-pre-sal-diz-petrobras",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:28:08+00:00",
+     "link_real": "https://eixos.com.br/petroleo-e-gas/mercado-offshore/decima-plataforma-de-buzios-chega-ao-campo-do-pre-sal-diz-petrobras/"
+    },
+    {
+     "name": "eixos",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXBJcU4yTmFsWGJrUXVZVVdQUjFwUmtNRTdKTktmYmN0ODN0eWVabHIwV2FDTC1xU2xicVB4NVRINWVaeDhPSm9NT1BiMkNpQVpnOWNkSzlLQjk0QXJDQW8zanI3UFBDMk5YMzJMT1htYk84X19uV2JyeW44UUE2WGhVS0JrbVFNeExzcXpEU0MtblVkY2hpT1BxRUw3c0JKNW9MNFpwWEZmYkY5a1ZlUmYya0R4emtCckJreXF3?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:28:08+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CNN Brasil",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNengweVZwaU9zTGx4RmZCM2pUZnZPRno5RWEyUVJ5VXRjSUg4bVBXeEY5dUZTLVRvNEFVU2ZLTWhKMXVDMDN1VXRMTjNxUnlXOHVURDljUmh4RGFrR0wxTXFwYzk2aUh0RmMwZUV6cHlUQk1ORVZVRE02SFdKa0JGdlhvdWt5T1NLay1nWURTUHRaV01FQmsydEpEeTV2aC1o?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:26:19+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Brasil 247",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlM1MUtlczBTdWdGcXI5X2l5R1g0R2ZmV3pwX2xYclFla3ZpVHVQWVNvRFlCMWxHQVdIekZKenJlUnVlbDg4VnhSZFVna1JiSy1yWlRiZkFPLWJaYVN3TEh4M0NYUnlhQ3pWRXRhMDVtSWdYRlhxU05LdWdyLW14aWVNNF90WTlHcWh1TlRJelhQUQ?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:09:23+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-plataforma-p-82-ja-esta-no-campo-de-buzios-depois-de-uma-viagem-de-72-dias-desde-singapura",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:00:54+00:00",
+     "link_real": "https://petronoticias.com.br/a-plataforma-p-82-ja-esta-no-campo-de-buzios-depois-de-uma-viagem-de-72-dias-desde-singapura/"
+    },
+    {
+     "name": "Petronotícias",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTJrU21sXzIxWVlOeUw4NW03Y2x6aDVQU1FpTlhTZDRLRE90Nk5wOVZXUzROeGRPVllvbk9VSmU2Y053V1g5YXVQczBTWUstTkdfQ1BRZXoyY19LZXg0U1RhUko3d2hLWGZXOERnTXY4b3JuVjVRY1JHZ1NNb0tZOVAxS2hTdWxIQjd4Zkx6dkNjNlp1ODExMTExVVRxR2h3MTI4ZDJsWEdXd2hvWk1iSTYtSnVja1ZseFFJMjYtdw?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Canal Rural",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb1A2b0ZNU0NWaWtFX2ZYOGVXckJhWDE3aFpOX1F6RE12bml5M0FELVMyRlBFcVdBOU1lRDAzT01SUWRLa0NSOEdFbzl4ckE1RTkwWG1kRDhRSmo1NEJXcFQyZU9CTzlLWDNRZWhZaDgtUEtwdmxfYzRldk84Ylg1dHpTbDVMOWV6dFo5ekJtUFZmTm5WeDdLYkhPV1p5UUxHRDR5aWh3?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T14:07:15+00:00",
+     "link_real": null
+    },
+    {
+     "name": "UOL Economia",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdGNuQ2lyNlRLelRlMTg4akRrOVZwcm1QTnNKVG9XcnZxcEtBNThrejY0WWFxRTJ5SWpLWW5tVWQ1OFBTeW1tUXdIMVg0MVdobk8xNzhraC16SzczWEVQdklCVGdoYjdHWEVzS21DOG5BdjBEM3pNUW1uYmpHdEwwekV6SDNHeEh2UUMwLUJqZXloODlMaFphZHpwTS1rS0M5TjF6aWZMY0h4Nk1PRW54OTZwN0pDeTVFNHdFREZuWnU4YkQ1M0EyTjZINWs?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T13:57:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/anp-da-aval-a-transferencia-de-participacoes-rpc95",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T09:51:52+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/anp-da-aval-a-transferencia-de-participacoes-rpc95"
+    },
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/mcdermott-estreia-navio-amazon-no-brasil-e-substitui-gasoduto-submarino-em-campanha-com-dois-navios-na-bacia-de-campos-nmb91",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T01:39:38+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/mcdermott-estreia-navio-amazon-no-brasil-e-substitui-gasoduto-submarino-em-campanha-com-dois-navios-na-bacia-de-campos-nmb91"
+    },
     {
      "name": "Petronotícias",
      "link": "https://petronoticias.com.br/a-galp-retoma-a-producao-do-fpso-bacalhau-que-estava-sem-operacao-desde-25-de-novembro",
@@ -1168,14 +1362,6 @@
      "link_real": "https://clickpetroleoegas.com.br/megaplataforma-p-84-da-petrobras-com-345-metros-deixa-a-china-rumo-a-singapura-para-receber-modulos-e-produzir-ate-225-mil-barris-por-dia-asaf04"
     },
     {
-     "name": "TV Sim Brasil",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWpVbWlyNWtVdFN5d1gzR0FhSjVza2l6ZjZOUDJsb2dmYThIalBXblg2ZzdFNnlSa1hWWkRhdWViVnVOd2w4eWNGOHNsQTFyT1FEdk5veEoyX3JzNU8yVzZRQkwxYWVwNXVaNTI1eXpKNHRfUUk2SnpLRms4bXcyd0pfa2JZMEdWMXNFRmpPMGpHX3g1SkVZU0k2YzQ1QXNLeGdqYm5JY214R0daMjZIMG53?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-20T17:29:37+00:00",
-     "link_real": null
-    },
-    {
      "name": "CPG Click Petróleo e Gás",
      "link": "https://clickpetroleoegas.com.br/modec-abre-vaga-efetiva-e-presencial-em-macae-para-supervisor-offshore-com-espaco-pcd-e-inscricoes-ate-22-de-janeiro-de-2027-rpc95",
      "type": "aberta",
@@ -1205,6 +1391,14 @@
      "type": "aberta",
      "paid": false,
      "published": "2026-12-20T12:32:51+00:00",
+     "link_real": null
+    },
+    {
+     "name": "TV Sim Brasil",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbWpVbWlyNWtVdFN5d1gzR0FhSjVza2l6ZjZOUDJsb2dmYThIalBXblg2ZzdFNnlSa1hWWkRhdWViVnVOd2w4eWNGOHNsQTFyT1FEdk5veEoyX3JzNU8yVzZRQkwxYWVwNXVaNTI1eXpKNHRfUUk2SnpLRms4bXcyd0pfa2JZMEdWMXNFRmpPMGpHX3g1SkVZU0k2YzQ1QXNLeGdqYm5JY214R0daMjZIMG53?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-20T08:00:00+00:00",
      "link_real": null
     },
     {
@@ -1286,6 +1480,22 @@
      "paid": false,
      "published": "2026-12-17T15:12:55+00:00",
      "link_real": "https://clickpetroleoegas.com.br/anp-aprova-estudos-de-quatro-blocos-no-pre-sal-brasileiro-com-volume-estimado-de-173-bilhoes-de-barris-de-oleo-equivalente-ama01"
+    },
+    {
+     "name": "Valor Econômico",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbXp2dC1lVG9SZ2RvS01COUc2aVgxNjl1SFQ4YTBobGw2MlpGUE5TQm5ONU5VSDE3cExCejAzaTZJeFRjcFg2dnR0b1oyLUVjazVZSVZZNTBZczVpSWRFdkVfTlVISUJxT2xHeFd3aGVSZE54LThUWEZyNUFWNWV3ZERXVlVSX2hXcE01NzdfaHFPd0pMLXI1Q2ppc1BURG1oTHF6QmhQaS15ZjVNYlJNVmdxVzFGYklVLWdxQ3lrNXBVdVk?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-17T08:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "www.rdliberdade.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2ZDdktGSk12eUtSNlZ4UVpHYTNGbEFMa3NSZGJrNHFEYkZTbFI5S1hjd216NHJMVERzdFV6dDV1MG9rZGdvd2VFdXlYZWFfcWs4enVIMHpaOTRRRmRkNnVIMkNrdkF5VVA5OHFSRWItODRyNl9XbmNneHBsOU80OVA2MHJ5RWJHMUJsVnBaZW5kMG9mX2pDemR0a1JTdm15b0UyYWlJOU8tZE5DVnpJUEZ6Y2QtZXN1Y0l1elJzdFJxQ3RzcWdnOUln?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-17T02:33:44+00:00",
+     "link_real": null
     },
     {
      "name": "Agência iNFRA",
@@ -1688,14 +1898,6 @@
      "link_real": "https://clickpetroleoegas.com.br/petrobras-constellation-e-oceanpact-se-reunem-no-amapa-para-preparar-fornecedores-da-margem-equatorial-nmb91"
     },
     {
-     "name": "Brasil 247",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlUyYlBhYkdoTldkS2xkRVdwOEdlYkZQQndkbUMxOWlwRnd4LW15eE5rb3hRTkZHajhzOFNMT0ppU1JwN1h3LUhqYW9uNGt2cDlNdjZpODFRSTJJVlZoYl9pUEdabVNLVE5fajlYbDdqaTB3dFFxR05yS0dzUHI5TDR1ellCQVRFOWtkZHFsMGY2WnFUVjhtbVVsQ1hUbjRMUWdQWWJuZmpOZGZ0Sk5GeWIySHVKaVlUZzQ5RlRR?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-11T19:47:58+00:00",
-     "link_real": null
-    },
-    {
      "name": "IndexBox",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnVZOV9fMzdmMV9pMXJnY0JURzkzSVh5SE5nMzJ5dUpJX3g2NGpMU1lTTU5TaGphU0FPU21XY1hjQVgzc3B0TTc4R3FBT0Z4dV90YmNSYW81UWJORmJzV1JjdXJMUUxydUVlT3c5NW5maE1wVHc4QzJYc1plN2JhV28wdmt0M0EyVF9Sa2VSNnhvZTRxNmdBSU4xcXZzems5X1o0dmYxYm0wSENZcUE?oc=5",
      "type": "aberta",
@@ -1722,6 +1924,14 @@
     {
      "name": "ativovirtual.com.br",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZk1HcG5XMVpWWnM3VXM1VGVzYjRHeWdDeW03R0pveUZYYTVyWG12ZDhId1puc1pFajJNRjdqTkp3Tmc0cEhCdzZPNVI3MDJkNU45V2lSMy0tSm9ZblNDWmZPdHNTR3ZHdUJTaE42WW44MHNNTlBxQkMyeUZJSEJVb3BRUUlKRkJnTFRubVA4OG9aX2NpOThMdEYxWThzTFg5UDMtSlRJWGZjdnN6aVZ0cE9CcnlZOXdLWEtIVTNXVXY1WWM?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-11T08:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Brasil 247",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlUyYlBhYkdoTldkS2xkRVdwOEdlYkZQQndkbUMxOWlwRnd4LW15eE5rb3hRTkZHajhzOFNMT0ppU1JwN1h3LUhqYW9uNGt2cDlNdjZpODFRSTJJVlZoYl9pUEdabVNLVE5fajlYbDdqaTB3dFFxR05yS0dzUHI5TDR1ellCQVRFOWtkZHFsMGY2WnFUVjhtbVVsQ1hUbjRMUWdQWWJuZmpOZGZ0Sk5GeWIySHVKaVlUZzQ5RlRR?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-12-11T08:00:00+00:00",
@@ -2032,14 +2242,6 @@
      "link_real": null
     },
     {
-     "name": "Brasil Inovador",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQXJONl83RC1LaEY5OUxtY2QtMjQ5NjZPVVR4aWczNlR4YTU3YjAwTE5zcVR4RGJZWG94clkxN29sSzdlQmc3eXcxcUxRWVBiMk1OQUpMWTVEX2NOdTZsS3Fsbkk5cXNqXzBSei11OWRPWkdxSnc1YVN6RnRzeWVIUUlrU3dBbU1FMVVPN1VVSW13TzQweUVvbHV1bl9Vd1Y5RU11dGFpZTY3a3pzVGFSWVdrWQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-08T02:33:21+00:00",
-     "link_real": null
-    },
-    {
      "name": "DeFato Online",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMVBOYmloUHAtbW5GcFNmRXpiaWNKUC0yLXJEV0xuN21CQ3c0M1E1RWJzdmFCQmpGdkRDaWttbExnWkNVRl8zcUVCOFNkMm5peDBIaG16RGEweHJmdUh3c1piV3hVdlNqV2cyWFZsUEpNNkxhb1NmTUUxcUVuaWR1cjVkdExJRXhnNUIxaEgwLWYwV2VUY3BfNWdDWjlHcTQ?oc=5",
      "type": "aberta",
@@ -2320,14 +2522,6 @@
      "link_real": "https://petronoticias.com.br/plataforma-p-80-chegou-ao-campo-de-buzios-e-inaugura-nova-geracao-de-plataformas-gigantes-da-petrobras/"
     },
     {
-     "name": "Petronotícias",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0k5R1ZYbEJIYUhxd19xZmNwcTVBZU1odnZRTjRpTmV6MGxYZmVfUzlPUGpYdnVPUW5zSWM5djl0V2RaeGdDU2NrOE92RFFjelRKd3hUdUhwMDZrUHNSdVdLRFNobDlPU0pmYlQ1ZGtQTEJWeGpaWTlhYkdCZ0k1RzgtNS1sQ3JlajB6TmExekpGejdQa1JfQ0tCTGNfOTZ4b1dOYS1WY3pzRGkzci15N3lKQ3FhVldIVHdiOVNCdzJIUFBwZHZ2c0RIby0?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-07T16:00:00+00:00",
-     "link_real": null
-    },
-    {
      "name": "Jornal de Brasília",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlNoRW1rNnpzcUk2WkpnSXA2WDJfa3RZYmstemdfeng2YnRncnNWWDAxSEd3aW5FSUpIeDM1ZkxqZ0ZsNC1mZ2JoMExiMXplM3J5d3Z5MFlWYVU0bEotUTdkZlRNTE1nc3U1RXFyZXN2TkJJVzJNb1A2akNPNEpVbG1VTjZlS294R2V0S2pqankydjgtNC1rWG5zN0ZLNUlmemdJbEZKSm1vUzNKckNlVmFMUE5mZw?oc=5",
      "type": "aberta",
@@ -2418,6 +2612,14 @@
     {
      "name": "Rede 98",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0dpaGxLb2JBRmpDUUZCbEtMdXFnTktweVN4Qm93T2dWOURPUW54SWEwX1lKemQwcjNKM191RTBNc3pzRjVLX0pvaWpyOXFlMTl1UGtLWmFpQ3ZhSmZnekJsQ0FmT25uSzlZZDVjS0hxbDVLZDVJME5JV285S0NwMFNhOXFBQkNUcWdBU0ptRmN4TDFONHNDVnBiSkNlbGNtejA5SVE1VkhNd0VhTVZncF9ybVNpODVj?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-07T08:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Brasil Inovador",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQXJONl83RC1LaEY5OUxtY2QtMjQ5NjZPVVR4aWczNlR4YTU3YjAwTE5zcVR4RGJZWG94clkxN29sSzdlQmc3eXcxcUxRWVBiMk1OQUpMWTVEX2NOdTZsS3Fsbkk5cXNqXzBSei11OWRPWkdxSnc1YVN6RnRzeWVIUUlrU3dBbU1FMVVPN1VVSW13TzQweUVvbHV1bl9Vd1Y5RU11dGFpZTY3a3pzVGFSWVdrWQ?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-12-07T08:00:00+00:00",
@@ -2601,6 +2803,14 @@
     },
     {
      "name": "Petronotícias",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR0k5R1ZYbEJIYUhxd19xZmNwcTVBZU1odnZRTjRpTmV6MGxYZmVfUzlPUGpYdnVPUW5zSWM5djl0V2RaeGdDU2NrOE92RFFjelRKd3hUdUhwMDZrUHNSdVdLRFNobDlPU0pmYlQ1ZGtQTEJWeGpaWTlhYkdCZ0k1RzgtNS1sQ3JlajB6TmExekpGejdQa1JfQ0tCTGNfOTZ4b1dOYS1WY3pzRGkzci15N3lKQ3FhVldIVHdiOVNCdzJIUFBwZHZ2c0RIby0?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-07T08:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Petronotícias",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZVFIak9McnhXLTEwNjFJZ1JPVG5FOUhoanpPZ2lSbVdaRmlqYmNRcDU0QkJjSlV6Ri1mRlB0akt2dDZ2Rmk3Y0pMWlpoY3A4VjlEMC1Jb2ZVUi1QX0Q2elJqbnZBdlNRWGsxc1BIb0dSQWNvZzFCY21kUS04eTJGUkc1WmIyX3Y1OW55eHZFSWRRY2stdC1IdkRuNlU3cUl4Y29sZ2ZoYw?oc=5",
      "type": "aberta",
      "paid": false,
@@ -2666,6 +2876,14 @@
     {
      "name": "BOL",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaG9oQzZZZGpHSWlUVkJGNjhycTVCbEt4QW9qQ21XMFBoVVZQWE1zakdSSGV3YUpyd2NuTFBsekh3Vjk3WGtkbDBvRVRoZ1Q1bkVCMDdGcGNwUjA2Ry1FeFR5WHFuMTJ2VFJsY0owY1hBSXh4NUd2aXVhY2JVUUVzRWNNaV8yT3J6TVpLc25ac0RIRngtWEVmVkFGT1d6dUx5cDdkS09tYXEwa05sSDVwa1p6WUhlUDgtN1lMY0JIeGZEWGJpLVVr0gHHAUFVX3lxTE1ob2hDNllkakdJaVRWQkY2OHJxNUJsS3hBb2pDbVcwUGhVVlBYTXNqR1JIZXdhSnJ3Y25MUGx6SHdWOTdYa2RsMG9FVGhnVDVuRUIwN0ZwY3BSMDZHLUV4VHlYcW4xMnZUUmxjSjBjWEFJeHg1R3ZpdWFjYlVRRXNFY01pXzJPcnpNWktzblpzREhGeC1YRWZWQUZPV3p1THlwN2RLT21hcTBrTmxINXBrWnpZSGVQOC03WUxjQkh4ZkRYYmktVWs?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-07T08:00:00+00:00",
+     "link_real": null
+    },
+    {
+     "name": "Tribuna do Norte",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYlRkV0h5Ym0xR1ctVno0UzRnRmk2MkVzNGw3WDgtUS1uMEJrRGh3NEFKM3dkc0J6SXdieGdMMDVGZTNKV1V5QXh3Y21LM0NyVGYzMUJmUkZRb0RzNXg0c0Q5UUg4aVI1bW1iUVFFVVZqTmdmLXo1SXdfQ0ZyenJmQlVKRmZ1V0wzM3ZuZW8yQlVxWFBxX0x0SDc5MDZUSXJDRW1laWVFMUxKZWM4MUE?oc=5",
      "type": "aberta",
      "paid": false,
      "published": "2026-12-07T08:00:00+00:00",
@@ -2812,7 +3030,7 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeDhCUFVRNmJtb3RSMEVmVXFpdFJ2MEJvSUpKeFlRVlBTd0RPWGR6NHlPQ0Q3WDVUajlpLWh0WWM4Qlc3Vmc0MERHTjUzdndmYnBsYmZSSTdQd2I3QlEyZDRhbDRKUFQzUEdtU19udGZjek9sVFFWdW9oOFAtV19KR3hwVjBBVTc3ek96UEFBbDY3V3dXLVgyN0lrRzRjN21xRTNuQ19IYjRHUGlCN2c1Z1pvU1A5ckJSaXc?oc=5",
      "type": "aberta",
      "paid": false,
-     "published": "2026-12-02T08:11:00+00:00",
+     "published": "2026-12-02T08:00:00+00:00",
      "link_real": null
     },
     {
@@ -4182,22 +4400,6 @@
      "paid": false,
      "published": "2026-11-16T08:00:00+00:00",
      "link_real": null
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/petrobras-instala-completacao-eletrica-inedita-em-aguas-ultraprofundas-de-buzios-e-mira-ate-10-pocos-antes-de-levar-sistema-a-sepia-atapu-e-mero-asaf04",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T01:33:47+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/petrobras-instala-completacao-eletrica-inedita-em-aguas-ultraprofundas-de-buzios-e-mira-ate-10-pocos-antes-de-levar-sistema-a-sepia-atapu-e-mero-asaf04"
-    },
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQclFRRXN6VUktbkg2V0tScC1kYVFKcC1NQ2MzaEIxdkNyZktmcENhTHBuMFcydWg3V1J4dHZJb2gtVUtrTm9FR0pYX1pZbUF3VVQyMVctU3BiS3NRX01OXzNmVjlSc05rSlA3SmhNa0VXT2tIZVBzREtKR0tjNHY1UnhtdUhqd2h0R3Y4VWhMa29EVlJqN29XR0p5R2N5Ymg3MDk1Y2pwWkgxQXp5NWRPaGV5WFIwanhvOEtwQm9sOGFidzJNZXBqNzNfbUtMeVNLa1d5T2UxSjQ4RnFLTkpjZjF5UTZHN1MwaDZ5WnhsU21SSGNMa3VROTFYZzMwQ3FpRkxhV0poUU1xZndRa1FxUTNYWQ?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T01:33:00+00:00",
-     "link_real": null
     }
    ],
    "has_paid": false,
@@ -4530,9 +4732,9 @@
    "aviso_paga": ""
   },
   {
-   "id": "dd5bb277760408c4",
+   "id": "d41d99d59783854b",
    "title": "TechnipFMC abre vaga offshore para operador de ROV em Macaé (RJ); veja os requisitos e como se inscrever",
-   "summary": "- PetroReconcavo abre vaga para engenheiro de manutenção em Mossoró (RN); veja requisitos, benefícios e como se inscrever - Vaga offshore na Karoon Energy: multinacional está recrutando superintendente de marinha para trabalhar no FPSO Cidade de Itajaí, no Rio de Janeiro - Foresea contrata técnico de eletrônica em Macaé (RJ): empresa oferece salário, plano de saúde, previdência privada e participação nos lucros - Altera&Ocyan busca operador de produção offshore para atuar em Macaé (RJ) Parte dessa preparação é feita dentro da própria TechnipFMC, em treinamentos internos. Nesta segunda-feira, 28, a TechnipFMC está com uma vaga de emprego aberta para operador de ROV em Macaé, no Rio de Janeiro. TechnipFMC abre vaga offshore para operador de ROV em Macaé (RJ); veja os requisitos e como se inscrever.",
+   "summary": "- PetroReconcavo abre vaga para engenheiro de manutenção em Mossoró (RN); veja requisitos, benefícios e como se inscrever - Vaga offshore na Karoon Energy: multinacional está recrutando superintendente de marinha para trabalhar no FPSO Cidade de Itajaí, no Rio de Janeiro - Foresea contrata técnico de eletrônica em Macaé (RJ): empresa oferece salário, plano de saúde, previdência privada e participação nos lucros - Altera&Ocyan busca operador de produção offshore para atuar em Macaé (RJ) Parte dessa preparação é feita dentro da própria TechnipFMC, em treinamentos internos. - Manserv contrata eletromecânico de refrigeração em Piracicaba, SP; veja os requisitos e como se inscrever - Baru Offshore abre vaga para supervisor técnico de motores em Fortaleza (CE); veja requisitos, benefícios e como se inscrever - PetroReconcavo abre vaga para engenheiro de manutenção em Mossoró (RN); veja requisitos, benefícios e como se inscrever - TechnipFMC abre vaga offshore para operador de ROV em Macaé (RJ); veja os requisitos e como se inscrever A PRIO pede ainda experiência com indicadores operacionais e com ferramentas que analisam o desempenho. Nesta segunda-feira, 28, a TechnipFMC está com uma vaga de emprego aberta para operador de ROV em Macaé, no Rio de Janeiro.",
    "detalhes": {
     "datas": [
      "Janeiro"
@@ -4542,14 +4744,24 @@
    "relevance": 88,
    "entities": {
     "campos_blocos": [],
-    "operadoras": [],
+    "operadoras": [
+     "Prio"
+    ],
     "servicos": [
      "TechnipFMC"
     ]
    },
-   "published": "2026-12-28T19:06:18+00:00",
+   "published": "2026-12-29T16:25:48+00:00",
    "n_sources": 1,
    "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/prio-abre-vaga-para-engenheiro-de-reparos-rotativos-senior-no-rj-veja-requisitos-etapas-e-como-se-inscrever-rmrm97",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:25:48+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/prio-abre-vaga-para-engenheiro-de-reparos-rotativos-senior-no-rj-veja-requisitos-etapas-e-como-se-inscrever-rmrm97"
+    },
     {
      "name": "CPG Click Petróleo e Gás",
      "link": "https://clickpetroleoegas.com.br/technipfmc-abre-vaga-offshore-para-operador-de-rov-em-macae-rj-veja-os-requisitos-e-como-se-inscrever-ama01",
@@ -7266,6 +7478,103 @@
    "aviso_paga": ""
   },
   {
+   "id": "769f504ef3b056cd",
+   "title": "Plataforma gigante, com 345 metros e 100 mil toneladas, chega ao pré-sal",
+   "summary": "Plataforma gigante, com 345 metros e 100 mil toneladas, chega ao pré-sal.",
+   "detalhes": {
+    "profundidade": [
+     "345 metros"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 35,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T19:01:12+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "NSC Total",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTlVpV0hwWDlPaVpBTmlCVG9KZG84c2JUWlRIRDdGOU80RkZ0Q0R4dFhaaF9lYnFRZnpnV3hvRUU4b1hINnhJbkEtNHZqMlZCY1ZVcVBXYTRQcjVpOTQta05iWHdDQjhWbHpCdVRWQVhnNl9ubkthSloyTHc4ZXNKSlYyc0FPamdjWDk5M2Z2R1lGY0swYmZPa2xOYnRneThmYW9Ec29zczUtb2lXeUtQQXN2N1Y3dTNy?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T19:01:12+00:00",
+     "link_real": null
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "75a526e3b3ad5dee",
+   "title": "A INCORPORAÇÃO DA ATMOSMARINE PELA OCEANPACT VAI AMPLIAR OS NEGÓCIOS DA COMPANHIA ATUANDO EM SETORES ESTRATÉGICOS OFFSHORE",
+   "summary": "A aquisição consolida uma parceria iniciada no final de 2023, quando a OceanPact adquiriu uma participação de 20% na Atmosmarine. Em dezembro deste ano, a OceanPact ampliou sua participação na empresa para 89%. Entre as soluções tecnológicas que passam a integrar o portfólio da OceanPact Atmos está a SOPHIA, plataforma de previsão meteoceanográfica que combina modelagem numérica, inteligência artificial e redes neurais.",
+   "detalhes": {
+    "percentual": [
+     "20%",
+     "89%"
+    ],
+    "datas": [
+     "2023",
+     "dezembro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 35,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T19:00:40+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-incorporacao-da-atmosmarine-pela-oceanpact-vai-ampliar-os-negocios-da-companhia-atuando-em-setores-estrategicos-offshore",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T19:00:40+00:00",
+     "link_real": "https://petronoticias.com.br/a-incorporacao-da-atmosmarine-pela-oceanpact-vai-ampliar-os-negocios-da-companhia-atuando-em-setores-estrategicos-offshore/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "35ef56ec29a61a79",
+   "title": "Artigo – O desafio da indústria de óleo e gás não está apenas em gerar empregos, mas em encontrar profissionais preparados",
+   "summary": "Em períodos de maior atividade em unidades FPSO (Unidade Flutuante de Produção, Armazenamento e Transferência), por exemplo, determinadas especialidades de engenharia tornam-se mais disputadas. Afinal, contratar para uma operação de manutenção, uma sonda ou uma unidade de produção exige compreender realidades profissionais diferentes. Mírian Rodrigues Ataide Cardoso, gerente executiva de Pessoas e Comunicação da Ocyan",
+   "detalhes": {},
+   "category": "Prospectos e Investimentos",
+   "relevance": 35,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T16:00:27+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Portos e Navios",
+     "link": "https://www.portosenavios.com.br/artigos/artigos-de-opiniao/artigo-o-desafio-da-industria-de-oleo-e-gas-nao-esta-apenas-em-gerar-empregos-mas-em-encontrar-profissionais-preparados",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:00:27+00:00",
+     "link_real": "https://www.portosenavios.com.br/artigos/artigos-de-opiniao/artigo-o-desafio-da-industria-de-oleo-e-gas-nao-esta-apenas-em-gerar-empregos-mas-em-encontrar-profissionais-preparados"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
    "id": "2d5afd66747949d6",
    "title": "Governança do pré-sal está entre os desafios que Camilo Santana encontrará no comando da Casa Civil",
    "summary": "Governança do pré-sal está entre os desafios que Camilo Santana encontrará no comando da Casa Civil.",
@@ -9149,6 +9458,36 @@
    "aviso_paga": ""
   },
   {
+   "id": "6b4b9cec81b5fc93",
+   "title": "Plataforma autoelevatória Blue Kraken chega a Sergipe para descomissionamento da Petrobras",
+   "summary": "Plataforma autoelevatória Blue Kraken chega a Sergipe para descomissionamento da Petrobras.",
+   "detalhes": {},
+   "category": "Descomissionamento",
+   "relevance": 31,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [
+     "Petrobras"
+    ],
+    "servicos": []
+   },
+   "published": "2026-12-29T09:43:15+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "AJN1",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdzNKSE5ZMUpDYUxFTFBra2RKenhldmJGdVJ6ck5PSW5LaG93cjdScU9fUmNHOHY2aEV6TnlLOFBFSV94U3g5ZnhLUDM0aS0zcTg3enVjcG5oOUI5NXdtNjNPWVltQnFpZUpIdk9QQVhZd2hCUGgwdzhhOVE1YkpycHl0eGtLeTNEWEhXLWxVb2ppQWxEUmZYcDdiTV9IMjA4TzFFcUZtb2EyT2VZRFRUag?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T09:43:15+00:00",
+     "link_real": null
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
    "id": "67299c98addffe58",
    "title": "Petrobras prevê descomissionar nove plataformas no Ceará até 2031",
    "summary": "Leia também: Petrobras prevê Capex de US$ 122 bilhões para 2027-2031 Petrobras vai retirar nove plataformas no CE até 2031 em plano de US$ 9,9 bilhões. Os gastos com descomissionamento somam US$ 11,2 bilhões, alta de 15%.",
@@ -10515,6 +10854,54 @@
    "aviso_paga": ""
   },
   {
+   "id": "d3a089c9d0af56ec",
+   "title": "Plataforma gigante chega a Aracaju para desmontar antigas estruturas de petróleo e destravar US$ 2,5 bilhões em Sergipe",
+   "summary": "- Petrobras: US$ 1,7 bilhão já previstos entre 2025 e 2029. - TGS instala sensores submarinos no fundo do oceano por 110 dias para mapear reservas e guiar perfurações de petróleo e gás na África - ANP dá aval, em comunicado de ontem (28), à transferência de participações da norueguesa Equinor para petroleira brasileira em dois campos na Bacia de Campos - McDermott estreia navio Amazon no Brasil e substitui gasoduto submarino em campanha com dois navios na Bacia de Campos - União Europeia proíbe compra de gás liquefeito russo a partir de 2027, com estoques do bloco no menor nível desde 2021 Ela se soma às unidades PA-38 e PA-39, que começaram a chegar ao estado em 2025. Plataforma gigante chega a Aracaju para desmontar antigas estruturas de petróleo e destravar US$ 2,5 bilhões em Sergipe.",
+   "detalhes": {
+    "valores": [
+     "US$ 2,5 bilhões",
+     "US$ 1,7 bilhão"
+    ],
+    "profundidade": [
+     "70 metros",
+     "45 metros",
+     "67 metros",
+     "7 metros",
+     "12 metros"
+    ],
+    "datas": [
+     "2025",
+     "2029",
+     "2027",
+     "2021",
+     "março",
+     "2020"
+    ]
+   },
+   "category": "Descomissionamento",
+   "relevance": 16,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T10:00:53+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/plataforma-gigante-chega-a-aracaju-para-desmontar-antigas-estruturas-de-petroleo-rpc95",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T10:00:53+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/plataforma-gigante-chega-a-aracaju-para-desmontar-antigas-estruturas-de-petroleo-rpc95"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
    "id": "1e30a710462d3650",
    "title": "Descomissionamento já representa metade do caixa do Porto do Açu, diz CEO",
    "summary": "Descomissionamento já representa metade do caixa do Porto do Açu, diz CEO.",
@@ -10535,6 +10922,37 @@
      "type": "aberta",
      "paid": false,
      "published": "2026-11-26T08:00:00+00:00",
+     "link_real": null
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "c290678f737b9f31",
+   "title": "Brava Energia (BRAV3) ou PRIO (PRIO3): qual pagou mais dividendos em 12 meses?",
+   "summary": "Brava Energia (BRAV3) ou PRIO (PRIO3): qual pagou mais dividendos em 12 meses?.",
+   "detalhes": {},
+   "category": "Operadoras e IOCs",
+   "relevance": 15,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [
+     "Brava Energia",
+     "Prio"
+    ],
+    "servicos": []
+   },
+   "published": "2026-12-29T10:01:06+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "ativovirtual.com.br",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNmtvRV96MVhmdHluRFROQnU3VlJxU01laEE1ZkFsaFdTS0llcjI1TDJUcGVHWEFsUFMtd2xvMWFzbHpLNHlRbUU3OXFmNk03WE82aXFIaDdIMG9CSzFpTXBRUDJhd3o2Nkt2d1QzZFA2WUdVdlB4YXYyaWdHQ21jTlZtMlhOaFdHYlVrTWl6cU1BcDgwN19UV0ZyR3hBMEE4NFE?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T10:01:06+00:00",
      "link_real": null
     }
    ],
@@ -12181,40 +12599,6 @@
    "aviso_paga": ""
   },
   {
-   "id": "916ed1db52a333f1",
-   "title": "Petrobras propõe estender até 2034 produção do campo de gás de Manati",
-   "summary": "Petrobras propõe estender até 2034 produção do campo de gás de Manati.",
-   "detalhes": {
-    "datas": [
-     "2034"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 15,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [
-     "Petrobras"
-    ],
-    "servicos": []
-   },
-   "published": "2026-12-07T15:34:21+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "BNamericas",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZW1lZ0ZhTFJEVzk4enV3YjRUZFZrS29HbmVmYXRPbU1EM3lNR1lOMlpjbEVNZ1JXeWFGNTNSSVhFamVuektmMzZvYzdkWE5nUU1kZUhhU1NOYlduTlZMMWJwd2hRbWV1X09UYjZnbHpza2EySHZGY1lsNWMyNUpWejVtMWRodUZLVXB6bloxN3VmTHRxV1MtVDdQX0thZml1WlJOb2JjMDlkTy12?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-07T15:34:21+00:00",
-     "link_real": null
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
    "id": "f6377712d117199e",
    "title": "Subsídios aos combustíveis chegam a 2027 com pagamentos pendentes e sem calendário de retirada",
    "summary": "- Do total, R$ 18 bilhões (87%) foram para a Petrobras. O Brent para fevereiro recuou 1,41%, a US$ 91,63 o barril, enquanto o WTI para janeiro caiu 1,43%, a US$ 83,15. - A Petrobras contabilizou R$ 29,7 bilhões brutos em subsídios até setembro, com R$ 16,4 bilhões a receber da União, mas a ANP só pagou R$ 18 bilhões até o fim de novembro.",
@@ -12263,6 +12647,40 @@
      "paid": false,
      "published": "2026-12-07T10:31:37+00:00",
      "link_real": "https://eixos.com.br/newsletters/comece-seu-dia/subsidios-aos-combustiveis-chegam-a-2027-com-pagamentos-pendentes-e-sem-calendario-de-retirada/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "916ed1db52a333f1",
+   "title": "Petrobras propõe estender até 2034 produção do campo de gás de Manati",
+   "summary": "Petrobras propõe estender até 2034 produção do campo de gás de Manati.",
+   "detalhes": {
+    "datas": [
+     "2034"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 15,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [
+     "Petrobras"
+    ],
+    "servicos": []
+   },
+   "published": "2026-12-07T08:00:00+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "BNamericas",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZW1lZ0ZhTFJEVzk4enV3YjRUZFZrS29HbmVmYXRPbU1EM3lNR1lOMlpjbEVNZ1JXeWFGNTNSSVhFamVuektmMzZvYzdkWE5nUU1kZUhhU1NOYlduTlZMMWJwd2hRbWV1X09UYjZnbHpza2EySHZGY1lsNWMyNUpWejVtMWRodUZLVXB6bloxN3VmTHRxV1MtVDdQX0thZml1WlJOb2JjMDlkTy12?oc=5",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-07T08:00:00+00:00",
+     "link_real": null
     }
    ],
    "has_paid": false,
@@ -14209,59 +14627,6 @@
    "aviso_paga": ""
   },
   {
-   "id": "b2ba419d3132182d",
-   "title": "MOVIMENTO RECORDE NO TERMINAL DE CARGAS DO PORTO DO AÇU MOSTRA ACERTO NAS AÇÕES DE DESENVOLVMENTO DAS ATIVIDADES",
-   "summary": "O volume supera em 2,19% o total movimentado em todo o ano de 2025, que fechou em 2,101 milhões de toneladas. A movimentação marítima atingiu 318 mil toneladas, alta de 7,5% frente ao recorde anterior, de 295,79 mil toneladas registrado em março de 2025. Na armazenagem, o Pátio 01 atingiu o pico de 245 mil toneladas estocadas, avanço de 5,6% sobre a marca de julho de 2026.",
-   "detalhes": {
-    "valores": [
-     "R$ 200 milhões"
-    ],
-    "percentual": [
-     "2,19%",
-     "30%",
-     "7,5%",
-     "5,6%",
-     "208,8%"
-    ],
-    "profundidade": [
-     "500 metros",
-     "13,1 metros"
-    ],
-    "datas": [
-     "janeiro",
-     "outubro de 2026",
-     "2025",
-     "outubro",
-     "março de 2025",
-     "julho de 2026"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 15,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [
-     "Total"
-    ],
-    "servicos": []
-   },
-   "published": "2026-11-14T16:00:33+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "Petronotícias",
-     "link": "https://petronoticias.com.br/movimento-recorde-no-terminal-de-cargas-do-porto-do-acu-mostra-acerto-nas-acoes-de-desenvolvmento-das-atividades",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T16:00:33+00:00",
-     "link_real": "https://petronoticias.com.br/movimento-recorde-no-terminal-de-cargas-do-porto-do-acu-mostra-acerto-nas-acoes-de-desenvolvmento-das-atividades/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
    "id": "2bdc7212707b89b3",
    "title": "Abraget pede reunião com diretor-geral da ANP para discutir riscos no transporte de gás para projetos do LRCAP",
    "summary": "- Quem compra botijão de 13 kg vai continuar recebendo o casco cheio, lacrado e com a marca da distribuidora em alto-relevo: o CNPE travou a reforma que a ANP estudava e mira fraudes no Gás do Povo, que atende 15 milhões de famílias - Quem tem ação da Petrobras vai receber R$ 1,19 por papel em duas parcelas, em fevereiro e março de 2027: a estatal lucrou R$ 39,8 bilhões no terceiro trimestre e elevou a produção esperada para até 3,4 milhões de barris por dia - Edge fecha acordo com Aggreko para fornecer gás à termelétrica Tacaimbó, em Pernambuco, a partir de 2028 - Estimativa aponta até 30 bilhões de barris recuperáveis na Bacia Pará-Maranhão, mas volume depende de descobertas e não representa reservas comprovadas No leilão o setor contratou 15 gigawatts (GW) de termelétricas a gás natural para 2026 o que provocou uma movimentação no mercado de gás natural no sentido de reforçar a malha de gasodutos para atender a demanda adicional das novas usinas. Associação teme que a demora na revisão das tarifas de gasodutos afete investimentos necessários para atender termelétricas contratadas em leilão de potência de 2026. A Associação Brasileira de Geradoras Termelétricas (Abraget) solicitou uma reunião com o diretor-geral da Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP), Artur Watt, para conversar sobre os perigos no transporte de gás para as usinas que foram contratadas no Leilão de Reserva de Capacidade na forma de Potência (LRCAP) de 2026.",
@@ -15495,6 +15860,93 @@
    "aviso_paga": ""
   },
   {
+   "id": "81fc943569902b5c",
+   "title": "Lula diz que ainda vai trabalhar com Silveira e atribui troca no MME a “circunstância política”",
+   "summary": "A Frente Nacional dos Consumidores de Energia (FNCE) pediu ao presidente Lula (PT) que o governo federal reduza a tarifa de Itaipu Binacional dos atuais US$ 19,28 por quilowatt (kW) por mês para até US$ 9/kW a partir de janeiro de 2027. Custos bilionários De acordo com os cálculos da entidade, a negociação fechada em 2024 acrescentou cerca de R$ 9,3 bilhões por ano na conta de luz dos consumidores regulados das regiões Sul, Sudeste e Centro-Oeste, num total de R$ 27,9 bilhões em três anos. De 2020 e 2025 as falências passaram de 29 para 111 enquanto os de recuperação judicial cresceram 5,8%, segundo levantamento com dados do CNJ.",
+   "detalhes": {
+    "valores": [
+     "R$ 17,3 bilhões",
+     "R$ 70 mi",
+     "US$ 19,28",
+     "US$ 9",
+     "R$ 9,3 bilhões",
+     "R$ 27,9 bilhões"
+    ],
+    "percentual": [
+     "8%",
+     "40%",
+     "5,8%",
+     "80%",
+     "282,8%",
+     "10,1%"
+    ],
+    "datas": [
+     "2026",
+     "janeiro de 2032",
+     "janeiro de 2027",
+     "dezembro",
+     "janeiro",
+     "29/12/2026"
+    ]
+   },
+   "category": "Novas Tecnologias",
+   "relevance": 12,
+   "entities": {
+    "campos_blocos": [
+     "Lula"
+    ],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T19:59:09+00:00",
+   "n_sources": 3,
+   "sources": [
+    {
+     "name": "Portos e Navios",
+     "link": "https://www.portosenavios.com.br/noticias/navegacao-e-marinha/entidades-pedem-a-lula-sancao-do-projeto-que-prorroga-isencao-do-afrmm",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T19:59:09+00:00",
+     "link_real": "https://www.portosenavios.com.br/noticias/navegacao-e-marinha/entidades-pedem-a-lula-sancao-do-projeto-que-prorroga-isencao-do-afrmm"
+    },
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/politica/lula-diz-que-ainda-vai-trabalhar-com-silveira-e-atribui-troca-no-mme-a-circunstancia-politica",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-23T18:13:56+00:00",
+     "link_real": "https://eixos.com.br/politica/lula-diz-que-ainda-vai-trabalhar-com-silveira-e-atribui-troca-no-mme-a-circunstancia-politica/"
+    },
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/economia-brasileira-se-transforma-num-trem-sem-rumo-reflexo-da-desarmonia-de-todos-os-poderes-da-republica",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-22T20:00:14+00:00",
+     "link_real": "https://petronoticias.com.br/economia-brasileira-se-transforma-num-trem-sem-rumo-reflexo-da-desarmonia-de-todos-os-poderes-da-republica/"
+    },
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/politica/governo-lula-recua-em-politica-de-descarbonizacao-do-transporte-aereo",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-21T20:17:54+00:00",
+     "link_real": "https://eixos.com.br/politica/governo-lula-recua-em-politica-de-descarbonizacao-do-transporte-aereo/"
+    },
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/energia-eletrica/consumidores-pedem-ao-governo-reducao-da-tarifa-de-itaipu-pela-metade-em-2027",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-14T19:13:53+00:00",
+     "link_real": "https://eixos.com.br/energia-eletrica/consumidores-pedem-ao-governo-reducao-da-tarifa-de-itaipu-pela-metade-em-2027/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
    "id": "f0e9f9edaf097ed6",
    "title": "Artigo – Como a tecnologia pode reforçar a segurança jurídica nos portos",
    "summary": "Os portos brasileiros movimentaram 1,4 bilhão de toneladas em 2025, novo recorde histórico e crescimento de 6,1% em relação ao ano anterior, segundo a Agência Nacional de Transportes Aquaviários (Antaq). Entre julho de 2025 e janeiro de 2026, foram formalizados 25 instrumentos contratuais relacionados a terminais privados, incluindo sete novos contratos, envolvendo investimentos superiores a R$ 9 bilhões. Em 15 anos, a movimentação portuária nacional avançou cerca de 67%.",
@@ -15787,85 +16239,6 @@
      "paid": false,
      "published": "2026-12-25T15:58:35+00:00",
      "link_real": "https://clickpetroleoegas.com.br/estimativa-aponta-ate-30-bilhoes-de-barris-recuperaveis-na-bacia-para-maranhao-mas-volume-depende-de-descobertas-e-nao-representa-reservas-comprovadas-nmb91"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "65e1eb2a6b6a3914",
-   "title": "Lula diz que ainda vai trabalhar com Silveira e atribui troca no MME a “circunstância política”",
-   "summary": "A Frente Nacional dos Consumidores de Energia (FNCE) pediu ao presidente Lula (PT) que o governo federal reduza a tarifa de Itaipu Binacional dos atuais US$ 19,28 por quilowatt (kW) por mês para até US$ 9/kW a partir de janeiro de 2027. Custos bilionários De acordo com os cálculos da entidade, a negociação fechada em 2024 acrescentou cerca de R$ 9,3 bilhões por ano na conta de luz dos consumidores regulados das regiões Sul, Sudeste e Centro-Oeste, num total de R$ 27,9 bilhões em três anos. De 2020 e 2025 as falências passaram de 29 para 111 enquanto os de recuperação judicial cresceram 5,8%, segundo levantamento com dados do CNJ.",
-   "detalhes": {
-    "valores": [
-     "R$ 17,3 bilhões",
-     "R$ 70 mi",
-     "US$ 19,28",
-     "US$ 9",
-     "R$ 9,3 bilhões",
-     "R$ 27,9 bilhões"
-    ],
-    "percentual": [
-     "5,8%",
-     "80%",
-     "282,8%",
-     "10,1%",
-     "1,56%",
-     "5,43%"
-    ],
-    "datas": [
-     "janeiro de 2027",
-     "2020",
-     "2025",
-     "dezembro de 2026",
-     "2021",
-     "janeiro"
-    ]
-   },
-   "category": "Novas Tecnologias",
-   "relevance": 12,
-   "entities": {
-    "campos_blocos": [
-     "Lula"
-    ],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-12-23T18:13:56+00:00",
-   "n_sources": 2,
-   "sources": [
-    {
-     "name": "epbr",
-     "link": "https://eixos.com.br/politica/lula-diz-que-ainda-vai-trabalhar-com-silveira-e-atribui-troca-no-mme-a-circunstancia-politica",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-23T18:13:56+00:00",
-     "link_real": "https://eixos.com.br/politica/lula-diz-que-ainda-vai-trabalhar-com-silveira-e-atribui-troca-no-mme-a-circunstancia-politica/"
-    },
-    {
-     "name": "Petronotícias",
-     "link": "https://petronoticias.com.br/economia-brasileira-se-transforma-num-trem-sem-rumo-reflexo-da-desarmonia-de-todos-os-poderes-da-republica",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-22T20:00:14+00:00",
-     "link_real": "https://petronoticias.com.br/economia-brasileira-se-transforma-num-trem-sem-rumo-reflexo-da-desarmonia-de-todos-os-poderes-da-republica/"
-    },
-    {
-     "name": "epbr",
-     "link": "https://eixos.com.br/politica/governo-lula-recua-em-politica-de-descarbonizacao-do-transporte-aereo",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-21T20:17:54+00:00",
-     "link_real": "https://eixos.com.br/politica/governo-lula-recua-em-politica-de-descarbonizacao-do-transporte-aereo/"
-    },
-    {
-     "name": "epbr",
-     "link": "https://eixos.com.br/energia-eletrica/consumidores-pedem-ao-governo-reducao-da-tarifa-de-itaipu-pela-metade-em-2027",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-12-14T19:13:53+00:00",
-     "link_real": "https://eixos.com.br/energia-eletrica/consumidores-pedem-ao-governo-reducao-da-tarifa-de-itaipu-pela-metade-em-2027/"
     }
    ],
    "has_paid": false,
@@ -17175,90 +17548,6 @@
    "aviso_paga": ""
   },
   {
-   "id": "eec12e49bff8745b",
-   "title": "A sorte de Lula",
-   "summary": "A sorte de Lula",
-   "detalhes": {},
-   "category": "Operadoras e IOCs",
-   "relevance": 12,
-   "entities": {
-    "campos_blocos": [
-     "Lula"
-    ],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-11-14T08:00:00+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "Correio Braziliense",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObjRCVmxJSDdKQjRQZ2NkdnpfYmUyV0Vzb3BmWEVWc1BWNnJzcXRxaFc2Zm1KMDR5Qm9VRGl6ZWFwN0tHVmNONm5UQnE1aGRtbkoyNzNoNU95bm1mOW04a18xMFN4N1E5WjFXTFRXRERrZFMxZG9icXl4d3BQSzdjdFAwYkpJckJ0TFHSAY8BQVVfeXFMT1ppTExGbEVoV1d2SXpESXZNS2JZZUpEN3VFWjViczM0cjFqM0JCSFEwNS1QMUJHNXliSWxYcEV2Rk16UVlFWXp3RFdXZHFmUEhTbnR3TTZYOWo5TmUyNEpNdGVYSnhnbzNWb09uOGoweGZtdTZuVkhJeGt4eDItU1RpWWlpaFl6b2JPaFpKTWc?oc=5",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T08:00:00+00:00",
-     "link_real": null
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "3bb20688c763da8d",
-   "title": "Horse, a empresa de motores da Renault e da Geely, encerra o contrato de 12 mil motores 1.0 flex por ano com a brasileira Lecar, enquanto a fábrica prometida para agosto de 2027 em Sooretama (ES) segue sem terreno formalizado",
-   "summary": "- BYD lança caminhões elétricos de até 270 km, inclui modelo capaz de levar mais de 4 toneladas e avalia fábrica de R$ 1 bilhão no Brasil - Zontes lança moto de 499 cilindradas desenvolvida para o Brasil, com 47 cv, quase 50% mais torque e preço de R$ 39.970 para disputar espaço nas estradas - Após 60 anos, Toyota prepara virada no Corolla com versão 100% elétrica de até 400 km e recorre à China para enfrentar novos rivais - Fiat Toro, Ford Maverick e Ram Rampage ganham nova rival no Brasil: Toyota é flagrada em SP testando picape derivada do Corolla Cross com caçamba camuflada e lançamento para 2027 Que motor a Horse ia entregar para o Lecar 459? Em 23 de outubro de 2026, a empresa inaugurou ali uma fundição de cabeçotes de R$ 200 milhões, com capacidade para 210 mil peças por ano. A condição de R$ 159.300 para o Lecar 459 valia até dezembro de 2025.",
-   "detalhes": {
-    "valores": [
-     "R$ 1 bilhão",
-     "R$ 39.970",
-     "R$ 200 milhões",
-     "R$ 159.300",
-     "R$ 20 mi",
-     "R$ 870 milhões"
-    ],
-    "percentual": [
-     "50%",
-     "100%"
-    ],
-    "profundidade": [
-     "270 km",
-     "400 km",
-     "1.000 km"
-    ],
-    "datas": [
-     "agosto de 2027",
-     "novembro de 2026",
-     "2027",
-     "setembro de 2024",
-     "outubro de 2026",
-     "dezembro de 2025"
-    ]
-   },
-   "category": "Contratos e Concorrentes",
-   "relevance": 12,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-11-14T00:57:46+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/horse-encerra-motores-lecar-bt13c-btl96",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T00:57:46+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/horse-encerra-motores-lecar-bt13c-btl96"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
    "id": "e41a89362e3f4ef9",
    "title": "FPSO P-80 chega ao país com módulos fabricados em Angra dos Reis",
    "summary": "FPSO P-80 chega ao país com módulos fabricados em Angra dos Reis.",
@@ -17280,6 +17569,555 @@
      "paid": false,
      "published": "2026-12-09T14:54:00+00:00",
      "link_real": null
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "4dd2b533a3bda44f",
+   "title": "Gran Services abre vaga onshore para assistente de operações em Macaé (RJ)",
+   "summary": "A Gran Services está com uma vaga de emprego aberta para assistente de operações na base de Macaé, no Rio de Janeiro. - Manserv contrata eletromecânico de refrigeração em Piracicaba, SP; veja os requisitos e como se inscrever - PRIO abre vaga para engenheiro de reparos no RJ; veja requisitos, etapas da seleção e como se inscrever - Baru Offshore abre vaga para supervisor técnico de motores em Fortaleza (CE); veja requisitos, benefícios e como se inscrever - PetroReconcavo abre vaga para engenheiro de manutenção em Mossoró (RN); veja requisitos, benefícios e como se inscrever A lista de requisitos inclui ainda duas normas. Gran Services abre vaga onshore para assistente de operações em Macaé (RJ).",
+   "detalhes": {
+    "datas": [
+     "Janeiro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T20:24:47+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/gran-services-abre-vaga-onshore-para-assistente-de-operacoes-em-macae-rj-rmrm97",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T20:24:47+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/gran-services-abre-vaga-onshore-para-assistente-de-operacoes-em-macae-rj-rmrm97"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "05595a44996acc0d",
+   "title": "Cientistas brasileiros combinam nióbio, titânio e outros quatro metais para desenvolver implantes dentários e ortopédicos de menor custo",
+   "summary": "Publicada em outubro de 2026 na revista científica Cell Reports Physical Science e divulgada pela Agência FAPESP em dezembro, a pesquisa foi realizada durante o doutorado de Jhuliene Elen Muro Torrento, sob orientação do professor Diego Rafael Nespeque Correa, com a participação de colaboradores nacionais e internacionais. - Astrônomo com mestrado na USP lidera descoberta de estrela que suga a atmosfera de um planeta a 140 anos-luz da Terra - Mapa de rodovias bloqueadas de Mato Grosso do Sul abastece Waze e Google Maps, e 48% das rotas buscadas tinham bloqueio - Com radares meteorológicos e painel único, São Paulo corta de 4 minutos para menos de 1 a decisão do alerta de temporal - Mar sobe em minutos sem terremoto em Laguna, e marégrafos ajudam a confirmar 2º tsunami meteorológico em dois dias Seis metais formam uma liga de alta entropia A inovação brasileira pertence à categoria das ligas de alta entropia, materiais que permitem explorar combinações de vários elementos metálicos para obter características difíceis de alcançar com formulações convencionais. Identificada como HEA 3, a composição que apresentou o melhor equilíbrio geral entre as características avaliadas reúne 42% de titânio, 22% de zircônio, 20% de nióbio, 6% de ferro, 6% de manganês e 4% de alumínio, em proporções atômicas nominais.",
+   "detalhes": {
+    "percentual": [
+     "48%",
+     "42%",
+     "22%",
+     "20%",
+     "6%",
+     "4%"
+    ],
+    "datas": [
+     "outubro de 2026",
+     "dezembro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T20:15:50+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/cientistas-brasileiros-combinam-niobio-titanio-e-outros-quatro-metais-para-desenvolver-implantes-dentarios-e-ortopedicos-de-menor-custo-asaf04",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T20:15:50+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/cientistas-brasileiros-combinam-niobio-titanio-e-outros-quatro-metais-para-desenvolver-implantes-dentarios-e-ortopedicos-de-menor-custo-asaf04/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "9b9aa3609d22d4b4",
+   "title": "Detran-MG mantém carta de multa para quem não tem o aplicativo CNH do Brasil; no Rio Grande do Sul, só recebe pelos Correios quem pedir",
+   "summary": "- Nivus Sense automático sai por R$ 9.300 abaixo do preço de tabela do Tera turbo manual - Argo X faz 14,2 km/l na cidade, mas Peugeot 208 Style vira o jogo na estrada com 15,3 km/l na tabela do Inmetro - Entre São Paulo e Rio de Janeiro, Porsche inaugura estação de recarga com potência de até 150 kW, restaurantes nas proximidades e estrutura para atender carros elétricos de diferentes fabricantes - Estado do Nordeste desbanca São Paulo e lidera ranking das melhores rodovias do Brasil Uma semana depois, o DetranRS publicou orientação mais dura: “A carta pelos Correios será enviada somente a quem pedir”. Aviso eletrônico vira regra em 1º de janeiro, mas os Detrans não dão a mesma resposta para quem está fora do aplicativo; no Rio Grande do Sul, o pedido para continuar no papel é feito pela internet, com conta gov.br, e o prazo corre mesmo que o motorista não abra a mensagem Quem tem carro e nunca baixou o aplicativo CNH do Brasil vai entrar em 2027 com uma dúvida que nem os Detrans respondem do mesmo jeito: a multa ainda chega pelos Correios? A diferença aparece às vésperas de 1º de janeiro, quando o aviso eletrônico passa a ser a regra no país.",
+   "detalhes": {
+    "valores": [
+     "R$ 9.300"
+    ],
+    "profundidade": [
+     "14,2 km",
+     "15,3 km"
+    ],
+    "datas": [
+     "janeiro",
+     "2027",
+     "dezembro",
+     "dezembro de 2026",
+     "2022",
+     "janeiro de 2027"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T18:57:57+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/detran-mg-mantem-carta-de-multa-para-quem-nao-tem-o-aplicativo-cnh-do-brasil-no-rio-grande-do-sul-so-recebe-pelos-correios-quem-pedir-flpc96",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T18:57:57+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/detran-mg-mantem-carta-de-multa-para-quem-nao-tem-o-aplicativo-cnh-do-brasil-no-rio-grande-do-sul-so-recebe-pelos-correios-quem-pedir-flpc96"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "bbb04eec2d7909d8",
+   "title": "Sergipe e suas cinco estrelas: uma nova energia para o Brasil",
+   "summary": "Em 1º de abril daquele ano, participei, ao lado de Symone Araújo, à época diretora do Departamento de Gás Natural do MME, de uma reunião em Aracaju com o então governador Belivaldo Chagas, parlamentares e representantes do setor, além de visitar as instalações da Fafen, em Laranjeiras. De outro, as expressivas descobertas de gás natural e petróleo leve em águas profundas, realizadas pela Petrobras entre 2010 e 2012, com a participação de duas empresas indianas em parte das áreas, em seis grandes acumulações, originalmente identificadas pelos nomes Barra, Cumbe, Farfan, Muriú, Moita Bonita e Poço Verde, cujo desenvolvimento ainda não havia avançado. A atuação de Laércio como relator da Nova Lei do Gás, sancionada em 2021, e, posteriormente, como senador da República, contribuiu para inserir Sergipe nas discussões nacionais sobre o futuro do gás natural.",
+   "detalhes": {
+    "valores": [
+     "R$ 60 bilhões"
+    ],
+    "datas": [
+     "abril",
+     "2021",
+     "setembro de 2019",
+     "junho de 2022",
+     "2030",
+     "2026"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T18:46:58+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "epbr",
+     "link": "https://eixos.com.br/gas-natural/mercado-de-gas/sergipe-e-suas-cinco-estrelas-uma-nova-energia-para-o-brasil",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T18:46:58+00:00",
+     "link_real": "https://eixos.com.br/gas-natural/mercado-de-gas/sergipe-e-suas-cinco-estrelas-uma-nova-energia-para-o-brasil/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "5baded7df813962b",
+   "title": "Entre São Paulo e Rio de Janeiro, Porsche inaugura estação de recarga com potência de até 150 kW, restaurantes nas proximidades e estrutura para atender carros elétricos de diferentes fabricantes",
+   "summary": "- Nivus Sense automático sai por R$ 9.300 abaixo do preço de tabela do Tera turbo manual - Argo X faz 14,2 km/l na cidade, mas Peugeot 208 Style vira o jogo na estrada com 15,3 km/l na tabela do Inmetro - Estado do Nordeste desbanca São Paulo e lidera ranking das melhores rodovias do Brasil - Corolla Cross plug-in pode ganhar tração 4×4 com motor elétrico no eixo traseiro e motor 1.5, aponta revista japonesa Das 12 vagas destinadas à recarga, 11 atendem veículos elétricos de diferentes fabricantes, enquanto uma é reservada aos automóveis da Porsche. Anteriormente chamada GVgo, a plataforma recebeu uma atualização em maio deste ano e passou a apresentar informações sobre tarifas, energia transferida e custos durante a sessão de carregamento. Entre São Paulo e Rio de Janeiro, Porsche inaugura estação de recarga com potência de até 150 kW, restaurantes nas proximidades e estrutura para atender carros elétricos de diferentes fabricantes.",
+   "detalhes": {
+    "valores": [
+     "R$ 70 milhões",
+     "R$ 9.300"
+    ],
+    "profundidade": [
+     "14,2 km",
+     "15,3 km"
+    ],
+    "datas": [
+     "Janeiro",
+     "maio",
+     "setembro de 2025",
+     "2028",
+     "julho"
+    ]
+   },
+   "category": "Prospectos e Investimentos",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T16:26:46+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/novo-ponto-de-recarga-na-dutra-abre-12-vagas-em-roseira-com-11-multimarcas-e-um-carregador-de-ate-150-kw-afch",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:26:46+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/novo-ponto-de-recarga-na-dutra-abre-12-vagas-em-roseira-com-11-multimarcas-e-um-carregador-de-ate-150-kw-afch"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "3bd26c2857414e07",
+   "title": "Estado do Nordeste desbanca São Paulo e lidera ranking das melhores rodovias do Brasil",
+   "summary": "- Nivus Sense automático sai por R$ 9.300 abaixo do preço de tabela do Tera turbo manual - Argo X faz 14,2 km/l na cidade, mas Peugeot 208 Style vira o jogo na estrada com 15,3 km/l na tabela do Inmetro - Entre São Paulo e Rio de Janeiro, Porsche inaugura estação de recarga com potência de até 150 kW, restaurantes nas proximidades e estrutura para atender carros elétricos de diferentes fabricantes - Corolla Cross plug-in pode ganhar tração 4×4 com motor elétrico no eixo traseiro e motor 1.5, aponta revista japonesa Em Alagoas, outros 18,8% da extensão pesquisada foram considerados regulares e apenas 1,2%, ruins. Alagoas ficou à frente de São Paulo no ranking estadual de qualidade das rodovias brasileiras em 2026, com cerca de 80% dos 971 quilômetros avaliados classificados como bons ou ótimos. São Paulo ocupa a segunda posição, com 77% da extensão avaliada em boas ou ótimas condições, seguido pelo Rio de Janeiro, com 61,2%.",
+   "detalhes": {
+    "valores": [
+     "R$ 9.300",
+     "R$ 4,3 bilhões"
+    ],
+    "percentual": [
+     "80%",
+     "18,8%",
+     "1,2%",
+     "77%",
+     "61,2%",
+     "85,5%"
+    ],
+    "profundidade": [
+     "14,2 km",
+     "15,3 km"
+    ],
+    "datas": [
+     "2026",
+     "Janeiro",
+     "novembro",
+     "2025"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T16:05:53+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/alagoas-tem-80-das-rodovias-avaliadas-em-bom-ou-otimo-estado-contra-23-no-acre-mostra-a-pesquisa-cnt-de-2026-afch",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:05:53+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/alagoas-tem-80-das-rodovias-avaliadas-em-bom-ou-otimo-estado-contra-23-no-acre-mostra-a-pesquisa-cnt-de-2026-afch"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "2140e22d8b59730d",
+   "title": "Bares e restaurantes brasileiros sofrem maior tombo nas vendas em anos após recorde histórico, com retração em 20 estados, alimentação mais cara e famílias pressionadas pelo pagamento de dívidas",
+   "summary": "- Exportações do Brasil somam US$ 100,7 bilhões no terceiro trimestre e petróleo bruto responde por quase metade do avanço, aponta CEBRI - Complexo Médico do Cerrado terá investimento de R$ 150 milhões em Patrocínio, com hospital, centro clínico e open mall, obras a partir de março de 2027 e cerca de mil empregos diretos - Simples Nacional tem R$ 112,4 bilhões em benefícios sem órgão gestor, aponta relatório do governo; regime fica fora do corte de 20% - Caiu em golpe e pagou com empréstimo no Pix? As vendas em bares e restaurantes brasileiros registraram em novembro deste ano de 2026 a maior retração mensal desde julho de 2024, com queda de 5,5% em relação a outubro. Os dados são do Índice Abrasel-Stone, publicados pelo SpaceMoney nesta quarta-feira (23), e apontam também um recuo de 4,8% na comparação com novembro de 2025.",
+   "detalhes": {
+    "valores": [
+     "US$ 100,7 bilhões",
+     "R$ 150 milhões",
+     "R$ 112,4 bilhões"
+    ],
+    "percentual": [
+     "5,5%",
+     "4,8%",
+     "20%",
+     "16,1%",
+     "10,6%",
+     "9,4%"
+    ],
+    "datas": [
+     "novembro de 2025",
+     "novembro",
+     "2026",
+     "julho de 2024",
+     "outubro",
+     "março de 2027"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T16:04:57+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/bares-e-restaurantes-saem-de-outubro-recorde-para-queda-de-55-em-novembro-com-vendas-em-alta-em-so-quatro-estados-afch",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:04:57+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/bares-e-restaurantes-saem-de-outubro-recorde-para-queda-de-55-em-novembro-com-vendas-em-alta-em-so-quatro-estados-afch"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "563b5451c06add29",
+   "title": "A SOBENA ESCOLHE NOVA DIRETORIA E PASSARÁ A SER PRESIDIDA PELO ENGENHEIRO E EMPRESÁRIO LUÍS DE MATOS",
+   "summary": "Ele ficará no cargo no biênio 2027–2028. A nova gestão pretende ampliar a representatividade institucional, fortalecer a integração entre indústria, academia e poder público e modernizar a atuação da entidade, que completa 65 anos em 2027. A Sociedade Brasileira de Engenharia Naval (SOBENA) elegeu sua nova Diretoria para o biênio 2027–2028 tendo o engenheiro naval Luis de Mattos, CEO do RBNA Consult e atual vice-presidente da entidade, sucederá Luiz Carlos Barradas na presidência, tendo Flávio Gabina, da Transpetro, como vice-presidente.",
+   "detalhes": {
+    "datas": [
+     "2027",
+     "2028",
+     "janeiro de 2027",
+     "outubro",
+     "2025"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T16:00:07+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/a-sobena-escolhe-nova-diretoria-e-passara-a-ser-presidida-pelo-engenheiro-e-empresario-luis-de-matos",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T16:00:07+00:00",
+     "link_real": "https://petronoticias.com.br/a-sobena-escolhe-nova-diretoria-e-passara-a-ser-presidida-pelo-engenheiro-e-empresario-luis-de-matos/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "caa388accc696131",
+   "title": "Artigo – O custo logístico brasileiro começa fora do Brasil?",
+   "summary": "O Brasil encerra 2026 com uma conta logística projetada em mais de R$ 2,2 trilhões, equivalente a 16,1% do Produto Interno Bruto (PIB), segundo o relatório “Custos logísticos no Brasil – Edição 2026”, recentemente publicado pelo ILOS. O percentual permanece no mesmo patamar de 2025, quando representou mais que o dobro dos 7,8% registrados nos Estados Unidos, país que, assim como o Brasil, possui dimensões continentais. Em 2021, atingiram 13,3%, passando para 16% em 2022 e alcançando o recorde de 16,8% em 2023.",
+   "detalhes": {
+    "valores": [
+     "R$ 2,2",
+     "US$ 10 mi",
+     "US$ 3,65 milhões"
+    ],
+    "percentual": [
+     "16,1%",
+     "7,8%",
+     "10,4%",
+     "12,2%",
+     "13,3%",
+     "16%"
+    ],
+    "datas": [
+     "2026",
+     "2025",
+     "2021",
+     "2022",
+     "2023"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T15:55:13+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Portos e Navios",
+     "link": "https://www.portosenavios.com.br/artigos/artigos-de-opiniao/artigo-o-custo-logistico-brasileiro-comeca-fora-do-brasil",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:55:13+00:00",
+     "link_real": "https://www.portosenavios.com.br/artigos/artigos-de-opiniao/artigo-o-custo-logistico-brasileiro-comeca-fora-do-brasil"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "8c3526351fd4acd0",
+   "title": "MORREU NO RIO DE JANEIRO ALTINO VENTURA FILHO, UM ÍCONE DA ENGENHARIA ELÉTRICA DO BRASIL",
+   "summary": "MORREU NO RIO DE JANEIRO ALTINO VENTURA FILHO, UM ÍCONE DA ENGENHARIA ELÉTRICA DO BRASIL. Ele morreu esta manhã no Rio de Janeiro. Sua ampla carreira no setor energético do país deixou uma marca.",
+   "detalhes": {
+    "datas": [
+     "JANEIRO"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": [
+     "Ventura"
+    ]
+   },
+   "published": "2026-12-29T15:45:30+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Petronotícias",
+     "link": "https://petronoticias.com.br/morreu-no-rio-de-janeiro-altino-ventura-filho-um-icone-da-engenharia-eletrica-do-brasil",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:45:30+00:00",
+     "link_real": "https://petronoticias.com.br/morreu-no-rio-de-janeiro-altino-ventura-filho-um-icone-da-engenharia-eletrica-do-brasil/"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "9e6bf8383a390fdd",
+   "title": "Corolla Cross plug-in pode ganhar tração 4×4 com motor elétrico no eixo traseiro e motor 1.5, aponta revista japonesa",
+   "summary": "- Estado do Nordeste desbanca São Paulo e lidera ranking das melhores rodovias do Brasil - Chevrolet Blazer EV vende pouco, ganha desconto de R$ 138 mil e entra em 2027 entre uma versão nova e a dúvida sobre seu futuro no Brasil - BYD Dolphin GS ou GWM Ora 5 BEV45? Na apresentação da linha 2027, a versão XRE passou a ocupar a posição de entrada da gama regular, com preço inicial anunciado de R$ 194.790. Elétricos de R$ 149.990 têm quase a mesma bateria e autonomia, mas o SUV tem 82 cv a mais - Volkswagen encerra produção de SUV após 24 anos e mais de 1,2 milhão de unidades vendidas; conheça o Touareg Para a configuração recarregável, a publicação aponta a utilização do sistema híbrido de sexta geração da Toyota, com a possibilidade de adoção da tecnologia de tração integral elétrica denominada E-Four.",
+   "detalhes": {
+    "valores": [
+     "R$ 138 mi",
+     "R$ 149.990",
+     "R$ 194.790."
+    ],
+    "percentual": [
+     "15%"
+    ],
+    "profundidade": [
+     "4,65 metros",
+     "2,75 metros"
+    ],
+    "datas": [
+     "2027",
+     "setembro de 2021",
+     "outubro",
+     "2028"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T15:36:58+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/corolla-cross-plug-in-pode-ganhar-tracao-4x4-com-motor-eletrico-no-eixo-traseiro-e-motor-1-5-aponta-revista-japonesa-afch",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:36:58+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/corolla-cross-plug-in-pode-ganhar-tracao-4x4-com-motor-eletrico-no-eixo-traseiro-e-motor-1-5-aponta-revista-japonesa-afch"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "713ecf91333ffbee",
+   "title": "Acordo entre APM e TiL é potencialmente ilegal, afirma ICTSI",
+   "summary": "O grupo filipino ICTSI, que não é ligado a nenhum armador, encaminhou petição ao Conselho Administrativo de Defesa Econômica (Cade) solicitando que o órgão acione o… O grupo filipino ICTSI, que não é ligado a nenhum armador, encaminhou petição ao Conselho Administrativo de Defesa Econômica (Cade) solicitando que o órgão acione o… ÚLTIMAS DE NOTÍCIAS Entidades pedem a Lula sanção do projeto que prorroga isenção do AFRMMMobilização de 24 entidades pede melhorias nos acessos ao Porto de SantosArtigo – O desafio da indústria de óleo e gás não está…VER TODAS AS NOTÍCIAS → Acordo entre APM e TiL é potencialmente ilegal, afirma ICTSI.",
+   "detalhes": {},
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T15:12:36+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "Portos e Navios",
+     "link": "https://www.portosenavios.com.br/noticias/portos-e-logistica/acordo-entre-apm-e-til-e-potencialmente-ilegal-afirma-ictsi",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T15:12:36+00:00",
+     "link_real": "https://www.portosenavios.com.br/noticias/portos-e-logistica/acordo-entre-apm-e-til-e-potencialmente-ilegal-afirma-ictsi"
+    }
+   ],
+   "has_paid": false,
+   "paid_sources": [],
+   "aviso_paga": ""
+  },
+  {
+   "id": "22ee2dcebd3a99fa",
+   "title": "Exportações do Brasil somam US$ 100,7 bilhões no terceiro trimestre e petróleo bruto responde por quase metade do avanço, aponta CEBRI",
+   "summary": "Alta de 9,3% veio dos preços e não do volume embarcado, a União Europeia e a Índia ganham espaço, os Estados Unidos perdem, e a carne bovina sofre com a cota chinesa As exportações brasileiras somaram US$ 100,73 bilhões entre julho e setembro de 2026, alta de 9,3% sobre o mesmo período de 2025. De janeiro a setembro, as exportações chegam a US$ 284,65 bilhões, com alta de 10,4%. O trimestre teve quatro choques externos: - Complexo Médico do Cerrado terá investimento de R$ 150 milhões em Patrocínio, com hospital, centro clínico e open mall, obras a partir de março de 2027 e cerca de mil empregos diretos - Simples Nacional tem R$ 112,4 bilhões em benefícios sem órgão gestor, aponta relatório do governo; regime fica fora do corte de 20% - Caiu em golpe e pagou com empréstimo no Pix?",
+   "detalhes": {
+    "valores": [
+     "US$ 100,7 bilhões",
+     "US$ 100,73 bilhões",
+     "US$ 21,07 bilhões",
+     "US$ 79,66 bilhões",
+     "US$ 180,39 bilhões",
+     "US$ 284,65 bilhões"
+    ],
+    "percentual": [
+     "9,3%",
+     "33,3%",
+     "4,7%",
+     "7,2%",
+     "10,4%",
+     "9,4%"
+    ],
+    "datas": [
+     "julho",
+     "setembro de 2026",
+     "2025",
+     "outubro",
+     "janeiro",
+     "setembro"
+    ]
+   },
+   "category": "Operadoras e IOCs",
+   "relevance": 0,
+   "entities": {
+    "campos_blocos": [],
+    "operadoras": [],
+    "servicos": []
+   },
+   "published": "2026-12-29T13:21:52+00:00",
+   "n_sources": 1,
+   "sources": [
+    {
+     "name": "CPG Click Petróleo e Gás",
+     "link": "https://clickpetroleoegas.com.br/cebri-exportacoes-3-trimestre-2026-petroleo-bruto-ue-india-rss94",
+     "type": "aberta",
+     "paid": false,
+     "published": "2026-12-29T13:21:52+00:00",
+     "link_real": "https://clickpetroleoegas.com.br/cebri-exportacoes-3-trimestre-2026-petroleo-bruto-ue-india-rss94"
     }
    ],
    "has_paid": false,
@@ -43399,247 +44237,6 @@
      "paid": false,
      "published": "2026-11-15T00:33:54+00:00",
      "link_real": "https://clickpetroleoegas.com.br/gwm-superesportivo-v8-ferrari-mh14l-mhbb01/"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "44835d030f6f5360",
-   "title": "Minicaminhão chinês chega ao Brasil, custa menos que Fiat Strada na tabela e tem versão capaz de transportar 1,36 tonelada",
-   "summary": "- BYD lança caminhões elétricos de até 270 km, inclui modelo capaz de levar mais de 4 toneladas e avalia fábrica de R$ 1 bilhão no Brasil - Zontes lança moto de 499 cilindradas desenvolvida para o Brasil, com 47 cv, quase 50% mais torque e preço de R$ 39.970 para disputar espaço nas estradas - Após 60 anos, Toyota prepara virada no Corolla com versão 100% elétrica de até 400 km e recorre à China para enfrentar novos rivais - Horse, a empresa de motores da Renault e da Geely, encerra o contrato de 12 mil motores 1.0 flex por ano com a brasileira Lecar, enquanto a fábrica prometida para agosto de 2027 em Sooretama (ES) segue sem terreno formalizado A principal diferença aparece na capacidade de carga. Wonder foi anunciado com preços abaixo da Fiat Strada Endurance A Foton estabeleceu o preço inicial de R$ 105 mil para o Wonder chassi-cabine, valor divulgado como condição de lançamento na Fenatran 2026. Apresentado na Fenatran 2026, o Foton Wonder estreia com motor 1.6 a gasolina, carrocerias chassi e picape e valores de lançamento competitivos.",
-   "detalhes": {
-    "valores": [
-     "R$ 1 bilhão",
-     "R$ 39.970",
-     "R$ 105 mi",
-     "R$ 115 mi",
-     "R$ 116.990.",
-     "R$ 11.990"
-    ],
-    "percentual": [
-     "50%",
-     "100%",
-     "89%"
-    ],
-    "profundidade": [
-     "270 km",
-     "400 km",
-     "2,85 metros",
-     "2,64 metros"
-    ],
-    "datas": [
-     "2026",
-     "novembro",
-     "agosto de 2027",
-     "novembro de 2026"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-11-14T18:45:44+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/minicaminhao-chines-chega-ao-brasil-custa-menos-que-fiat-strada-na-tabela-e-tem-versao-capaz-de-transportar-136-tonelada-asaf04",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T18:45:44+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/minicaminhao-chines-chega-ao-brasil-custa-menos-que-fiat-strada-na-tabela-e-tem-versao-capaz-de-transportar-136-tonelada-asaf04"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "d1c76ca3f6ad0bd9",
-   "title": "BYD lança caminhões elétricos de até 270 km, inclui modelo capaz de levar mais de 4 toneladas e avalia fábrica de R$ 1 bilhão no Brasil",
-   "summary": "- Minicaminhão chinês chega ao Brasil, custa menos que Fiat Strada na tabela e tem versão capaz de transportar 1,36 tonelada - Zontes lança moto de 499 cilindradas desenvolvida para o Brasil, com 47 cv, quase 50% mais torque e preço de R$ 39.970 para disputar espaço nas estradas - Após 60 anos, Toyota prepara virada no Corolla com versão 100% elétrica de até 400 km e recorre à China para enfrentar novos rivais - Horse, a empresa de motores da Renault e da Geely, encerra o contrato de 12 mil motores 1.0 flex por ano com a brasileira Lecar, enquanto a fábrica prometida para agosto de 2027 em Sooretama (ES) segue sem terreno formalizado BYD eT35 oferece 270 km de autonomia e pode ser dirigido com CNH B O menor dos caminhões apresentados é o BYD eT35, destinado principalmente às entregas de última milha, etapa final do transporte de mercadorias até estabelecimentos comerciais ou consumidores. BYD lança caminhões elétricos de até 270 km, inclui modelo capaz de levar mais de 4 toneladas e avalia fábrica de R$ 1 bilhão no Brasil. Com aproximadamente 5,15 metros de comprimento, o modelo possui Peso Bruto Total (PBT) de 3,5 toneladas e capacidade anunciada de cerca de 1.700 kg para carroceria e carga.",
-   "detalhes": {
-    "valores": [
-     "R$ 1 bilhão",
-     "R$ 39.970"
-    ],
-    "percentual": [
-     "50%",
-     "100%",
-     "20%",
-     "30%",
-     "80%"
-    ],
-    "profundidade": [
-     "270 km",
-     "400 km",
-     "5,15 metros",
-     "100 km",
-     "3,36 metros",
-     "4,21 metros"
-    ],
-    "datas": [
-     "2026",
-     "novembro",
-     "agosto de 2027"
-    ]
-   },
-   "category": "Prospectos e Investimentos",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-11-14T18:03:47+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/byd-lanca-caminhoes-eletricos-de-ate-270-km-inclui-modelo-capaz-de-levar-mais-de-4-toneladas-e-avalia-fabrica-de-r-1-bilhao-no-brasil-asaf04",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T18:03:47+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/byd-lanca-caminhoes-eletricos-de-ate-270-km-inclui-modelo-capaz-de-levar-mais-de-4-toneladas-e-avalia-fabrica-de-r-1-bilhao-no-brasil-asaf04"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "e47aeb23a2f67ee0",
-   "title": "Zontes lança moto de 499 cilindradas desenvolvida para o Brasil, com 47 cv, quase 50% mais torque e preço de R$ 39.970 para disputar espaço nas estradas",
-   "summary": "- BYD lança caminhões elétricos de até 270 km, inclui modelo capaz de levar mais de 4 toneladas e avalia fábrica de R$ 1 bilhão no Brasil - Após 60 anos, Toyota prepara virada no Corolla com versão 100% elétrica de até 400 km e recorre à China para enfrentar novos rivais - Horse, a empresa de motores da Renault e da Geely, encerra o contrato de 12 mil motores 1.0 flex por ano com a brasileira Lecar, enquanto a fábrica prometida para agosto de 2027 em Sooretama (ES) segue sem terreno formalizado - Fiat Toro, Ford Maverick e Ram Rampage ganham nova rival no Brasil: Toyota é flagrada em SP testando picape derivada do Corolla Cross com caçamba camuflada e lançamento para 2027 Segundo a Zontes Brasil, o desenvolvimento considerou pedidos de motociclistas brasileiros que queriam mais desempenho ao transportar passageiros e bagagens. Zontes lança moto de 499 cilindradas desenvolvida para o Brasil, com 47 cv, quase 50% mais torque e preço de R$ 39.970 para disputar espaço nas estradas. Segundo uma comparação publicada pelo R7 em 13 de novembro, a Honda NX500 tinha preço anunciado a partir de R$ 46.260, sem frete, enquanto a Zontes chegava custando R$ 6.290 a menos.",
-   "detalhes": {
-    "valores": [
-     "R$ 39.970",
-     "R$ 39.970,",
-     "R$ 1 bilhão",
-     "R$ 40 mi",
-     "R$ 46.260,",
-     "R$ 6.290"
-    ],
-    "percentual": [
-     "50%",
-     "100%",
-     "48,5%"
-    ],
-    "profundidade": [
-     "270 km",
-     "400 km"
-    ],
-    "datas": [
-     "novembro",
-     "dezembro de 2026",
-     "agosto de 2027",
-     "2027"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-11-14T17:13:52+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/zontes-lanca-moto-de-499-cilindradas-desenvolvida-para-o-brasil-com-47-cv-quase-50-mais-torque-e-preco-de-r-39-970-para-disputar-espaco-nas-estradas-caes",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T17:13:52+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/zontes-lanca-moto-de-499-cilindradas-desenvolvida-para-o-brasil-com-47-cv-quase-50-mais-torque-e-preco-de-r-39-970-para-disputar-espaco-nas-estradas-caes"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "74ef86323aeac381",
-   "title": "Claude, da Anthropic, trava o login por duas horas na sexta-feira 13, com pico de 892 queixas no Brasil, mas volta a falhar na API e no Claude Code enquanto o conector do Microsoft 365 passa de 24 horas falhando",
-   "summary": "A Anthropic registrou três incidentes no Claude entre quinta e sexta-feira: falha de autenticação no claude.ai e no Claude Code pela manhã, erros na API e nos conectores perto do meio-dia e o conector do Microsoft 365 com erros por mais de 24 horas O Claude, da Anthropic, teve uma sexta-feira 13 de novembro de 2026 com duas quedas seguidas. - Biodigestor caseiro feito com tambor de 120 a 220 litros transforma restos orgânicos em biogás, mas exige cuidados com segurança - Galaxy A57 sob teste: Avaliação de processamento, taxa de 120Hz e atualizações - Descoberta na Arábia Saudita revela lago de 340 km², ferramentas de 125 mil anos e possíveis armas com substâncias tóxicas - Fachin suspende prazos processuais em todo o país nos dias 12 e 13 de novembro, a pedido da OAB, após a pane do Microsoft 365 que levou o Outlook a mais de 130 mil relatos de falha no Downdetector O que caiu no login do Claude e por quanto tempo? Claude, da Anthropic, trava o login por duas horas na sexta-feira 13, com pico de 892 queixas no Brasil, mas volta a falhar na API e no Claude Code enquanto o conector do Microsoft 365 passa de 24 horas falhando.",
-   "detalhes": {
-    "datas": [
-     "novembro de 2026",
-     "novembro"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-11-14T01:09:44+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/claude-trava-login-892-queixas-mh13c-mhbb01",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T01:09:44+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/claude-trava-login-892-queixas-mh13c-mhbb01"
-    }
-   ],
-   "has_paid": false,
-   "paid_sources": [],
-   "aviso_paga": ""
-  },
-  {
-   "id": "543c01f5eab6bd88",
-   "title": "NTSB leva a Washington o gravador de voz do Learjet 60 que caiu na Flórida com nove a bordo, entre eles a copilota filha de brasileiros, após achar o profundor a até 6 km do impacto",
-   "summary": "- Porto de Santos recebe investimentos superiores a R$ 1,8 bilhão em ferrovias, ganha novos pátios e centro de controle integrado para ampliar transporte de cargas - Grande nome da logística brasileira corta cerca de 570 postos de trabalho, registra lucro de R$ 605 milhões no trimestre e reduz investimentos em ferrovias em 11,6% - Logística do agronegócio enfrenta gargalos no Brasil: 69% da soja depende de caminhões e 61% dos produtores não têm armazéns próprios, aponta estudo da USP - Gigante mexicana FEMSA prepara investimento de R$ 33 milhões no Brasil para ampliar operação logística com 43 filiais, novos armazéns e automação em 2027 De onde vinha o Learjet 60 e quem operava o voo? NTSB leva a Washington o gravador de voz do Learjet 60 que caiu na Flórida com nove a bordo, entre eles a copilota filha de brasileiros, após achar o profundor a até 6 km do impacto. O gravador de voz da cabine do Learjet 60 que caiu perto de Greenacres, na Flórida, em 1º de novembro de 2026 está no laboratório do NTSB; o profundor esquerdo apareceu em três pedaços longe da cratera e a causa ainda não foi determinada O gravador de voz da cabine do Learjet 60 que caiu em 1º de novembro de 2026 perto de Greenacres, na Flórida, está no laboratório de gravadores do NTSB, em Washington.",
-   "detalhes": {
-    "valores": [
-     "R$ 1,8 bilhão",
-     "R$ 605 milhões",
-     "R$ 33 milhões"
-    ],
-    "percentual": [
-     "11,6%",
-     "69%",
-     "61%"
-    ],
-    "profundidade": [
-     "6 km"
-    ],
-    "datas": [
-     "novembro de 2026",
-     "novembro",
-     "2027",
-     "dezembro de 2026",
-     "outubro de 2023"
-    ]
-   },
-   "category": "Operadoras e IOCs",
-   "relevance": 0,
-   "entities": {
-    "campos_blocos": [],
-    "operadoras": [],
-    "servicos": []
-   },
-   "published": "2026-11-14T00:51:47+00:00",
-   "n_sources": 1,
-   "sources": [
-    {
-     "name": "CPG Click Petróleo e Gás",
-     "link": "https://clickpetroleoegas.com.br/learjet-florida-gravador-ntsb-mh13c-mhbb01",
-     "type": "aberta",
-     "paid": false,
-     "published": "2026-11-14T00:51:47+00:00",
-     "link_real": "https://clickpetroleoegas.com.br/learjet-florida-gravador-ntsb-mh13c-mhbb01"
     }
    ],
    "has_paid": false,
